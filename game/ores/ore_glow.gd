@@ -32,28 +32,29 @@ static func fill_material(item: ItemType) -> Material:
 ## (at the bottom of a wave; the crystals add patterns over their facets).
 static func intensity(glow: ItemType.Glow, time: float, phase: float = 0.0) -> float:
 	var t: float = time + phase
+	var value: float = 1.0
 	match glow:
 		ItemType.Glow.SLOW_PULSE:
-			return 0.775 + 0.225 * sin(TAU * 0.4 * t)
+			value = 0.775 + 0.225 * sin(TAU * 0.4 * t)
 		ItemType.Glow.FAST_PULSE:
-			return 0.88 + 0.12 * sin(TAU * 2.5 * t)
+			value = 0.88 + 0.12 * sin(TAU * 2.5 * t)
 		ItemType.Glow.FLICKER:
 			var flicker: float = _value_noise(t * 3.5)
 			var dip: float = smoothstep(0.65, 0.9, _value_noise(t * 0.6 + 31.7))
-			return (0.8 + 0.25 * flicker) * (1.0 - 0.4 * dip)
+			value = (0.8 + 0.25 * flicker) * (1.0 - 0.4 * dip)
 		ItemType.Glow.WAVE:
 			var wave: float = 0.5 + 0.5 * sin(TAU * WAVE_RATE * t)
-			return 0.6 + 0.55 * wave * wave * wave
+			value = 0.6 + 0.55 * wave * wave * wave
 		ItemType.Glow.SPARKLE:
-			return 0.85 + 0.08 * sin(TAU * 1.3 * t) + 0.07 * sin(TAU * 1.9 * t + 1.0)
+			value = 0.85 + 0.08 * sin(TAU * 1.3 * t) + 0.07 * sin(TAU * 1.9 * t + 1.0)
 		ItemType.Glow.BREATHING:
-			return 0.5 + 0.55 * (0.5 - 0.5 * cos(TAU * 0.25 * t))
+			value = 0.5 + 0.55 * (0.5 - 0.5 * cos(TAU * 0.25 * t))
 		ItemType.Glow.HEARTBEAT:
 			var x: float = fposmod(t * 1.1, 1.0) / 1.1
 			var lub: float = (x - 0.15) / 0.06
 			var dub: float = (x - 0.38) / 0.07
-			return 0.55 + 0.5 * (exp(-lub * lub) + 0.65 * exp(-dub * dub))
-	return 1.0
+			value = 0.55 + 0.5 * (exp(-lub * lub) + 0.65 * exp(-dub * dub))
+	return value
 
 
 ## A phase (seconds) for an ore glowing at `world_position`, so neighboring deposits don't pulse in

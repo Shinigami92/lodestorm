@@ -50,8 +50,8 @@ const PROFILES := {
 	# Steam Frame: a gamepad split in two.
 	"/interaction_profiles/valve/frame_controller_valve":
 	[
-		["left_bumper", L + "input/bumper/click"],
-		["right_bumper", R + "input/bumper/click"],
+		["left_bumper", L + "input/shoulder/click"],
+		["right_bumper", R + "input/shoulder/click"],
 		["a", R + "input/a/click"],
 		["b", R + "input/b/click"],
 		["x", R + "input/x/click"],

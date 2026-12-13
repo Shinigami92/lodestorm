@@ -165,11 +165,11 @@ binding_path = "/user/hand/right/output/haptic"
 
 [sub_resource type="OpenXRIPBinding" id="OpenXRIPBinding_3d06b"]
 action = SubResource("OpenXRAction_hy52a")
-binding_path = "/user/hand/left/input/bumper/click"
+binding_path = "/user/hand/left/input/shoulder/click"
 
 [sub_resource type="OpenXRIPBinding" id="OpenXRIPBinding_8i5ig"]
 action = SubResource("OpenXRAction_oc4ur")
-binding_path = "/user/hand/right/input/bumper/click"
+binding_path = "/user/hand/right/input/shoulder/click"
 
 [sub_resource type="OpenXRIPBinding" id="OpenXRIPBinding_qp3hj"]
 action = SubResource("OpenXRAction_k3fcc")

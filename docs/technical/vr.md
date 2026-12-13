@@ -27,7 +27,7 @@ How the VR view is built (the design: [`design/vr.md`](../design/vr.md)). Code i
 
 ## Pitfalls
 
-- Godot 4.7.2 names the Frame's bumper `/input/bumper/*`; Godot's development branch renames it `/input/shoulder/*`: check the action map after a Godot upgrade. A path a profile doesn't have is logged at the start ("Unsupported io path") and its action stays silent (e.g. Index' `trackpad/click`: it only has `force` and `touch`).
+- Since Godot 4.8 the Frame's bumper is `/input/shoulder/*` (4.7 called it `/input/bumper/*`; 4.8 still maps the old name over when loading): check the action map after a Godot upgrade. A path a profile doesn't have is logged at the start ("Unsupported io path") and its action stays silent (e.g. Index' `trackpad/click`: it only has `force` and `touch`).
 - The OpenXR loader logs two `xrCreateInstance failed` lines at the start with SteamVR before the instance is created; harmless.
-- Godot 4.7.2 logs at every VR exit that the action map's interaction profiles leaked (one per profile), a disconnect error from `OpenXRSpatialEntityExtension` and 7 leaked textures; another VR project on the same setup does the same, and ending the session ourselves first (`uninitialize`) doesn't help. Engine-side; check again after a Godot upgrade.
+- Godot 4.7.2 logged at every VR exit that the action map's interaction profiles leaked (one per profile), a disconnect error from `OpenXRSpatialEntityExtension` and 7 leaked textures; another VR project on the same setup does the same, and ending the session ourselves first (`uninitialize`) doesn't help. Engine-side; not checked yet on 4.8.
 - A game started outside the editor (`tools/vr.sh`) isn't seen by godot-ai's game capture; check the log (`user://logs/godot.log` or the script's output).

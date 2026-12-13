@@ -11,9 +11,10 @@ func test_all_scripts_load() -> void:
 	assert_gt(paths.size(), 0, "no scripts found")
 	for path: String in paths:
 		# A script that failed to parse can still load (cached after GUT tried it as a test), but
-		# it can't be instantiated.
+		# it can't be instantiated; nor can an `@abstract` one (since Godot 4.8), which is only
+		# known to be abstract once it parsed.
 		var script: Script = load(path)
-		assert_true(script != null and script.can_instantiate(), path)
+		assert_true(script != null and (script.can_instantiate() or script.is_abstract()), path)
 
 
 func _find_scripts(dir_path: String) -> Array[String]:

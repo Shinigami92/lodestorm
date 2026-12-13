@@ -52,7 +52,6 @@ rings = 1
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_core"]
 albedo_color = Color(0.05, 0.05, 0.05, 1)
-roughness = 0.3
 emission_enabled = true
 emission = Color(1, 0.78, 0.35, 1)
 
@@ -63,67 +62,67 @@ height = 0.06
 radial_segments = 12
 rings = 6
 
-[node name="Clout" type="Node3D" unique_id=563110494]
+[node name="Clout" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Model" type="Node3D" parent="." unique_id=1008404870]
+[node name="Model" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.75471, -0.65606, 0, 0.65606, 0.75471, 0, 0, 0)
 
-[node name="Fist" type="MeshInstance3D" parent="Model" unique_id=1622259746]
+[node name="Fist" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.02)
 mesh = SubResource("BoxMesh_fist")
 
-[node name="Knuckles" type="MeshInstance3D" parent="Model" unique_id=882144482]
+[node name="Knuckles" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, -0.1)
 mesh = SubResource("BoxMesh_knuckles")
 
-[node name="Sleeve" type="MeshInstance3D" parent="Model" unique_id=341633930]
+[node name="Sleeve" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0.17)
 mesh = SubResource("BoxMesh_sleeve")
 
-[node name="Cuff" type="MeshInstance3D" parent="Model" unique_id=449113221]
+[node name="Cuff" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0.3)
 mesh = SubResource("BoxMesh_cuff")
 
-[node name="PistonLeft" type="MeshInstance3D" parent="Model" unique_id=1453016982]
+[node name="PistonLeft" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -0.085, 0.05, 0.14)
 mesh = SubResource("CylinderMesh_piston")
 
-[node name="PistonRight" type="MeshInstance3D" parent="Model" unique_id=1790512609]
+[node name="PistonRight" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0.085, 0.05, 0.14)
 mesh = SubResource("CylinderMesh_piston")
 
-[node name="RodLeft" type="MeshInstance3D" parent="Model" unique_id=2016756803]
+[node name="RodLeft" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -0.085, 0.05, 0)
 mesh = SubResource("CylinderMesh_rod")
 script = ExtResource("2_wind")
 travel = Vector3(0, 0, 0.07)
 
-[node name="RodRight" type="MeshInstance3D" parent="Model" unique_id=910649709]
+[node name="RodRight" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0.085, 0.05, 0)
 mesh = SubResource("CylinderMesh_rod")
 script = ExtResource("2_wind")
 travel = Vector3(0, 0, 0.07)
 
-[node name="Core" type="MeshInstance3D" parent="Model" unique_id=1621901457]
+[node name="Core" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0.06)
 mesh = SubResource("SphereMesh_core")
 script = ExtResource("2_wind")
 energy = 6.0
 
-[node name="DamagePips" type="Node3D" parent="Model" unique_id=944139008]
+[node name="DamagePips" type="Node3D" parent="Model"]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.04, 0.08, 0.2)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="ChargePips" type="Node3D" parent="Model" unique_id=2142255855]
+[node name="ChargePips" type="Node3D" parent="Model"]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.08, 0.2)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="ThrowPips" type="Node3D" parent="Model" unique_id=1186028960]
+[node name="ThrowPips" type="Node3D" parent="Model"]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.04, 0.08, 0.2)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)

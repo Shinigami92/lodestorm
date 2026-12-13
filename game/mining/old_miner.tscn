@@ -6,10 +6,21 @@
 height = 3.6
 radius = 1.5
 
-[node name="OldMiner" type="StaticBody3D" unique_id=78688523]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glass"]
+transparency = 1
+albedo_color = Color(0.55, 0.6, 0.5, 0.3)
+metallic_specular = 1.0
+roughness = 0.35
 
-[node name="Shape" type="CollisionShape3D" parent="." unique_id=950430981]
+[node name="OldMiner" type="StaticBody3D"]
+
+[node name="Shape" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
 shape = SubResource("CylinderShape3D_body")
 
-[node name="Model" parent="." unique_id=1378858972 instance=ExtResource("1_model")]
+[node name="Model" parent="." instance=ExtResource("1_model")]
+
+[node name="Glass" parent="Model/Miner" index="10"]
+layers = 8
+cast_shadow = 0
+material_override = SubResource("StandardMaterial3D_glass")

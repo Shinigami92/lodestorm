@@ -10,19 +10,19 @@
 height = 3.4
 radius = 1.4
 
-[node name="QuestNest" type="Node3D" unique_id=612141037]
+[node name="QuestNest" type="Node3D"]
 script = ExtResource("1_script")
 settings = ExtResource("2_settings")
 hive = ExtResource("3_hive")
 kind = 1
 mouth_center = Vector3(0.167, 2.849, -0.167)
 
-[node name="Body" type="StaticBody3D" parent="." unique_id=1994889455]
+[node name="Body" type="StaticBody3D" parent="."]
 script = ExtResource("5_body")
 aim_height = 1.4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=676583422]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
 shape = SubResource("CylinderShape3D_spire")
 
-[node name="Model" parent="." unique_id=36790885 instance=ExtResource("4_model")]
+[node name="Model" parent="." instance=ExtResource("4_model")]

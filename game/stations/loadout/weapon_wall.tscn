@@ -24,7 +24,7 @@ albedo_color = Color(1, 0.75, 0.3, 1)
 material = SubResource("StandardMaterial3D_highlight")
 size = Vector3(1, 0.02, 0.06)
 
-[node name="WeaponWall" type="Node3D" unique_id=1432393846 node_paths=PackedStringArray("panel", "collision")]
+[node name="WeaponWall" type="Node3D" node_paths=PackedStringArray("panel", "collision")]
 script = ExtResource("1_script")
 weapons = ExtResource("2_weapons")
 spacing = 1.3
@@ -32,26 +32,26 @@ panel = NodePath("Panel")
 collision = NodePath("Body/CollisionShape3D")
 panel_to_floor = true
 
-[node name="Panel" type="MeshInstance3D" parent="." unique_id=95086266]
+[node name="Panel" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.12)
 mesh = SubResource("BoxMesh_panel")
 
-[node name="Body" type="StaticBody3D" parent="." unique_id=2098190142]
+[node name="Body" type="StaticBody3D" parent="."]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1611694838]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.05)
 shape = SubResource("BoxShape3D_wall")
 
-[node name="Light" type="OmniLight3D" parent="." unique_id=956817778]
+[node name="Light" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 1.2)
 light_color = Color(1, 0.95, 0.85, 1)
 light_energy = 0.8
 omni_range = 4.5
 
-[node name="Use" type="Node3D" parent="." unique_id=1073422902]
+[node name="Use" type="Node3D" parent="."]
 script = ExtResource("3_use")
 interact_range = 1.2
 
-[node name="Highlight" type="MeshInstance3D" parent="Use" unique_id=343237466]
+[node name="Highlight" type="MeshInstance3D" parent="Use"]
 visible = false
 mesh = SubResource("BoxMesh_highlight")

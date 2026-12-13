@@ -45,53 +45,53 @@ material = SubResource("StandardMaterial3D_highlight")
 inner_radius = 0.55
 outer_radius = 0.61
 
-[node name="SkillGraph" type="Node3D" unique_id=440472321 node_paths=PackedStringArray("view_focus")]
+[node name="SkillGraph" type="Node3D" node_paths=PackedStringArray("view_focus")]
 script = ExtResource("1_script")
 tree = ExtResource("2_tree")
 view_height = 3.3
 view_focus = NodePath("Graph/Focus")
 
-[node name="Emitter" type="StaticBody3D" parent="." unique_id=22233189]
+[node name="Emitter" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Emitter" unique_id=883331915]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Emitter"]
 shape = SubResource("CylinderShape3D_emitter")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Emitter" unique_id=1325769692]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Emitter"]
 mesh = SubResource("CylinderMesh_emitter")
 
-[node name="Lens" type="MeshInstance3D" parent="Emitter" unique_id=807508294]
+[node name="Lens" type="MeshInstance3D" parent="Emitter"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_lens")
 
-[node name="Ring" type="MeshInstance3D" parent="." unique_id=204154510]
+[node name="Ring" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
 layers = 4
 cast_shadow = 0
 mesh = SubResource("TorusMesh_ring")
 
-[node name="Light" type="OmniLight3D" parent="." unique_id=1595101628]
+[node name="Light" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
 light_color = Color(0.3, 0.85, 1, 1)
 light_energy = 0.5
 omni_range = 3.5
 
-[node name="Graph" type="Node3D" parent="." unique_id=1598424941]
+[node name="Graph" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
 
-[node name="Focus" type="Marker3D" parent="Graph" unique_id=393335533]
+[node name="Focus" type="Marker3D" parent="Graph"]
 
-[node name="Use" type="Node3D" parent="." unique_id=956385058]
+[node name="Use" type="Node3D" parent="."]
 script = ExtResource("5_use")
 interact_range = 2.0
 
-[node name="Highlight" type="MeshInstance3D" parent="Use" unique_id=1901734620]
+[node name="Highlight" type="MeshInstance3D" parent="Use"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 0)
 visible = false
 mesh = SubResource("TorusMesh_highlight")
 
-[node name="Card" parent="." unique_id=1347184747 instance=ExtResource("3_panel")]
+[node name="Card" parent="." instance=ExtResource("3_panel")]
 menu = ExtResource("4_card")
 size = Vector2(1.1, 1.24)
 pixels_per_meter = 450.0

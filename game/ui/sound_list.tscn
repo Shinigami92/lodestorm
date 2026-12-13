@@ -2,22 +2,22 @@
 
 [ext_resource type="Script" uid="uid://cortccaj6vsge" path="res://game/ui/sound_list.gd" id="1_script"]
 
-[node name="SoundList" type="GridContainer" unique_id=892947726]
+[node name="SoundList" type="GridContainer"]
 theme_override_constants/h_separation = 24
 theme_override_constants/v_separation = 12
 columns = 2
 script = ExtResource("1_script")
 
-[node name="MasterLabel" type="Label" parent="." unique_id=1093546034]
+[node name="MasterLabel" type="Label" parent="."]
 layout_mode = 2
 text = "Volume"
 
-[node name="Master" type="HBoxContainer" parent="." unique_id=207234898]
+[node name="Master" type="HBoxContainer" parent="."]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Slider" type="HSlider" parent="Master" unique_id=1477054640]
+[node name="Slider" type="HSlider" parent="Master"]
 custom_minimum_size = Vector2(280, 0)
 layout_mode = 2
 size_flags_vertical = 4
@@ -25,22 +25,22 @@ max_value = 1.0
 step = 0.1
 value = 1.0
 
-[node name="Value" type="Label" parent="Master" unique_id=1658250520]
+[node name="Value" type="Label" parent="Master"]
 auto_translate_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 text = "100 %"
 
-[node name="EffectsLabel" type="Label" parent="." unique_id=2049349898]
+[node name="EffectsLabel" type="Label" parent="."]
 layout_mode = 2
 text = "Effects"
 
-[node name="Effects" type="HBoxContainer" parent="." unique_id=949669472]
+[node name="Effects" type="HBoxContainer" parent="."]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Slider" type="HSlider" parent="Effects" unique_id=174025372]
+[node name="Slider" type="HSlider" parent="Effects"]
 custom_minimum_size = Vector2(280, 0)
 layout_mode = 2
 size_flags_vertical = 4
@@ -48,22 +48,22 @@ max_value = 1.0
 step = 0.1
 value = 1.0
 
-[node name="Value" type="Label" parent="Effects" unique_id=210572556]
+[node name="Value" type="Label" parent="Effects"]
 auto_translate_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 text = "100 %"
 
-[node name="AmbienceLabel" type="Label" parent="." unique_id=1539620930]
+[node name="AmbienceLabel" type="Label" parent="."]
 layout_mode = 2
 text = "Ambience"
 
-[node name="Ambience" type="HBoxContainer" parent="." unique_id=652453585]
+[node name="Ambience" type="HBoxContainer" parent="."]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Slider" type="HSlider" parent="Ambience" unique_id=1300648358]
+[node name="Slider" type="HSlider" parent="Ambience"]
 custom_minimum_size = Vector2(280, 0)
 layout_mode = 2
 size_flags_vertical = 4
@@ -71,22 +71,22 @@ max_value = 1.0
 step = 0.1
 value = 1.0
 
-[node name="Value" type="Label" parent="Ambience" unique_id=877056594]
+[node name="Value" type="Label" parent="Ambience"]
 auto_translate_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
 text = "100 %"
 
-[node name="VoiceLabel" type="Label" parent="." unique_id=436418056]
+[node name="VoiceLabel" type="Label" parent="."]
 layout_mode = 2
 text = "Voices"
 
-[node name="Voice" type="HBoxContainer" parent="." unique_id=1424335301]
+[node name="Voice" type="HBoxContainer" parent="."]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Slider" type="HSlider" parent="Voice" unique_id=413818211]
+[node name="Slider" type="HSlider" parent="Voice"]
 custom_minimum_size = Vector2(280, 0)
 layout_mode = 2
 size_flags_vertical = 4
@@ -94,7 +94,7 @@ max_value = 1.0
 step = 0.1
 value = 1.0
 
-[node name="Value" type="Label" parent="Voice" unique_id=1456538535]
+[node name="Value" type="Label" parent="Voice"]
 auto_translate_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2

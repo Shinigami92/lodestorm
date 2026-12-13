@@ -27,76 +27,76 @@ size = Vector3(6.2, 1.5, 2.5)
 [sub_resource type="BoxShape3D" id="Box_7"]
 size = Vector3(6.6, 0.2, 1.1)
 
-[node name="DrillRig" type="Node3D" unique_id=1959164760]
+[node name="DrillRig" type="Node3D"]
 script = ExtResource("1_part")
 display_name = "Frozen drill rig"
 
-[node name="Tower" type="StaticBody3D" parent="." unique_id=1233476495]
+[node name="Tower" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, -0.6)
 
-[node name="Mesh" type="MeshInstance3D" parent="Tower" unique_id=1972149046]
+[node name="Mesh" type="MeshInstance3D" parent="Tower"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_drill_rig")
 part = &"Rig_tower"
 
-[node name="Shape" type="CollisionShape3D" parent="Tower" unique_id=2154893]
+[node name="Shape" type="CollisionShape3D" parent="Tower"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.6, 0)
 shape = SubResource("Box_1")
 
-[node name="Shape2" type="CollisionShape3D" parent="Tower" unique_id=1052383041]
+[node name="Shape2" type="CollisionShape3D" parent="Tower"]
 transform = Transform3D(0.99756, 0.06976, 0, -0.06976, 0.99756, 0, 0, 0, 1, 1.28, 4.56, 0)
 shape = SubResource("Box_2")
 
-[node name="Shape3" type="CollisionShape3D" parent="Tower" unique_id=918921098]
+[node name="Shape3" type="CollisionShape3D" parent="Tower"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.3, 0)
 shape = SubResource("Box_3")
 
-[node name="Ice" type="StaticBody3D" parent="." unique_id=1790916300]
+[node name="Ice" type="StaticBody3D" parent="."]
 transform = Transform3D(0.93969, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.93969, 3.6, 0, 0.2)
 
-[node name="Mesh" type="MeshInstance3D" parent="Ice" unique_id=491840069]
+[node name="Mesh" type="MeshInstance3D" parent="Ice"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_drill_rig")
 part = &"Rig_ice"
 
-[node name="Shape" type="CollisionShape3D" parent="Ice" unique_id=670356883]
+[node name="Shape" type="CollisionShape3D" parent="Ice"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
 shape = SubResource("Box_4")
 
-[node name="Shape2" type="CollisionShape3D" parent="Ice" unique_id=753014683]
+[node name="Shape2" type="CollisionShape3D" parent="Ice"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.2, 0)
 shape = SubResource("Box_5")
 
-[node name="PipeRack" type="StaticBody3D" parent="." unique_id=1643873750]
+[node name="PipeRack" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 3.6)
 
-[node name="Mesh" type="MeshInstance3D" parent="PipeRack" unique_id=576316817]
+[node name="Mesh" type="MeshInstance3D" parent="PipeRack"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_drill_rig")
 part = &"Rig_pipe_rack"
 
-[node name="Shape" type="CollisionShape3D" parent="PipeRack" unique_id=1196684608]
+[node name="Shape" type="CollisionShape3D" parent="PipeRack"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
 shape = SubResource("Box_6")
 
-[node name="Shape2" type="CollisionShape3D" parent="PipeRack" unique_id=1726148811]
+[node name="Shape2" type="CollisionShape3D" parent="PipeRack"]
 transform = Transform3D(0.99255, 0, -0.12187, 0, 1, 0, 0.12187, 0, 0.99255, 0.75, 0.1, 2.3)
 shape = SubResource("Box_7")
 
-[node name="Crate" type="Marker3D" parent="." unique_id=1227851767]
+[node name="Crate" type="Marker3D" parent="."]
 transform = Transform3D(0.25882, 0, 0.96593, 0, 1, 0, -0.96593, 0, 0.25882, -4.4, 0, -2.6)
 script = ExtResource("2_marker")
 kind = 2
 
-[node name="Ore1" type="Marker3D" parent="." unique_id=26132203]
+[node name="Ore1" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, 4.9)
 script = ExtResource("2_marker")
 
-[node name="Ore2" type="Marker3D" parent="." unique_id=521612262]
+[node name="Ore2" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.9, 0, 1.4)
 script = ExtResource("2_marker")
 band = 1
 
-[node name="Ore3" type="Marker3D" parent="." unique_id=1585474181]
+[node name="Ore3" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 0, -5.6)
 script = ExtResource("2_marker")

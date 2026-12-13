@@ -46,39 +46,39 @@ size = Vector3(0.05, 0.13, 0.06)
 material = SubResource("StandardMaterial3D_grip")
 size = Vector3(0.08, 0.1, 0.22)
 
-[node name="Tremor" type="Node3D" unique_id=1573941641]
+[node name="Tremor" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Model" type="Node3D" parent="." unique_id=219850585]
+[node name="Model" type="Node3D" parent="."]
 
-[node name="Tube" type="MeshInstance3D" parent="Model" unique_id=509762363]
+[node name="Tube" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.13, -0.38)
 mesh = SubResource("CylinderMesh_tube")
 
-[node name="Band" type="MeshInstance3D" parent="Model" unique_id=1825698112]
+[node name="Band" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.13, -0.64)
 mesh = SubResource("CylinderMesh_band")
 
-[node name="Breech" type="MeshInstance3D" parent="Model" unique_id=1262100182]
+[node name="Breech" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.02)
 mesh = SubResource("BoxMesh_breech")
 
-[node name="Grip" type="MeshInstance3D" parent="Model" unique_id=1382042860]
+[node name="Grip" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 0.94, 0.342, 0, -0.342, 0.94, 0, 0, 0.04)
 mesh = SubResource("BoxMesh_grip")
 
-[node name="Stock" type="MeshInstance3D" parent="Model" unique_id=1690224452]
+[node name="Stock" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0.22)
 mesh = SubResource("BoxMesh_stock")
 
-[node name="Muzzle" type="Marker3D" parent="." unique_id=2008299186]
+[node name="Muzzle" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, -0.72)
 
-[node name="LandingRing" type="MeshInstance3D" parent="." unique_id=423229403]
+[node name="LandingRing" type="MeshInstance3D" parent="."]
 script = ExtResource("2_ring")
 color = Color(1, 0.5, 0.18, 1)
 
-[node name="AmmoGauge" type="Node3D" parent="." unique_id=1169446850]
+[node name="AmmoGauge" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.081, 0.12, -0.02)
 script = ExtResource("10_gauge")
 size = Vector3(0.004, 0.06, 0.18)
@@ -86,15 +86,15 @@ gap = 0.01
 color = Color(1, 0.5, 0.18, 1)
 energy = 3.0
 
-[node name="DamagePips" type="Node3D" parent="." unique_id=243329939]
+[node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.206, 0.06)
 script = ExtResource("9_pips")
 
-[node name="CapacityPips" type="Node3D" parent="." unique_id=490688304]
+[node name="CapacityPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.206, -0.06)
 script = ExtResource("9_pips")
 lit_color = Color(1, 0.5, 0.18, 1)
 
-[node name="BlastPips" type="Node3D" parent="." unique_id=1496502031]
+[node name="BlastPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.21, -0.2)
 script = ExtResource("9_pips")

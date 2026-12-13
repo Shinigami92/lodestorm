@@ -23,103 +23,103 @@ radius = 0.1
 height = 0.9
 radius = 0.6
 
-[node name="HollisDigSite" type="Node3D" unique_id=1181288302]
+[node name="HollisDigSite" type="Node3D"]
 script = ExtResource("1_part")
 display_name = "Prospector's dig site"
 footprint = 9.0
 prop_radius = 6.0
 
-[node name="Plate" type="MeshInstance3D" parent="." unique_id=686626138]
+[node name="Plate" type="MeshInstance3D" parent="."]
 transform = Transform3D(-0.34202, 0, 0.93969, 0, 1, 0, -0.93969, 0, -0.34202, 4.5, 0, 1.2)
 cast_shadow = 0
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_structures")
 part = &"Drill_plate"
 
-[node name="Tripod" type="StaticBody3D" parent="." unique_id=591372050]
+[node name="Tripod" type="StaticBody3D" parent="."]
 transform = Transform3D(-0.34202, 0, 0.93969, 0, 1, 0, -0.93969, 0, -0.34202, 4.5, 0, 1.2)
 
-[node name="Mesh" type="MeshInstance3D" parent="Tripod" unique_id=1811715204]
+[node name="Mesh" type="MeshInstance3D" parent="Tripod"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_structures")
 part = &"Drill_tripod"
 
-[node name="Shape" type="CollisionShape3D" parent="Tripod" unique_id=761068653]
+[node name="Shape" type="CollisionShape3D" parent="Tripod"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("Box_1")
 
-[node name="Spool" type="StaticBody3D" parent="." unique_id=1470192923]
+[node name="Spool" type="StaticBody3D" parent="."]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -3.4, 0, 2.2)
 
-[node name="Mesh" type="MeshInstance3D" parent="Spool" unique_id=1978657649]
+[node name="Mesh" type="MeshInstance3D" parent="Spool"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Cable_spool"
 
-[node name="Shape" type="CollisionShape3D" parent="Spool" unique_id=1437424191]
+[node name="Shape" type="CollisionShape3D" parent="Spool"]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0.66, 0)
 shape = SubResource("Box_2")
 
-[node name="WorkLight" type="StaticBody3D" parent="." unique_id=1093605778]
+[node name="WorkLight" type="StaticBody3D" parent="."]
 transform = Transform3D(-0.57358, 0, 0.81915, 0, 1, 0, -0.81915, 0, -0.57358, -0.9, 0, 4.4)
 
-[node name="Mesh" type="MeshInstance3D" parent="WorkLight" unique_id=417273681]
+[node name="Mesh" type="MeshInstance3D" parent="WorkLight"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Work_light"
 
-[node name="Shape" type="CollisionShape3D" parent="WorkLight" unique_id=1092394755]
+[node name="Shape" type="CollisionShape3D" parent="WorkLight"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08, 0)
 shape = SubResource("Box_3")
 
-[node name="Rock1" type="StaticBody3D" parent="." unique_id=526714784]
+[node name="Rock1" type="StaticBody3D" parent="."]
 transform = Transform3D(0.86603, 0, 0.5, 0, 1, 0, -0.5, 0, 0.86603, -4.3, 0, -1.8)
 
-[node name="Mesh" type="MeshInstance3D" parent="Rock1" unique_id=1882348304]
+[node name="Mesh" type="MeshInstance3D" parent="Rock1"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_rocks")
 part = &"Boulder_a"
 
-[node name="Shape" type="CollisionShape3D" parent="Rock1" unique_id=2019009264]
+[node name="Shape" type="CollisionShape3D" parent="Rock1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("Box_4")
 
-[node name="Stake1" type="MeshInstance3D" parent="." unique_id=1255476479]
+[node name="Stake1" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 0, -3.4)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Stake"
 
-[node name="Stake2" type="MeshInstance3D" parent="." unique_id=423247318]
+[node name="Stake2" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.93969, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.93969, -2.2, 0, 3.9)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Stake"
 
-[node name="Stake3" type="MeshInstance3D" parent="." unique_id=792818568]
+[node name="Stake3" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.98481, 0, 0.17365, 0, 1, 0, -0.17365, 0, 0.98481, 0.6, 0, 4.6)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Stake"
 
-[node name="Stake4" type="MeshInstance3D" parent="." unique_id=357830968]
+[node name="Stake4" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.81915, 0, 0.57358, 0, 1, 0, -0.57358, 0, 0.81915, 5, 0, 0.9)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Stake"
 
-[node name="Stake5" type="MeshInstance3D" parent="." unique_id=766915331]
+[node name="Stake5" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.99619, 0, 0.08716, 0, 1, 0, -0.08716, 0, 0.99619, -4.7, 0, 0.6)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Stake"
 
-[node name="Vein" type="Marker3D" parent="." unique_id=1802176022]
+[node name="Vein" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, 0, 2.6)
 script = ExtResource("2_marker")
 band = 1
 
-[node name="Nest" type="Marker3D" parent="." unique_id=1705566585]
+[node name="Nest" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2, 0, -1)
 script = ExtResource("2_marker")
 kind = 4

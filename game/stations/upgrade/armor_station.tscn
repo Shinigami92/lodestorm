@@ -51,76 +51,76 @@ material = SubResource("StandardMaterial3D_highlight")
 inner_radius = 0.66
 outer_radius = 0.72
 
-[node name="ArmorStation" type="Node3D" unique_id=880017240 node_paths=PackedStringArray("view_focus")]
+[node name="ArmorStation" type="Node3D" node_paths=PackedStringArray("view_focus")]
 script = ExtResource("1_script")
 view_height = 2.6
 view_focus = NodePath("Focus")
 
-[node name="Plate" type="MeshInstance3D" parent="." unique_id=707578984]
+[node name="Plate" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
 mesh = SubResource("CylinderMesh_plate")
 
-[node name="Ring" type="MeshInstance3D" parent="." unique_id=1047758312]
+[node name="Ring" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
 layers = 4
 mesh = SubResource("TorusMesh_ring")
 
-[node name="PostLeft" type="StaticBody3D" parent="." unique_id=262996447]
+[node name="PostLeft" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 1.2, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PostLeft" unique_id=718306798]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PostLeft"]
 shape = SubResource("BoxShape3D_post")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="PostLeft" unique_id=1861895846]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="PostLeft"]
 mesh = SubResource("BoxMesh_post")
 
-[node name="Strip" type="MeshInstance3D" parent="PostLeft" unique_id=1416014945]
+[node name="Strip" type="MeshInstance3D" parent="PostLeft"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07, 0, 0.07)
 mesh = SubResource("BoxMesh_strip")
 
-[node name="PostRight" type="StaticBody3D" parent="." unique_id=188266280]
+[node name="PostRight" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 1.2, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PostRight" unique_id=521566855]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PostRight"]
 shape = SubResource("BoxShape3D_post")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="PostRight" unique_id=11643612]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="PostRight"]
 mesh = SubResource("BoxMesh_post")
 
-[node name="Strip" type="MeshInstance3D" parent="PostRight" unique_id=298435585]
+[node name="Strip" type="MeshInstance3D" parent="PostRight"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07, 0, 0.07)
 mesh = SubResource("BoxMesh_strip")
 
-[node name="Beam" type="MeshInstance3D" parent="." unique_id=1528609898]
+[node name="Beam" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.43, 0)
 mesh = SubResource("BoxMesh_beam")
 
-[node name="Light" type="OmniLight3D" parent="." unique_id=134926366]
+[node name="Light" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0.5)
 light_color = Color(0.3, 0.85, 1, 1)
 light_energy = 0.6
 omni_range = 3.0
 
-[node name="Suit" type="Node3D" parent="." unique_id=372351483]
+[node name="Suit" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
 script = ExtResource("5_part")
 item = ExtResource("6_armor")
 pick_radius = 0.45
 card_offset = Vector2(1.05, 0.25)
 
-[node name="Focus" type="Marker3D" parent="." unique_id=267456107]
+[node name="Focus" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.2, 0)
 
-[node name="Use" type="Node3D" parent="." unique_id=2023158446]
+[node name="Use" type="Node3D" parent="."]
 script = ExtResource("4_use")
 interact_range = 2.0
 
-[node name="Highlight" type="MeshInstance3D" parent="Use" unique_id=194187328]
+[node name="Highlight" type="MeshInstance3D" parent="Use"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
 visible = false
 mesh = SubResource("TorusMesh_highlight")
 
-[node name="Card" parent="." unique_id=1593576138 instance=ExtResource("2_panel")]
+[node name="Card" parent="." instance=ExtResource("2_panel")]
 menu = ExtResource("3_card")
 size = Vector2(1, 1.2)
 pixels_per_meter = 500.0

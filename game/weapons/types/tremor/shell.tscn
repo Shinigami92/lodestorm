@@ -15,9 +15,9 @@ height = 0.24
 radial_segments = 12
 rings = 6
 
-[node name="Shell" type="Node3D" unique_id=1154876572]
+[node name="Shell" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=638515990]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
 cast_shadow = 0
 mesh = SubResource("SphereMesh_shell")

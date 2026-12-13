@@ -13,49 +13,49 @@ size = Vector3(8, 0.9, 1.6)
 [sub_resource type="BoxMesh" id="BoxMesh_prop"]
 material = ExtResource("mat_prop")
 
-[node name="MessHall" type="Node3D" unique_id=1543978167]
+[node name="MessHall" type="Node3D"]
 
-[node name="Sign" parent="." unique_id=134758128 instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.95, -14.47)
 text = "Mess hall"
 color = Color(1, 0.8, 0.4, 1)
 font_size = 56
 
-[node name="Table1" type="StaticBody3D" parent="." unique_id=276363876]
+[node name="Table1" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, -7)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Table1" unique_id=574799080]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Table1"]
 shape = SubResource("BoxShape3D_n_8x0_9x1_6")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Table1" unique_id=795433515]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Table1"]
 transform = Transform3D(8, 0, 0, 0, 0.9, 0, 0, 0, 1.6, 0, 0, 0)
 mesh = SubResource("BoxMesh_prop")
 
-[node name="Table2" type="StaticBody3D" parent="." unique_id=747095406]
+[node name="Table2" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 7)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Table2" unique_id=1789489040]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Table2"]
 shape = SubResource("BoxShape3D_n_8x0_9x1_6")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Table2" unique_id=263951393]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Table2"]
 transform = Transform3D(8, 0, 0, 0, 0.9, 0, 0, 0, 1.6, 0, 0, 0)
 mesh = SubResource("BoxMesh_prop")
 
-[node name="Cook" parent="." unique_id=336306540 node_paths=PackedStringArray("work_spots") instance=ExtResource("90_npc")]
+[node name="Cook" parent="." node_paths=PackedStringArray("work_spots") instance=ExtResource("90_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, -7)
 profile = ExtResource("91_profile")
 work_spots = [NodePath("../CookTable"), NodePath("../CookWindow")]
 
-[node name="CookTable" type="Marker3D" parent="." unique_id=358797818]
+[node name="CookTable" type="Marker3D" parent="."]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, -5.6)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"Tap"])
 
-[node name="CookWindow" type="Marker3D" parent="." unique_id=1537993066]
+[node name="CookWindow" type="Marker3D" parent="."]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -5, 0, -12.4)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"LookAround", &"CheckWrist"])
 
-[node name="MessTable" type="Marker3D" parent="." unique_id=935822909]
+[node name="MessTable" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6, 0, -5.2)
 script = ExtResource("96_talk_spot")

@@ -69,63 +69,63 @@ height = 0.036
 radial_segments = 12
 rings = 6
 
-[node name="Fulgen" type="Node3D" unique_id=1314341727]
+[node name="Fulgen" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Model" type="Node3D" parent="." unique_id=75040167]
+[node name="Model" type="Node3D" parent="."]
 
-[node name="Body" type="MeshInstance3D" parent="Model" unique_id=1249634005]
+[node name="Body" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.04)
 mesh = SubResource("BoxMesh_body")
 
-[node name="Grip" type="MeshInstance3D" parent="Model" unique_id=1401957395]
+[node name="Grip" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 0.94, 0.342, 0, -0.342, 0.94, 0, -0.02, 0.06)
 mesh = SubResource("BoxMesh_grip")
 
-[node name="Rod" type="MeshInstance3D" parent="Model" unique_id=590180834]
+[node name="Rod" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.13, -0.32)
 mesh = SubResource("CylinderMesh_rod")
 
-[node name="Coil1" type="MeshInstance3D" parent="Model" unique_id=819590250]
+[node name="Coil1" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.13, -0.24)
 mesh = SubResource("TorusMesh_coil")
 
-[node name="Coil2" type="MeshInstance3D" parent="Model" unique_id=1077427140]
+[node name="Coil2" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.13, -0.295)
 mesh = SubResource("TorusMesh_coil")
 
-[node name="Coil3" type="MeshInstance3D" parent="Model" unique_id=2065377413]
+[node name="Coil3" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.13, -0.35)
 mesh = SubResource("TorusMesh_coil")
 
-[node name="Coil4" type="MeshInstance3D" parent="Model" unique_id=677943080]
+[node name="Coil4" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.13, -0.405)
 mesh = SubResource("TorusMesh_coil")
 
-[node name="ProngLeft" type="MeshInstance3D" parent="Model" unique_id=2085807660]
+[node name="ProngLeft" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -0.035, 0.13, -0.5)
 mesh = SubResource("CylinderMesh_prong")
 
-[node name="ProngRight" type="MeshInstance3D" parent="Model" unique_id=104323042]
+[node name="ProngRight" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0.035, 0.13, -0.5)
 mesh = SubResource("CylinderMesh_prong")
 
-[node name="TipLeft" type="MeshInstance3D" parent="Model" unique_id=1534680834]
+[node name="TipLeft" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.035, 0.13, -0.58)
 mesh = SubResource("SphereMesh_tip")
 
-[node name="TipRight" type="MeshInstance3D" parent="Model" unique_id=961531297]
+[node name="TipRight" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.035, 0.13, -0.58)
 mesh = SubResource("SphereMesh_tip")
 
-[node name="Muzzle" type="Marker3D" parent="." unique_id=557260134]
+[node name="Muzzle" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, -0.6)
 
-[node name="Arc" type="Node3D" parent="." unique_id=311132453]
+[node name="Arc" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, -0.6)
 script = ExtResource("2_arc")
 
-[node name="AmmoGauge" type="Node3D" parent="." unique_id=2099453381]
+[node name="AmmoGauge" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.052, 0.12, -0.04)
 script = ExtResource("10_gauge")
 size = Vector3(0.004, 0.06, 0.26)
@@ -133,20 +133,20 @@ gap = 0.006
 segments = 10
 energy = 3.0
 
-[node name="DamagePips" type="Node3D" parent="." unique_id=464647345]
+[node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.03, 0.188, 0.07)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="CapacityPips" type="Node3D" parent="." unique_id=527602419]
+[node name="CapacityPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.03, 0.188, -0.09)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 lit_color = Color(1, 0.86, 0.66, 1)
 
-[node name="JumpsPips" type="Node3D" parent="." unique_id=178018636]
+[node name="JumpsPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.03, 0.188, -0.09)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)

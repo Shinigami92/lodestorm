@@ -25,66 +25,66 @@ size = Vector3(0.55, 0.45, 0.55)
 [sub_resource type="BoxShape3D" id="BoxShape3D_back"]
 size = Vector3(0.1, 0.75, 0.55)
 
-[node name="Cockpit" type="Node3D" unique_id=811964206]
+[node name="Cockpit" type="Node3D"]
 
-[node name="Sign" parent="." unique_id=1605952583 instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
 transform = Transform3D(0.817, 0, 0.576, 0, 1, 0, -0.576, 0, 0.817, -3.339, 2.3, -10.646)
 text = "Cockpit"
 color = Color(0.35, 0.7, 1, 1)
 font_size = 56
 
-[node name="Console" type="StaticBody3D" parent="." unique_id=93304070]
+[node name="Console" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.95, 0.55, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Console" unique_id=2111978026]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Console"]
 shape = SubResource("BoxShape3D_n_1_2x1_1x8")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Console" unique_id=474887068]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Console"]
 transform = Transform3D(1.2, 0, 0, 0, 1.1, 0, 0, 0, 8, 0, 0, 0)
 mesh = SubResource("BoxMesh_prop")
 
-[node name="Screen" type="MeshInstance3D" parent="." unique_id=723771263]
+[node name="Screen" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.1, 0, 0, 0, 0.6, 0, 0, 0, 7.6, -8.5, 1.4, 0)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_screen")
 
-[node name="PilotSeat" type="StaticBody3D" parent="." unique_id=2097580927]
+[node name="PilotSeat" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.45, 0, -1.5)
 
-[node name="Seat" type="CollisionShape3D" parent="PilotSeat" unique_id=1451784869]
+[node name="Seat" type="CollisionShape3D" parent="PilotSeat"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.225, 0)
 shape = SubResource("BoxShape3D_seat")
 
-[node name="SeatMesh" type="MeshInstance3D" parent="PilotSeat" unique_id=336924726]
+[node name="SeatMesh" type="MeshInstance3D" parent="PilotSeat"]
 transform = Transform3D(0.55, 0, 0, 0, 0.45, 0, 0, 0, 0.55, 0, 0.225, 0)
 mesh = SubResource("BoxMesh_prop")
 
-[node name="Back" type="CollisionShape3D" parent="PilotSeat" unique_id=2072696863]
+[node name="Back" type="CollisionShape3D" parent="PilotSeat"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0.825, 0)
 shape = SubResource("BoxShape3D_back")
 
-[node name="BackMesh" type="MeshInstance3D" parent="PilotSeat" unique_id=1064486002]
+[node name="BackMesh" type="MeshInstance3D" parent="PilotSeat"]
 transform = Transform3D(0.1, 0, 0, 0, 0.75, 0, 0, 0, 0.55, 0.32, 0.825, 0)
 mesh = SubResource("BoxMesh_prop")
 
-[node name="CopilotSeat" type="StaticBody3D" parent="." unique_id=450061571]
+[node name="CopilotSeat" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.45, 0, 1.5)
 
-[node name="Seat" type="CollisionShape3D" parent="CopilotSeat" unique_id=1729643696]
+[node name="Seat" type="CollisionShape3D" parent="CopilotSeat"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.225, 0)
 shape = SubResource("BoxShape3D_seat")
 
-[node name="SeatMesh" type="MeshInstance3D" parent="CopilotSeat" unique_id=722864893]
+[node name="SeatMesh" type="MeshInstance3D" parent="CopilotSeat"]
 transform = Transform3D(0.55, 0, 0, 0, 0.45, 0, 0, 0, 0.55, 0, 0.225, 0)
 mesh = SubResource("BoxMesh_prop")
 
-[node name="Back" type="CollisionShape3D" parent="CopilotSeat" unique_id=1775329232]
+[node name="Back" type="CollisionShape3D" parent="CopilotSeat"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32, 0.825, 0)
 shape = SubResource("BoxShape3D_back")
 
-[node name="BackMesh" type="MeshInstance3D" parent="CopilotSeat" unique_id=708796650]
+[node name="BackMesh" type="MeshInstance3D" parent="CopilotSeat"]
 transform = Transform3D(0.1, 0, 0, 0, 0.75, 0, 0, 0, 0.55, 0.32, 0.825, 0)
 mesh = SubResource("BoxMesh_prop")
 
-[node name="FlightConsole" parent="." unique_id=1217063648 instance=ExtResource("18_flight_console")]
+[node name="FlightConsole" parent="." instance=ExtResource("18_flight_console")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.75, 0, 0)

@@ -38,37 +38,37 @@ height = 0.06
 radial_segments = 24
 rings = 1
 
-[node name="HoloTable" type="Node3D" unique_id=1335504735]
+[node name="HoloTable" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Base" type="StaticBody3D" parent="." unique_id=1190338295]
+[node name="Base" type="StaticBody3D" parent="."]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Base" unique_id=1341959114]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Base"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("CylinderShape3D_base")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Base" unique_id=467468875]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Base"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 mesh = SubResource("CylinderMesh_base")
 
-[node name="Emitter" type="MeshInstance3D" parent="." unique_id=948840715]
+[node name="Emitter" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 cast_shadow = 0
 mesh = SubResource("TorusMesh_emitter")
 
-[node name="Lens" type="MeshInstance3D" parent="." unique_id=351214899]
+[node name="Lens" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.93, 0)
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_lens")
 
-[node name="Hologram" type="Node3D" parent="." unique_id=167788239]
+[node name="Hologram" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0)
 
-[node name="Content" type="Node3D" parent="Hologram" unique_id=425364841]
+[node name="Content" type="Node3D" parent="Hologram"]
 
-[node name="Markers" type="Node3D" parent="Hologram" unique_id=1778419358]
+[node name="Markers" type="Node3D" parent="Hologram"]
 
-[node name="Light" type="OmniLight3D" parent="." unique_id=58542736]
+[node name="Light" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
 light_color = Color(0.3, 0.85, 1, 1)
 light_energy = 0.8

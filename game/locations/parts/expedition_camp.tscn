@@ -36,86 +36,86 @@ emission_enabled = true
 emission = Color(1, 0.7, 0.3, 1)
 emission_energy_multiplier = 6.0
 
-[node name="ExpeditionCamp" type="Node3D" unique_id=1276642808]
+[node name="ExpeditionCamp" type="Node3D"]
 script = ExtResource("1_y6vo7")
 display_name = "Expedition camp"
 footprint = 10.0
 prop_radius = 5.0
 area_kinds = Array[int]([1, 2, 6])
 
-[node name="Pod" type="StaticBody3D" parent="." unique_id=866681224]
+[node name="Pod" type="StaticBody3D" parent="."]
 transform = Transform3D(-0.86603, 0, -0.5, 0, 1, 0, 0.5, 0, -0.86603, -0.4, 0, 1.4)
 
-[node name="Mesh" type="MeshInstance3D" parent="Pod" unique_id=163578908]
+[node name="Mesh" type="MeshInstance3D" parent="Pod"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_structures")
 part = &"Survival_pod"
 
-[node name="Shape" type="CollisionShape3D" parent="Pod" unique_id=39370552]
+[node name="Shape" type="CollisionShape3D" parent="Pod"]
 transform = Transform3D(0.06976, 0.99756, 0, -0.99756, 0.06976, 0, 0, 0, 1, 0, 1.1, 0)
 shape = SubResource("Box_1")
 
-[node name="Mast" type="StaticBody3D" parent="." unique_id=1502721629]
+[node name="Mast" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 0, -1.4)
 
-[node name="Mesh" type="MeshInstance3D" parent="Mast" unique_id=2147301802]
+[node name="Mesh" type="MeshInstance3D" parent="Mast"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_structures")
 part = &"Expedition_mast"
 
-[node name="Shape" type="CollisionShape3D" parent="Mast" unique_id=195675694]
+[node name="Shape" type="CollisionShape3D" parent="Mast"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.95, 0)
 shape = SubResource("Box_2")
 
-[node name="Supplies1" type="StaticBody3D" parent="." unique_id=1350105770]
+[node name="Supplies1" type="StaticBody3D" parent="."]
 transform = Transform3D(0.96593, 0, 0.25882, 0, 1, 0, -0.25882, 0, 0.96593, 2.6, 0, 2.6)
 
-[node name="Mesh" type="MeshInstance3D" parent="Supplies1" unique_id=1860169934]
+[node name="Mesh" type="MeshInstance3D" parent="Supplies1"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Crate_small"
 
-[node name="Shape" type="CollisionShape3D" parent="Supplies1" unique_id=1499013733]
+[node name="Shape" type="CollisionShape3D" parent="Supplies1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
 shape = SubResource("Box_3")
 
-[node name="Supplies2" type="StaticBody3D" parent="." unique_id=361788804]
+[node name="Supplies2" type="StaticBody3D" parent="."]
 transform = Transform3D(0.90631, 0, -0.42262, 0, 1, 0, 0.42262, 0, 0.90631, 3.3, 0, 1.6)
 
-[node name="Mesh" type="MeshInstance3D" parent="Supplies2" unique_id=2025142577]
+[node name="Mesh" type="MeshInstance3D" parent="Supplies2"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Crate_small"
 
-[node name="Shape" type="CollisionShape3D" parent="Supplies2" unique_id=1648233920]
+[node name="Shape" type="CollisionShape3D" parent="Supplies2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
 shape = SubResource("Box_4")
 
-[node name="Barrel1" type="StaticBody3D" parent="." unique_id=1383562006]
+[node name="Barrel1" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 2.75)
 
-[node name="Mesh" type="MeshInstance3D" parent="Barrel1" unique_id=1908007463]
+[node name="Mesh" type="MeshInstance3D" parent="Barrel1"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Barrel_a"
 
-[node name="Shape" type="CollisionShape3D" parent="Barrel1" unique_id=955713438]
+[node name="Shape" type="CollisionShape3D" parent="Barrel1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("Box_5")
 
-[node name="Barrel2" type="StaticBody3D" parent="." unique_id=162358959]
+[node name="Barrel2" type="StaticBody3D" parent="."]
 transform = Transform3D(0.5, 0, 0.86603, 0, 1, 0, -0.86603, 0, 0.5, 1.5, 0, 3.7)
 
-[node name="Mesh" type="MeshInstance3D" parent="Barrel2" unique_id=413596221]
+[node name="Mesh" type="MeshInstance3D" parent="Barrel2"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Barrel_b"
 
-[node name="Shape" type="CollisionShape3D" parent="Barrel2" unique_id=198080974]
+[node name="Shape" type="CollisionShape3D" parent="Barrel2"]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, 0.24, 0)
 shape = SubResource("Box_6")
 
-[node name="Beacon" type="MeshInstance3D" parent="." unique_id=183395092]
+[node name="Beacon" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 3.75, -1.4)
 material_override = SubResource("StandardMaterial3D_kbt1b")
 script = ExtResource("2_75e4b")
@@ -123,12 +123,12 @@ model = ExtResource("kit_structures")
 part = &"Expedition_lens"
 cover = false
 
-[node name="Glow" type="OmniLight3D" parent="Beacon" unique_id=849608232]
+[node name="Glow" type="OmniLight3D" parent="Beacon"]
 light_color = Color(1, 0.7, 0.3, 1)
 light_energy = 1.5
 omni_range = 7.0
 
-[node name="QuestAnchor" type="Marker3D" parent="." unique_id=2024600418]
+[node name="QuestAnchor" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4, 0, -2.6)
 script = ExtResource("3_fciw1")
 kind = 3

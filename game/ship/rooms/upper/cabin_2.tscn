@@ -17,36 +17,36 @@ size = Vector3(1, 2, 0.6)
 [sub_resource type="BoxMesh" id="BoxMesh_locker"]
 material = ExtResource("mat_locker")
 
-[node name="Cabin2" type="Node3D" unique_id=177822150]
+[node name="Cabin2" type="Node3D"]
 
-[node name="Sign" parent="." unique_id=1414638061 instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.75, -5.72)
 text = "Cabin 2"
 color = Color(1, 0.72, 0.48, 1)
 font_size = 36
 anchor = 1
 
-[node name="Bed" type="StaticBody3D" parent="." unique_id=2053350408]
+[node name="Bed" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.75, 0.25, 4.45)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed" unique_id=312384219]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed"]
 shape = SubResource("BoxShape3D_n_1_2x0_5x2_2")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed" unique_id=758637147]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed"]
 transform = Transform3D(1.2, 0, 0, 0, 0.5, 0, 0, 0, 2.2, 0, 0, 0)
 mesh = SubResource("BoxMesh_bed")
 
-[node name="Locker" type="StaticBody3D" parent="." unique_id=1525733710]
+[node name="Locker" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.95, 1, 5.35)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Locker" unique_id=132422091]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Locker"]
 shape = SubResource("BoxShape3D_n_1x2x0_6")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Locker" unique_id=100824011]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Locker"]
 transform = Transform3D(1, 0, 0, 0, 2, 0, 0, 0, 0.6, 0, 0, 0)
 mesh = SubResource("BoxMesh_locker")
 
-[node name="BedStation" parent="." unique_id=124047411 node_paths=PackedStringArray("bed") instance=ExtResource("19_bed")]
+[node name="BedStation" parent="." node_paths=PackedStringArray("bed") instance=ExtResource("19_bed")]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1.75, 0, 4.45)
 number = 2
 bed = NodePath("../Bed")

@@ -39,35 +39,35 @@ albedo_color = Color(1, 0.75, 0.3, 1)
 material = SubResource("StandardMaterial3D_highlight")
 size = Vector3(1.9, 0.02, 0.8)
 
-[node name="WeaponStation" type="Node3D" unique_id=984169964 node_paths=PackedStringArray("view_focus")]
+[node name="WeaponStation" type="Node3D" node_paths=PackedStringArray("view_focus")]
 script = ExtResource("1_script")
 weapons = ExtResource("2_weapons")
 view_height = 3.0
 view_focus = NodePath("Focus")
 
-[node name="Bench" type="StaticBody3D" parent="." unique_id=915817861]
+[node name="Bench" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Bench" unique_id=575863273]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bench"]
 shape = SubResource("BoxShape3D_bench")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Bench" unique_id=1974989340]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bench"]
 mesh = SubResource("BoxMesh_bench")
 
-[node name="Strip" type="MeshInstance3D" parent="Bench" unique_id=154095917]
+[node name="Strip" type="MeshInstance3D" parent="Bench"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.35)
 mesh = SubResource("BoxMesh_strip")
 
-[node name="BenchSpot" type="Node3D" parent="." unique_id=636294055]
+[node name="BenchSpot" type="Node3D" parent="."]
 transform = Transform3D(-3.6199901e-06, 0, -1, 0, 1, 0, 1, 0, -3.6199901e-06, 0, 0.92, 0)
 
-[node name="Light" type="OmniLight3D" parent="." unique_id=70146722]
+[node name="Light" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0.3)
 light_color = Color(0.3, 0.85, 1, 1)
 light_energy = 0.5
 omni_range = 3.0
 
-[node name="Rack" type="Node3D" parent="." unique_id=1909850807 node_paths=PackedStringArray("panel")]
+[node name="Rack" type="Node3D" parent="." node_paths=PackedStringArray("panel")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, -1.25)
 script = ExtResource("6_rack")
 weapons = ExtResource("2_weapons")
@@ -79,23 +79,23 @@ grow_up = true
 panel = NodePath("Panel")
 margin = 0.15
 
-[node name="Panel" type="MeshInstance3D" parent="Rack" unique_id=54999467]
+[node name="Panel" type="MeshInstance3D" parent="Rack"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.07)
 mesh = SubResource("BoxMesh_panel")
 
-[node name="Focus" type="Marker3D" parent="." unique_id=2054417855]
+[node name="Focus" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.25, -0.5)
 
-[node name="Use" type="Node3D" parent="." unique_id=420584895]
+[node name="Use" type="Node3D" parent="."]
 script = ExtResource("5_use")
 footprint = Vector2(1.8, 0.7)
 
-[node name="Highlight" type="MeshInstance3D" parent="Use" unique_id=1593807242]
+[node name="Highlight" type="MeshInstance3D" parent="Use"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.91, 0)
 visible = false
 mesh = SubResource("BoxMesh_highlight")
 
-[node name="Card" parent="." unique_id=1430959419 instance=ExtResource("3_panel")]
+[node name="Card" parent="." instance=ExtResource("3_panel")]
 menu = ExtResource("4_card")
 size = Vector2(1, 1.2)
 pixels_per_meter = 500.0

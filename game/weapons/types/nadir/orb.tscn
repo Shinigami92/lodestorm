@@ -26,18 +26,18 @@ height = 0.48
 radial_segments = 12
 rings = 6
 
-[node name="Orb" type="Node3D" unique_id=685712945]
+[node name="Orb" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Core" type="MeshInstance3D" parent="." unique_id=1234546385]
+[node name="Core" type="MeshInstance3D" parent="."]
 cast_shadow = 0
 mesh = SubResource("SphereMesh_core")
 
-[node name="Shell" type="MeshInstance3D" parent="." unique_id=950063347]
+[node name="Shell" type="MeshInstance3D" parent="."]
 cast_shadow = 0
 mesh = SubResource("SphereMesh_shell")
 
-[node name="Light" type="OmniLight3D" parent="." unique_id=1909636860]
+[node name="Light" type="OmniLight3D" parent="."]
 light_color = Color(1, 0.72, 0.3, 1)
 light_energy = 1.5
 omni_range = 3.0

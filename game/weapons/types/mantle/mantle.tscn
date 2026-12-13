@@ -54,61 +54,61 @@ outer_radius = 0.075
 rings = 20
 ring_segments = 8
 
-[node name="Mantle" type="Node3D" unique_id=1231108647]
+[node name="Mantle" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Model" type="Node3D" parent="." unique_id=1239976265]
+[node name="Model" type="Node3D" parent="."]
 
-[node name="Plate" type="MeshInstance3D" parent="Model" unique_id=197874770]
+[node name="Plate" type="MeshInstance3D" parent="Model"]
 mesh = SubResource("BoxMesh_plate")
 
-[node name="RimTop" type="MeshInstance3D" parent="Model" unique_id=2008132829]
+[node name="RimTop" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.27, 0)
 mesh = SubResource("BoxMesh_rim")
 
-[node name="RimBottom" type="MeshInstance3D" parent="Model" unique_id=743436385]
+[node name="RimBottom" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.27, 0)
 mesh = SubResource("BoxMesh_rim")
 
-[node name="SideLeft" type="MeshInstance3D" parent="Model" unique_id=334332805]
+[node name="SideLeft" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0, 0)
 mesh = SubResource("BoxMesh_side")
 
-[node name="SideRight" type="MeshInstance3D" parent="Model" unique_id=933215206]
+[node name="SideRight" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 0, 0)
 mesh = SubResource("BoxMesh_side")
 
-[node name="Strap" type="MeshInstance3D" parent="Model" unique_id=1695496255]
+[node name="Strap" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.055)
 mesh = SubResource("BoxMesh_strap")
 
-[node name="Housing" type="MeshInstance3D" parent="Model" unique_id=1960288606]
+[node name="Housing" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.02, -0.025)
 mesh = SubResource("TorusMesh_housing")
 
-[node name="Emitter" type="MeshInstance3D" parent="Model" unique_id=137622212]
+[node name="Emitter" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.02, -0.03)
 mesh = SubResource("TorusMesh_emitter")
 
-[node name="DamagePips" type="Node3D" parent="Model" unique_id=2108771583]
+[node name="DamagePips" type="Node3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, -0.025)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="CapacityPips" type="Node3D" parent="Model" unique_id=855853310]
+[node name="CapacityPips" type="Node3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.18, -0.025)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="ArcPips" type="Node3D" parent="Model" unique_id=2127028773]
+[node name="ArcPips" type="Node3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.21, -0.025)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="AmmoGauge" type="Node3D" parent="." unique_id=1181220543]
+[node name="AmmoGauge" type="Node3D" parent="."]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0.2, -0.025)
 script = ExtResource("10_gauge")
 size = Vector3(0.03, 0.03, 0.3)

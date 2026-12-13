@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://csh65iwr7ss8w" path="res://game/stations/bed/bed_card.gd" id="1_script"]
 [ext_resource type="Theme" uid="uid://jh0kgjpj5o31" path="res://assets/ui/terminal_theme.tres" id="2_theme"]
 
-[node name="BedCard" type="PanelContainer" unique_id=2020972817]
+[node name="BedCard" type="PanelContainer"]
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
@@ -14,34 +14,34 @@ theme = ExtResource("2_theme")
 theme_type_variation = &"Card"
 script = ExtResource("1_script")
 
-[node name="Layout" type="VBoxContainer" parent="." unique_id=1455472898]
+[node name="Layout" type="VBoxContainer" parent="."]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Title" type="Label" parent="Layout" unique_id=1438820558]
+[node name="Title" type="Label" parent="Layout"]
 layout_mode = 2
 theme_type_variation = &"CardTitle"
 text = "Your bunk"
 
-[node name="Note" type="Label" parent="Layout" unique_id=2095918929]
+[node name="Note" type="Label" parent="Layout"]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardText"
 autowrap_mode = 3
 
-[node name="Buttons" type="HFlowContainer" parent="Layout" unique_id=21778018]
+[node name="Buttons" type="HFlowContainer" parent="Layout"]
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 8
 
-[node name="Sleep" type="Button" parent="Layout/Buttons" unique_id=1738847643]
+[node name="Sleep" type="Button" parent="Layout/Buttons"]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0
 text = "Sleep"
 
-[node name="Close" type="Button" parent="Layout/Buttons" unique_id=1611081083]
+[node name="Close" type="Button" parent="Layout/Buttons"]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0

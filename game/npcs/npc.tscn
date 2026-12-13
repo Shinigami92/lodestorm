@@ -34,47 +34,47 @@ height = 0.2
 radial_segments = 16
 rings = 8
 
-[node name="Npc" type="Node3D" unique_id=1402940222 node_paths=PackedStringArray("view_focus")]
+[node name="Npc" type="Node3D" node_paths=PackedStringArray("view_focus")]
 script = ExtResource("1_script")
 view_height = 3.2
 view_focus = NodePath("Focus")
 
-[node name="Body" parent="." unique_id=39348053 instance=ExtResource("2_body")]
+[node name="Body" parent="." instance=ExtResource("2_body")]
 
-[node name="Part" type="Node3D" parent="." unique_id=760951573]
+[node name="Part" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
 script = ExtResource("4_part")
 pick_radius = 0.5
 card_offset = Vector2(1, -0.3)
 
-[node name="Focus" type="Marker3D" parent="." unique_id=1283045660]
+[node name="Focus" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 1.3, 0)
 
-[node name="Use" type="Node3D" parent="." unique_id=183303261]
+[node name="Use" type="Node3D" parent="."]
 script = ExtResource("5_use")
 interact_range = 1.8
 
-[node name="Highlight" type="MeshInstance3D" parent="Use" unique_id=1118710205]
+[node name="Highlight" type="MeshInstance3D" parent="Use"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
 visible = false
 cast_shadow = 0
 mesh = SubResource("TorusMesh_highlight")
 
-[node name="NewMarker" type="Node3D" parent="." unique_id=543776031]
+[node name="NewMarker" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4, 0)
 
-[node name="Diamond" type="MeshInstance3D" parent="NewMarker" unique_id=584932970]
+[node name="Diamond" type="MeshInstance3D" parent="NewMarker"]
 transform = Transform3D(0.707107, -0.707107, 0, 0.707107, 0.707107, 0, 0, 0, 1, 0, 0, 0)
 layers = 8
 cast_shadow = 0
 mesh = SubResource("BoxMesh_new")
 
-[node name="Round" type="MeshInstance3D" parent="NewMarker" unique_id=1642872962]
+[node name="Round" type="MeshInstance3D" parent="NewMarker"]
 layers = 8
 cast_shadow = 0
 mesh = SubResource("SphereMesh_news")
 
-[node name="Light" type="SpotLight3D" parent="." unique_id=1821172154]
+[node name="Light" type="SpotLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 3.2, 0.6)
 light_color = Color(1, 0.93, 0.85, 1)
 light_energy = 3.0
@@ -82,13 +82,13 @@ spot_range = 4.0
 spot_angle = 32.0
 spot_angle_attenuation = 0.6
 
-[node name="Card" parent="." unique_id=844236226 instance=ExtResource("6_panel")]
+[node name="Card" parent="." instance=ExtResource("6_panel")]
 menu = ExtResource("7_card")
 size = Vector2(1, 1.9)
 pixels_per_meter = 450.0
 transparent = true
 
-[node name="Bubble" parent="." unique_id=376778914 instance=ExtResource("6_panel")]
+[node name="Bubble" parent="." instance=ExtResource("6_panel")]
 menu = ExtResource("8_bubble")
 size = Vector2(1.8, 0.8)
 pixels_per_meter = 450.0

@@ -30,57 +30,57 @@ size = Vector3(0.1, 0.08, 0.035)
 material = SubResource("StandardMaterial3D_grip")
 size = Vector3(0.07, 0.11, 0.26)
 
-[node name="Quill" type="Node3D" unique_id=1956061933]
+[node name="Quill" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Model" type="Node3D" parent="." unique_id=349316335]
+[node name="Model" type="Node3D" parent="."]
 
-[node name="Receiver" type="MeshInstance3D" parent="Model" unique_id=1524248292]
+[node name="Receiver" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.08)
 mesh = SubResource("BoxMesh_receiver")
 
-[node name="RailLeft" type="MeshInstance3D" parent="Model" unique_id=241574221]
+[node name="RailLeft" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.028, 0.12, -0.58)
 mesh = SubResource("BoxMesh_rail")
 
-[node name="RailRight" type="MeshInstance3D" parent="Model" unique_id=2144417201]
+[node name="RailRight" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.028, 0.12, -0.58)
 mesh = SubResource("BoxMesh_rail")
 
-[node name="CoilRear" type="MeshInstance3D" parent="Model" unique_id=931652224]
+[node name="CoilRear" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.42)
 mesh = SubResource("BoxMesh_coil")
 
-[node name="CoilFront" type="MeshInstance3D" parent="Model" unique_id=868292550]
+[node name="CoilFront" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.74)
 mesh = SubResource("BoxMesh_coil")
 
-[node name="Stock" type="MeshInstance3D" parent="Model" unique_id=1637346349]
+[node name="Stock" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0.24)
 mesh = SubResource("BoxMesh_stock")
 
-[node name="Muzzle" type="Marker3D" parent="." unique_id=2055268905]
+[node name="Muzzle" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.9)
 
-[node name="SightLine" type="MeshInstance3D" parent="." unique_id=1155395236]
+[node name="SightLine" type="MeshInstance3D" parent="."]
 script = ExtResource("2_sight")
 
-[node name="AmmoGauge" type="Node3D" parent="." unique_id=1486339110]
+[node name="AmmoGauge" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046, 0.1, -0.1)
 script = ExtResource("10_gauge")
 size = Vector3(0.004, 0.05, 0.24)
 gap = 0.008
 energy = 3.0
 
-[node name="DamagePips" type="Node3D" parent="." unique_id=630595531]
+[node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.166, 0.06)
 script = ExtResource("9_pips")
 
-[node name="CapacityPips" type="Node3D" parent="." unique_id=444004071]
+[node name="CapacityPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.166, -0.1)
 script = ExtResource("9_pips")
 lit_color = Color(1, 0.86, 0.66, 1)
 
-[node name="ChargePips" type="Node3D" parent="." unique_id=1543824414]
+[node name="ChargePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.166, -0.26)
 script = ExtResource("9_pips")

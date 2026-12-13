@@ -15,58 +15,58 @@ radius = 0.55
 [sub_resource type="BoxShape3D" id="Box_3"]
 size = Vector3(2.6, 0.4, 3.6)
 
-[node name="OvergrownHabitat" type="Node3D" unique_id=294743103]
+[node name="OvergrownHabitat" type="Node3D"]
 script = ExtResource("1_part")
 display_name = "Overgrown habitat"
 
-[node name="Roots" type="MeshInstance3D" parent="." unique_id=1832836356]
+[node name="Roots" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.34202, 0, -0.93969, 0, 1, 0, 0.93969, 0, 0.34202, 2.4, 0, 3)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_habitat")
 part = &"Habitat_roots"
 
-[node name="Habitat" type="StaticBody3D" parent="." unique_id=1844141388]
+[node name="Habitat" type="StaticBody3D" parent="."]
 transform = Transform3D(0.96593, 0, 0.25882, 0, 1, 0, -0.25882, 0, 0.96593, 0, 0, -0.6)
 
-[node name="Mesh" type="MeshInstance3D" parent="Habitat" unique_id=558238246]
+[node name="Mesh" type="MeshInstance3D" parent="Habitat"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_habitat")
 part = &"Habitat"
 
-[node name="Shape" type="CollisionShape3D" parent="Habitat" unique_id=406110598]
+[node name="Shape" type="CollisionShape3D" parent="Habitat"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("Box_1")
 
-[node name="Shape2" type="CollisionShape3D" parent="Habitat" unique_id=1537835387]
+[node name="Shape2" type="CollisionShape3D" parent="Habitat"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.55, 2.5, -2.55)
 shape = SubResource("Box_2")
 
-[node name="Panel" type="StaticBody3D" parent="." unique_id=946666574]
+[node name="Panel" type="StaticBody3D" parent="."]
 transform = Transform3D(0.93969, 0, -0.34202, 0, 1, 0, 0.34202, 0, 0.93969, -1.9, 0, 3.6)
 
-[node name="Mesh" type="MeshInstance3D" parent="Panel" unique_id=768463445]
+[node name="Mesh" type="MeshInstance3D" parent="Panel"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_habitat")
 part = &"Habitat_panel"
 
-[node name="Shape" type="CollisionShape3D" parent="Panel" unique_id=1831956778]
+[node name="Shape" type="CollisionShape3D" parent="Panel"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0.2, 0)
 shape = SubResource("Box_3")
 
-[node name="Crate" type="Marker3D" parent="." unique_id=1912940520]
+[node name="Crate" type="Marker3D" parent="."]
 transform = Transform3D(-0.25882, 0, 0.96593, 0, 1, 0, -0.96593, 0, -0.25882, -5.2, 0, -2.5)
 script = ExtResource("2_marker")
 kind = 2
 
-[node name="Ore1" type="Marker3D" parent="." unique_id=1209043303]
+[node name="Ore1" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6, 0, -2.3)
 script = ExtResource("2_marker")
 
-[node name="Ore2" type="Marker3D" parent="." unique_id=1753930376]
+[node name="Ore2" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4, 0, 5.2)
 script = ExtResource("2_marker")
 band = 1
 
-[node name="Ore3" type="Marker3D" parent="." unique_id=221975575]
+[node name="Ore3" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0, -6.4)
 script = ExtResource("2_marker")

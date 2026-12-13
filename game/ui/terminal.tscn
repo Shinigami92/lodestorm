@@ -26,36 +26,36 @@ shading_mode = 0
 material = SubResource("StandardMaterial3D_highlight")
 size = Vector3(1.36, 1.26, 0.03)
 
-[node name="Terminal" type="Node3D" unique_id=1444738145]
+[node name="Terminal" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Pedestal" type="StaticBody3D" parent="." unique_id=1008856613]
+[node name="Pedestal" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.525, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Pedestal" unique_id=920260354]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pedestal"]
 shape = SubResource("BoxShape3D_pedestal")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Pedestal" unique_id=2091381234]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pedestal"]
 mesh = SubResource("BoxMesh_pedestal")
 
-[node name="Head" type="Node3D" parent="." unique_id=888377642]
+[node name="Head" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.816497, 0.57735, 0, -0.57735, 0.816497, 0, 1.39, 0)
 
-[node name="Frame" type="MeshInstance3D" parent="Head" unique_id=1940456264]
+[node name="Frame" type="MeshInstance3D" parent="Head"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.125, -0.032)
 mesh = SubResource("BoxMesh_frame")
 
-[node name="Panel" parent="Head" unique_id=1741488012 instance=ExtResource("2_panel")]
+[node name="Panel" parent="Head" instance=ExtResource("2_panel")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.125, 0.002)
 size = Vector2(1.2, 1.1)
 
-[node name="Light" type="OmniLight3D" parent="Head" unique_id=167559555]
+[node name="Light" type="OmniLight3D" parent="Head"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.4)
 light_color = Color(0.3, 0.85, 1, 1)
 light_energy = 0.4
 omni_range = 2.5
 
-[node name="Highlight" type="MeshInstance3D" parent="." unique_id=2052595382]
+[node name="Highlight" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 0.816497, 0.57735, 0, -0.57735, 0.816497, 0, 1.46896, -0.10487)
 visible = false
 cast_shadow = 0

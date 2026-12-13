@@ -26,14 +26,14 @@ size = Vector3(1.5, 0.85, 1)
 [sub_resource type="BoxShape3D" id="Box_7"]
 size = Vector3(1.5, 0.3, 0.8)
 
-[node name="Wreck" type="Node3D" unique_id=420898271]
+[node name="Wreck" type="Node3D"]
 script = ExtResource("1_c8xu4")
 display_name = "Wreck"
 footprint = 15.0
 prop_radius = 10.0
 area_kinds = Array[int]([1, 2, 6])
 
-[node name="Scorch" type="MeshInstance3D" parent="." unique_id=29980592]
+[node name="Scorch" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.93969, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.93969, 2.3, 0, 3.9)
 cast_shadow = 0
 script = ExtResource("kit_mesh")
@@ -41,88 +41,88 @@ model = ExtResource("kit_wreck")
 part = &"Wreck_scorch"
 cover = false
 
-[node name="Hull" type="StaticBody3D" parent="." unique_id=359210809]
+[node name="Hull" type="StaticBody3D" parent="."]
 transform = Transform3D(-0.92304, 0.18584, -0.33682, 0.25489, 0.95125, -0.17365, 0.28813, -0.24614, -0.92542, 0.8, -1.4, -0.3)
 
-[node name="Mesh" type="MeshInstance3D" parent="Hull" unique_id=1528203235]
+[node name="Mesh" type="MeshInstance3D" parent="Hull"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_wreck")
 part = &"Wreck_hull"
 
-[node name="Shape" type="CollisionShape3D" parent="Hull" unique_id=699560031]
+[node name="Shape" type="CollisionShape3D" parent="Hull"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, -0.35)
 shape = SubResource("Box_1")
 
-[node name="Shape2" type="CollisionShape3D" parent="Hull" unique_id=1393667509]
+[node name="Shape2" type="CollisionShape3D" parent="Hull"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 1.25, 5.7)
 shape = SubResource("Box_2")
 
-[node name="Section" type="StaticBody3D" parent="." unique_id=275627508]
+[node name="Section" type="StaticBody3D" parent="."]
 transform = Transform3D(0.34202, 0, 0.93969, 0, 1, 0, -0.93969, 0, 0.34202, -4.6, 0, 5)
 
-[node name="Mesh" type="MeshInstance3D" parent="Section" unique_id=264260437]
+[node name="Mesh" type="MeshInstance3D" parent="Section"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_wreck")
 part = &"Wreck_section"
 
-[node name="Shape" type="CollisionShape3D" parent="Section" unique_id=1780636378]
+[node name="Shape" type="CollisionShape3D" parent="Section"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0.15)
 shape = SubResource("Box_3")
 
-[node name="Panel" type="StaticBody3D" parent="." unique_id=2119496315]
+[node name="Panel" type="StaticBody3D" parent="."]
 transform = Transform3D(0.80632, 0.16501, 0.56799, -0.10351, 0.98484, -0.13917, -0.58235, 0.05342, 0.81118, -5.8, 0, -0.5)
 
-[node name="Mesh" type="MeshInstance3D" parent="Panel" unique_id=1695978689]
+[node name="Mesh" type="MeshInstance3D" parent="Panel"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_wreck")
 part = &"Wreck_panel"
 
-[node name="Shape" type="CollisionShape3D" parent="Panel" unique_id=1399810978]
+[node name="Shape" type="CollisionShape3D" parent="Panel"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -0.1)
 shape = SubResource("Box_4")
 
-[node name="Debris1" type="StaticBody3D" parent="." unique_id=625390786]
+[node name="Debris1" type="StaticBody3D" parent="."]
 transform = Transform3D(0.90631, 0, 0.42262, 0, 1, 0, -0.42262, 0, 0.90631, 4.4, 0, 2.6)
 
-[node name="Mesh" type="MeshInstance3D" parent="Debris1" unique_id=74033221]
+[node name="Mesh" type="MeshInstance3D" parent="Debris1"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_wreck")
 part = &"Wreck_debris_a"
 
-[node name="Shape" type="CollisionShape3D" parent="Debris1" unique_id=1802482719]
+[node name="Shape" type="CollisionShape3D" parent="Debris1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, -0.2)
 shape = SubResource("Box_5")
 
-[node name="Debris2" type="StaticBody3D" parent="." unique_id=1316305121]
+[node name="Debris2" type="StaticBody3D" parent="."]
 transform = Transform3D(0.86603, 0, -0.5, 0, 1, 0, 0.5, 0, 0.86603, -1.6, 0, 8.4)
 
-[node name="Mesh" type="MeshInstance3D" parent="Debris2" unique_id=131363446]
+[node name="Mesh" type="MeshInstance3D" parent="Debris2"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_wreck")
 part = &"Wreck_debris_b"
 
-[node name="Shape" type="CollisionShape3D" parent="Debris2" unique_id=916849651]
+[node name="Shape" type="CollisionShape3D" parent="Debris2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, 0)
 shape = SubResource("Box_6")
 
-[node name="Debris3" type="StaticBody3D" parent="." unique_id=1863114610]
+[node name="Debris3" type="StaticBody3D" parent="."]
 transform = Transform3D(0.34202, 0, 0.93969, 0, 1, 0, -0.93969, 0, 0.34202, 6.8, 0, 0.6)
 
-[node name="Mesh" type="MeshInstance3D" parent="Debris3" unique_id=1287144818]
+[node name="Mesh" type="MeshInstance3D" parent="Debris3"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_wreck")
 part = &"Wreck_debris_c"
 
-[node name="Shape" type="CollisionShape3D" parent="Debris3" unique_id=1123410849]
+[node name="Shape" type="CollisionShape3D" parent="Debris3"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
 shape = SubResource("Box_7")
 
-[node name="Crate" type="Marker3D" parent="." unique_id=351234402]
+[node name="Crate" type="Marker3D" parent="."]
 transform = Transform3D(0.9396926, 0, -0.34202012, 0, 1, 0, 0.34202012, 0, 0.9396926, 5.4, 0, -3.2)
 script = ExtResource("2_fjgm6")
 kind = 2
 
-[node name="QuestAnchor" type="Marker3D" parent="." unique_id=918243370]
+[node name="QuestAnchor" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, -5.5)
 script = ExtResource("2_fjgm6")
 kind = 3

@@ -8,23 +8,23 @@
 radius = 0.22
 height = 0.5
 
-[node name="Alien" type="CharacterBody3D" unique_id=406970421]
+[node name="Alien" type="CharacterBody3D"]
 collision_mask = 5
 script = ExtResource("1_script")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1008200286]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 shape = SubResource("CapsuleShape3D_body")
 
-[node name="Body" type="Node3D" parent="." unique_id=1857466532]
+[node name="Body" type="Node3D" parent="."]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
 
-[node name="Model" parent="Body" unique_id=910714601 instance=ExtResource("3_model")]
+[node name="Model" parent="Body" instance=ExtResource("3_model")]
 
-[node name="Animator" type="AnimationTree" parent="." unique_id=80776838]
+[node name="Animator" type="AnimationTree" parent="."]
 script = ExtResource("4_animator")
 
-[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1908702788]
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
 path_search_max_polygons = 0
 radius = 0.3
 neighbor_distance = 6.0

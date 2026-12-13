@@ -30,87 +30,87 @@ size = Vector3(1.1, 1.4, 0.35)
 [sub_resource type="BoxShape3D" id="Box_8"]
 size = Vector3(0.4, 1.4, 2.8)
 
-[node name="PumpStation" type="Node3D" unique_id=203496123]
+[node name="PumpStation" type="Node3D"]
 script = ExtResource("1_part")
 display_name = "Brine pump station"
 
-[node name="House" type="StaticBody3D" parent="." unique_id=2121821080]
+[node name="House" type="StaticBody3D" parent="."]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, -0.4)
 
-[node name="Mesh" type="MeshInstance3D" parent="House" unique_id=128462352]
+[node name="Mesh" type="MeshInstance3D" parent="House"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_pump_station")
 part = &"Pump_house"
 
-[node name="Shape" type="CollisionShape3D" parent="House" unique_id=391698918]
+[node name="Shape" type="CollisionShape3D" parent="House"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("Box_1")
 
-[node name="Tank" type="StaticBody3D" parent="." unique_id=2043524579]
+[node name="Tank" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, 3.9)
 
-[node name="Mesh" type="MeshInstance3D" parent="Tank" unique_id=505123335]
+[node name="Mesh" type="MeshInstance3D" parent="Tank"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_pump_station")
 part = &"Pump_tank"
 
-[node name="Shape" type="CollisionShape3D" parent="Tank" unique_id=1547255501]
+[node name="Shape" type="CollisionShape3D" parent="Tank"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, 0)
 shape = SubResource("Box_2")
 
-[node name="Wellhead" type="StaticBody3D" parent="." unique_id=1457049879]
+[node name="Wellhead" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9, 0, -2.4)
 
-[node name="Mesh" type="MeshInstance3D" parent="Wellhead" unique_id=1588029577]
+[node name="Mesh" type="MeshInstance3D" parent="Wellhead"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_pump_station")
 part = &"Pump_wellhead"
 
-[node name="Shape" type="CollisionShape3D" parent="Wellhead" unique_id=1886660528]
+[node name="Shape" type="CollisionShape3D" parent="Wellhead"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
 shape = SubResource("Box_3")
 
-[node name="Pipes" type="StaticBody3D" parent="." unique_id=1385321621]
+[node name="Pipes" type="StaticBody3D" parent="."]
 
-[node name="Mesh" type="MeshInstance3D" parent="Pipes" unique_id=108780646]
+[node name="Mesh" type="MeshInstance3D" parent="Pipes"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_pump_station")
 part = &"Pump_pipes"
 
-[node name="Shape" type="CollisionShape3D" parent="Pipes" unique_id=1531810286]
+[node name="Shape" type="CollisionShape3D" parent="Pipes"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9, 0.8, -1)
 shape = SubResource("Box_4")
 
-[node name="Shape2" type="CollisionShape3D" parent="Pipes" unique_id=1797156443]
+[node name="Shape2" type="CollisionShape3D" parent="Pipes"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.72, 0.55, -1.7)
 shape = SubResource("Box_5")
 
-[node name="Shape3" type="CollisionShape3D" parent="Pipes" unique_id=762575704]
+[node name="Shape3" type="CollisionShape3D" parent="Pipes"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6, 0.85, 2.05)
 shape = SubResource("Box_6")
 
-[node name="Shape4" type="CollisionShape3D" parent="Pipes" unique_id=715559514]
+[node name="Shape4" type="CollisionShape3D" parent="Pipes"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9, 0.7, 0.1)
 shape = SubResource("Box_7")
 
-[node name="Shape5" type="CollisionShape3D" parent="Pipes" unique_id=563501390]
+[node name="Shape5" type="CollisionShape3D" parent="Pipes"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, 0.7, 1.35)
 shape = SubResource("Box_8")
 
-[node name="Crate" type="Marker3D" parent="." unique_id=1699187902]
+[node name="Crate" type="Marker3D" parent="."]
 transform = Transform3D(0.96593, 0, -0.25882, 0, 1, 0, 0.25882, 0, 0.96593, 2.9, 0, -3.5)
 script = ExtResource("2_marker")
 kind = 2
 
-[node name="Ore1" type="Marker3D" parent="." unique_id=487985172]
+[node name="Ore1" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -1)
 script = ExtResource("2_marker")
 
-[node name="Ore2" type="Marker3D" parent="." unique_id=2055800242]
+[node name="Ore2" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.4, 0, 2.9)
 script = ExtResource("2_marker")
 band = 1
 
-[node name="Ore3" type="Marker3D" parent="." unique_id=251199234]
+[node name="Ore3" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 0, -6)
 script = ExtResource("2_marker")

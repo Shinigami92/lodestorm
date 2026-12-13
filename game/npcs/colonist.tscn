@@ -5,12 +5,12 @@
 [ext_resource type="PackedScene" uid="uid://cq853sda6cped" path="res://game/ui/world_panel.tscn" id="3_panel"]
 [ext_resource type="PackedScene" uid="uid://c76kk6ltt4vax" path="res://game/npcs/speech_bubble.tscn" id="4_bubble"]
 
-[node name="Colonist" type="Node3D" unique_id=735987213]
+[node name="Colonist" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Body" parent="." unique_id=1996896471 instance=ExtResource("2_body")]
+[node name="Body" parent="." instance=ExtResource("2_body")]
 
-[node name="Bubble" parent="." unique_id=116696033 instance=ExtResource("3_panel")]
+[node name="Bubble" parent="." instance=ExtResource("3_panel")]
 menu = ExtResource("4_bubble")
 size = Vector2(1.2, 0.8)
 pixels_per_meter = 450.0

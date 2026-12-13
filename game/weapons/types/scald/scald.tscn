@@ -57,41 +57,41 @@ roughness = 0.8
 material = SubResource("StandardMaterial3D_grip")
 size = Vector3(0.05, 0.13, 0.06)
 
-[node name="Scald" type="Node3D" unique_id=183176904]
+[node name="Scald" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Model" type="Node3D" parent="." unique_id=1297583754]
+[node name="Model" type="Node3D" parent="."]
 
-[node name="Tank" type="MeshInstance3D" parent="Model" unique_id=97129787]
+[node name="Tank" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.02, -0.14)
 mesh = SubResource("CylinderMesh_tank")
 
-[node name="Pipe" type="MeshInstance3D" parent="Model" unique_id=1637223217]
+[node name="Pipe" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.13, -0.32)
 mesh = SubResource("CylinderMesh_pipe")
 
-[node name="Nozzle" type="MeshInstance3D" parent="Model" unique_id=499983867]
+[node name="Nozzle" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.13, -0.53)
 mesh = SubResource("CylinderMesh_nozzle")
 script = ExtResource("4_heat")
 
-[node name="Body" type="MeshInstance3D" parent="Model" unique_id=120474896]
+[node name="Body" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0)
 mesh = SubResource("BoxMesh_body")
 
-[node name="Grip" type="MeshInstance3D" parent="Model" unique_id=383636944]
+[node name="Grip" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 0.94, 0.342, 0, -0.342, 0.94, 0, -0.02, 0.1)
 mesh = SubResource("BoxMesh_grip")
 
-[node name="Muzzle" type="Marker3D" parent="." unique_id=1569391561]
+[node name="Muzzle" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, -0.6)
 
-[node name="Stream" type="Node3D" parent="." unique_id=1057523454]
+[node name="Stream" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, -0.6)
 script = ExtResource("2_stream")
 loop_sound = ExtResource("3_loop")
 
-[node name="AmmoGauge" type="Node3D" parent="." unique_id=1611453941]
+[node name="AmmoGauge" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.072, 0.02, -0.14)
 script = ExtResource("10_gauge")
 size = Vector3(0.004, 0.05, 0.3)
@@ -100,16 +100,16 @@ segments = 8
 color = Color(1, 0.66, 0.25, 1)
 energy = 3.0
 
-[node name="DamagePips" type="Node3D" parent="." unique_id=1528017565]
+[node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.186, 0.06)
 script = ExtResource("9_pips")
 
-[node name="CapacityPips" type="Node3D" parent="." unique_id=219517790]
+[node name="CapacityPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.186, -0.06)
 script = ExtResource("9_pips")
 lit_color = Color(1, 0.66, 0.25, 1)
 
-[node name="BurnPips" type="Node3D" parent="." unique_id=1116993096]
+[node name="BurnPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.16, -0.24)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)

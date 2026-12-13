@@ -77,105 +77,105 @@ emission_energy_multiplier = 3.0
 material = SubResource("StandardMaterial3D_teeth")
 size = Vector3(0.04, 0.025, 0.016)
 
-[node name="Jag" type="Node3D" unique_id=1164953712]
+[node name="Jag" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Model" type="Node3D" parent="." unique_id=781689934]
+[node name="Model" type="Node3D" parent="."]
 
-[node name="Grip" type="MeshInstance3D" parent="Model" unique_id=1785743491]
+[node name="Grip" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0.12)
 mesh = SubResource("CylinderMesh_grip")
 
-[node name="Handle" type="MeshInstance3D" parent="Model" unique_id=1171764362]
+[node name="Handle" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -0.2, 0.04, -0.06)
 mesh = SubResource("CylinderMesh_handle")
 
-[node name="Motor" type="MeshInstance3D" parent="Model" unique_id=1218171156]
+[node name="Motor" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, -0.06)
 mesh = SubResource("BoxMesh_motor")
 
-[node name="Arm" type="MeshInstance3D" parent="Model" unique_id=1864388141]
+[node name="Arm" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.04, -0.36)
 mesh = SubResource("BoxMesh_arm")
 
-[node name="Guard" type="MeshInstance3D" parent="Model" unique_id=1382390702]
+[node name="Guard" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.27, -0.5)
 mesh = SubResource("BoxMesh_guard")
 
-[node name="Blade" type="Node3D" parent="Model" unique_id=1818678196]
+[node name="Blade" type="Node3D" parent="Model"]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0.04, -0.6)
 script = ExtResource("2_spin")
 speed = -25.0
 
-[node name="Disc" type="MeshInstance3D" parent="Model/Blade" unique_id=253490232]
+[node name="Disc" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0)
 mesh = SubResource("CylinderMesh_disc")
 
-[node name="Hub" type="MeshInstance3D" parent="Model/Blade" unique_id=1625122657]
+[node name="Hub" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0)
 mesh = SubResource("CylinderMesh_hub")
 
-[node name="Tooth1" type="MeshInstance3D" parent="Model/Blade" unique_id=2001638904]
+[node name="Tooth1" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.215, 0, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth2" type="MeshInstance3D" parent="Model/Blade" unique_id=555888029]
+[node name="Tooth2" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(0.866, 0.5, 0, -0.5, 0.866, 0, 0, 0, 1, 0.1862, 0.1075, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth3" type="MeshInstance3D" parent="Model/Blade" unique_id=1611582962]
+[node name="Tooth3" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(0.5, 0.866, 0, -0.866, 0.5, 0, 0, 0, 1, 0.1075, 0.1862, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth4" type="MeshInstance3D" parent="Model/Blade" unique_id=1332229760]
+[node name="Tooth4" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 0.215, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth5" type="MeshInstance3D" parent="Model/Blade" unique_id=1329681635]
+[node name="Tooth5" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(-0.5, 0.866, 0, -0.866, -0.5, 0, 0, 0, 1, -0.1075, 0.1862, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth6" type="MeshInstance3D" parent="Model/Blade" unique_id=1187975923]
+[node name="Tooth6" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(-0.866, 0.5, 0, -0.5, -0.866, 0, 0, 0, 1, -0.1862, 0.1075, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth7" type="MeshInstance3D" parent="Model/Blade" unique_id=463928380]
+[node name="Tooth7" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(-1, 0, 0, 0, -1, 0, 0, 0, 1, -0.215, 0, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth8" type="MeshInstance3D" parent="Model/Blade" unique_id=209396003]
+[node name="Tooth8" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(-0.866, -0.5, 0, 0.5, -0.866, 0, 0, 0, 1, -0.1862, -0.1075, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth9" type="MeshInstance3D" parent="Model/Blade" unique_id=1325921688]
+[node name="Tooth9" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(-0.5, -0.866, 0, 0.866, -0.5, 0, 0, 0, 1, -0.1075, -0.1862, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth10" type="MeshInstance3D" parent="Model/Blade" unique_id=649591943]
+[node name="Tooth10" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0, -0.215, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth11" type="MeshInstance3D" parent="Model/Blade" unique_id=669335655]
+[node name="Tooth11" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(0.5, -0.866, 0, 0.866, 0.5, 0, 0, 0, 1, 0.1075, -0.1862, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="Tooth12" type="MeshInstance3D" parent="Model/Blade" unique_id=142326315]
+[node name="Tooth12" type="MeshInstance3D" parent="Model/Blade"]
 transform = Transform3D(0.866, -0.5, 0, 0.5, 0.866, 0, 0, 0, 1, 0.1862, -0.1075, 0)
 mesh = SubResource("BoxMesh_tooth")
 
-[node name="DamagePips" type="Node3D" parent="." unique_id=485980134]
+[node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.035, 0.125, -0.06)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="RatePips" type="Node3D" parent="." unique_id=735356576]
+[node name="RatePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.125, -0.06)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="ArcPips" type="Node3D" parent="." unique_id=351877514]
+[node name="ArcPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.035, 0.125, -0.06)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)

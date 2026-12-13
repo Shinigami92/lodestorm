@@ -10,16 +10,16 @@
 height = 2.4
 radius = 1.6
 
-[node name="AlienNest" type="Node3D" unique_id=1767821221]
+[node name="AlienNest" type="Node3D"]
 script = ExtResource("1_script")
 settings = ExtResource("2_settings")
 hive = ExtResource("3_hive")
 
-[node name="Body" type="StaticBody3D" parent="." unique_id=366557923]
+[node name="Body" type="StaticBody3D" parent="."]
 script = ExtResource("5_body")
 aim_height = 0.8
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1308247684]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body"]
 shape = SubResource("CylinderShape3D_mound")
 
-[node name="Model" parent="." unique_id=1870807599 instance=ExtResource("4_model")]
+[node name="Model" parent="." instance=ExtResource("4_model")]

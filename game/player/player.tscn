@@ -27,7 +27,7 @@ shader_parameter/color = Color(0.95, 0.55, 0.15, 0.7)
 radius = 0.4
 height = 1.8
 
-[node name="Player" type="CharacterBody3D" unique_id=630493674]
+[node name="Player" type="CharacterBody3D"]
 collision_mask = 5
 script = ExtResource("1_script")
 settings = ExtResource("2_settings")
@@ -37,39 +37,39 @@ armor_upgrade = ExtResource("12_armor")
 miner_scene = ExtResource("4_miner")
 body_overlay = SubResource("ShaderMaterial_silhouette")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=975257230]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("CapsuleShape3D_body")
 
-[node name="Body" type="Node3D" parent="." unique_id=981833734]
+[node name="Body" type="Node3D" parent="."]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
 
-[node name="Model" parent="Body" unique_id=618605064 instance=ExtResource("10_model")]
+[node name="Model" parent="Body" instance=ExtResource("10_model")]
 
-[node name="Animator" type="AnimationTree" parent="." unique_id=913810464]
+[node name="Animator" type="AnimationTree" parent="."]
 script = ExtResource("11_animator")
 
-[node name="SuitLight" type="Node" parent="." unique_id=596946424]
+[node name="SuitLight" type="Node" parent="."]
 script = ExtResource("7_suit_light")
 
-[node name="WeaponMount" type="Marker3D" parent="." unique_id=2079572192]
+[node name="WeaponMount" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 1.1, -0.45)
 
-[node name="ShieldMount" type="Marker3D" parent="." unique_id=2092283368]
+[node name="ShieldMount" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 1.1, -0.45)
 
-[node name="HosePort" type="Marker3D" parent="." unique_id=272143019]
+[node name="HosePort" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0.42)
 
-[node name="CargoRack" type="Node3D" parent="." unique_id=904871391]
+[node name="CargoRack" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0.52)
 script = ExtResource("5_cargo_rack")
 
-[node name="ShipPointer" type="Node3D" parent="." unique_id=309160866]
+[node name="ShipPointer" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
 script = ExtResource("6_ship_pointer")
 
-[node name="Countdown" type="Label3D" parent="ShipPointer" unique_id=42129390]
+[node name="Countdown" type="Label3D" parent="ShipPointer"]
 auto_translate_mode = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, -2.8)
 pixel_size = 0.009
@@ -79,15 +79,15 @@ font_size = 96
 outline_size = 24
 uppercase = true
 
-[node name="TargetMarker" type="MeshInstance3D" parent="." unique_id=890968336]
+[node name="TargetMarker" type="MeshInstance3D" parent="."]
 top_level = true
 visible = false
 cast_shadow = 0
 script = ExtResource("14_target_marker")
 
-[node name="SuitRing" type="MeshInstance3D" parent="." unique_id=860593062]
+[node name="SuitRing" type="MeshInstance3D" parent="."]
 script = ExtResource("13_suit_ring")
 
-[node name="OreArrival" type="Node3D" parent="." unique_id=1838425608]
+[node name="OreArrival" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.35, 0)
 script = ExtResource("15_ore_arrival")

@@ -46,59 +46,59 @@ rings = 1
 material = SubResource("StandardMaterial3D_grip")
 size = Vector3(0.04, 0.05, 0.2)
 
-[node name="Grindle" type="Node3D" unique_id=2058948238]
+[node name="Grindle" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Model" type="Node3D" parent="." unique_id=1175515281]
+[node name="Model" type="Node3D" parent="."]
 
-[node name="Receiver" type="MeshInstance3D" parent="Model" unique_id=1754901092]
+[node name="Receiver" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11, -0.02)
 mesh = SubResource("BoxMesh_receiver")
 
-[node name="Barrels" type="Node3D" parent="Model" unique_id=1743833770]
+[node name="Barrels" type="Node3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.22)
 script = ExtResource("2_spin")
 
-[node name="Barrel1" type="MeshInstance3D" parent="Model/Barrels" unique_id=1885999601]
+[node name="Barrel1" type="MeshInstance3D" parent="Model/Barrels"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0.045, 0, -0.25)
 mesh = SubResource("CylinderMesh_barrel")
 
-[node name="Barrel2" type="MeshInstance3D" parent="Model/Barrels" unique_id=579723487]
+[node name="Barrel2" type="MeshInstance3D" parent="Model/Barrels"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0.0225, 0.039, -0.25)
 mesh = SubResource("CylinderMesh_barrel")
 
-[node name="Barrel3" type="MeshInstance3D" parent="Model/Barrels" unique_id=1244044662]
+[node name="Barrel3" type="MeshInstance3D" parent="Model/Barrels"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -0.0225, 0.039, -0.25)
 mesh = SubResource("CylinderMesh_barrel")
 
-[node name="Barrel4" type="MeshInstance3D" parent="Model/Barrels" unique_id=1190346695]
+[node name="Barrel4" type="MeshInstance3D" parent="Model/Barrels"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -0.045, 0, -0.25)
 mesh = SubResource("CylinderMesh_barrel")
 
-[node name="Barrel5" type="MeshInstance3D" parent="Model/Barrels" unique_id=1508325733]
+[node name="Barrel5" type="MeshInstance3D" parent="Model/Barrels"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -0.0225, -0.039, -0.25)
 mesh = SubResource("CylinderMesh_barrel")
 
-[node name="Barrel6" type="MeshInstance3D" parent="Model/Barrels" unique_id=413525336]
+[node name="Barrel6" type="MeshInstance3D" parent="Model/Barrels"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0.0225, -0.039, -0.25)
 mesh = SubResource("CylinderMesh_barrel")
 
-[node name="Clamp" type="MeshInstance3D" parent="Model/Barrels" unique_id=1601597681]
+[node name="Clamp" type="MeshInstance3D" parent="Model/Barrels"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.4)
 mesh = SubResource("CylinderMesh_clamp")
 
-[node name="Drum" type="MeshInstance3D" parent="Model" unique_id=1298478841]
+[node name="Drum" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -0.14, 0.06, -0.02)
 mesh = SubResource("CylinderMesh_drum")
 
-[node name="Handle" type="MeshInstance3D" parent="Model" unique_id=261912000]
+[node name="Handle" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, -0.04)
 mesh = SubResource("BoxMesh_handle")
 
-[node name="Muzzle" type="Marker3D" parent="." unique_id=1552811231]
+[node name="Muzzle" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.74)
 
-[node name="AmmoGauge" type="Node3D" parent="." unique_id=1637257259]
+[node name="AmmoGauge" type="Node3D" parent="."]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -0.201, 0.06, -0.02)
 script = ExtResource("10_gauge")
 size = Vector3(0.03, 0.004, 0.16)
@@ -106,15 +106,15 @@ segments = 10
 color = Color(1, 0.66, 0.25, 1)
 energy = 3.0
 
-[node name="DamagePips" type="Node3D" parent="." unique_id=1196197223]
+[node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.05, 0.196, 0.1)
 script = ExtResource("9_pips")
 
-[node name="CapacityPips" type="Node3D" parent="." unique_id=623914575]
+[node name="CapacityPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.05, 0.196, -0.06)
 script = ExtResource("9_pips")
 lit_color = Color(1, 0.66, 0.25, 1)
 
-[node name="SpinPips" type="Node3D" parent="." unique_id=1262753591]
+[node name="SpinPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.05, 0.196, -0.2)
 script = ExtResource("9_pips")

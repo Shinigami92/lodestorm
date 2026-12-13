@@ -2,6 +2,6 @@
 
 [ext_resource type="PackedScene" uid="uid://dfi67vd4g484e" path="res://assets/quests/sealed_case/sealed_case.glb" id="1_model"]
 
-[node name="SealedCase" type="Node3D" unique_id=1788329501]
+[node name="SealedCase" type="Node3D"]
 
-[node name="Model" parent="." unique_id=920299496 instance=ExtResource("1_model")]
+[node name="Model" parent="." instance=ExtResource("1_model")]

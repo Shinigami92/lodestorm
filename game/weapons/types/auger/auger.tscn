@@ -150,249 +150,249 @@ height = 0.036
 radial_segments = 12
 rings = 6
 
-[node name="Auger" type="Node3D" unique_id=818729480]
+[node name="Auger" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Model" type="Node3D" parent="." unique_id=592929416]
+[node name="Model" type="Node3D" parent="."]
 
-[node name="Grip" type="MeshInstance3D" parent="Model" unique_id=1305088844]
+[node name="Grip" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0.12)
 mesh = SubResource("CylinderMesh_grip")
 
-[node name="Motor" type="MeshInstance3D" parent="Model" unique_id=1739425591]
+[node name="Motor" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, -0.06)
 mesh = SubResource("BoxMesh_motor")
 
-[node name="Band" type="MeshInstance3D" parent="Model" unique_id=1946998305]
+[node name="Band" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, -0.2)
 mesh = SubResource("BoxMesh_band")
 
-[node name="Handle" type="MeshInstance3D" parent="Model" unique_id=1510309876]
+[node name="Handle" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -0.2, 0.04, -0.06)
 mesh = SubResource("CylinderMesh_handle")
 
-[node name="Shaft" type="MeshInstance3D" parent="Model" unique_id=585517452]
+[node name="Shaft" type="MeshInstance3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.04, -0.34)
 mesh = SubResource("CylinderMesh_shaft")
 
-[node name="Bit" type="Node3D" parent="Model" unique_id=750310978]
+[node name="Bit" type="Node3D" parent="Model"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, -0.49)
 script = ExtResource("2_spin")
 speed = 40.0
 
-[node name="Step1" type="MeshInstance3D" parent="Model/Bit" unique_id=1649790629]
+[node name="Step1" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.035)
 mesh = SubResource("CylinderMesh_step1")
 
-[node name="Step2" type="MeshInstance3D" parent="Model/Bit" unique_id=1396243732]
+[node name="Step2" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.105)
 mesh = SubResource("CylinderMesh_step2")
 
-[node name="Step3" type="MeshInstance3D" parent="Model/Bit" unique_id=1634036572]
+[node name="Step3" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.175)
 mesh = SubResource("CylinderMesh_step3")
 
-[node name="Step4" type="MeshInstance3D" parent="Model/Bit" unique_id=1049496676]
+[node name="Step4" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.245)
 mesh = SubResource("CylinderMesh_step4")
 
-[node name="Step5" type="MeshInstance3D" parent="Model/Bit" unique_id=644439140]
+[node name="Step5" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.315)
 mesh = SubResource("CylinderMesh_step5")
 
-[node name="Step6" type="MeshInstance3D" parent="Model/Bit" unique_id=1590807737]
+[node name="Step6" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.385)
 mesh = SubResource("CylinderMesh_step6")
 
-[node name="Step7" type="MeshInstance3D" parent="Model/Bit" unique_id=1673044226]
+[node name="Step7" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.455)
 mesh = SubResource("CylinderMesh_step7")
 
-[node name="Step8" type="MeshInstance3D" parent="Model/Bit" unique_id=1190998580]
+[node name="Step8" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.525)
 mesh = SubResource("CylinderMesh_step8")
 
-[node name="Tip" type="MeshInstance3D" parent="Model/Bit" unique_id=554898313]
+[node name="Tip" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, -0.605)
 mesh = SubResource("CylinderMesh_tip")
 
-[node name="Spiral1" type="MeshInstance3D" parent="Model/Bit" unique_id=1883396178]
+[node name="Spiral1" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.153, 0, 0)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral2" type="MeshInstance3D" parent="Model/Bit" unique_id=916411862]
+[node name="Spiral2" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.9485, 0.3167, 0, -0.3167, 0.9485, 0, 0, 0, 1, 0.1451, 0.0485, -0.0144)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral3" type="MeshInstance3D" parent="Model/Bit" unique_id=1413426006]
+[node name="Spiral3" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.7994, 0.6007, 0, -0.6007, 0.7994, 0, 0, 0, 1, 0.1223, 0.0919, -0.0287)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral4" type="MeshInstance3D" parent="Model/Bit" unique_id=2137872109]
+[node name="Spiral4" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.5681, 0.823, 0, -0.823, 0.5681, 0, 0, 0, 1, 0.0869, 0.1259, -0.0431)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral5" type="MeshInstance3D" parent="Model/Bit" unique_id=922441689]
+[node name="Spiral5" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.2782, 0.9605, 0, -0.9605, 0.2782, 0, 0, 0, 1, 0.0426, 0.147, -0.0574)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral6" type="MeshInstance3D" parent="Model/Bit" unique_id=93557544]
+[node name="Spiral6" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.0403, 0.9992, 0, -0.9992, -0.0403, 0, 0, 0, 1, -0.0055, 0.1357, -0.0718)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral7" type="MeshInstance3D" parent="Model/Bit" unique_id=2049031302]
+[node name="Spiral7" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.3546, 0.935, 0, -0.935, -0.3546, 0, 0, 0, 1, -0.0482, 0.127, -0.0862)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral8" type="MeshInstance3D" parent="Model/Bit" unique_id=595756607]
+[node name="Spiral8" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.6324, 0.7746, 0, -0.7746, -0.6324, 0, 0, 0, 1, -0.0859, 0.1052, -0.1005)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral9" type="MeshInstance3D" parent="Model/Bit" unique_id=400716008]
+[node name="Spiral9" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.8452, 0.5345, 0, -0.5345, -0.8452, 0, 0, 0, 1, -0.1148, 0.0726, -0.1149)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral10" type="MeshInstance3D" parent="Model/Bit" unique_id=1176801133]
+[node name="Spiral10" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.9709, 0.2393, 0, -0.2393, -0.9709, 0, 0, 0, 1, -0.1319, 0.0325, -0.1292)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral11" type="MeshInstance3D" parent="Model/Bit" unique_id=1067469693]
+[node name="Spiral11" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.9968, -0.0805, 0, 0.0805, -0.9968, 0, 0, 0, 1, -0.1183, -0.0096, -0.1436)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral12" type="MeshInstance3D" parent="Model/Bit" unique_id=443379415]
+[node name="Spiral12" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.92, -0.392, 0, 0.392, -0.92, 0, 0, 0, 1, -0.1092, -0.0465, -0.1579)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral13" type="MeshInstance3D" parent="Model/Bit" unique_id=1727419713]
+[node name="Spiral13" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.7485, -0.6631, 0, 0.6631, -0.7485, 0, 0, 0, 1, -0.0889, -0.0787, -0.1723)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral14" type="MeshInstance3D" parent="Model/Bit" unique_id=1105319743]
+[node name="Spiral14" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.5, -0.866, 0, 0.866, -0.5, 0, 0, 0, 1, -0.0594, -0.1028, -0.1867)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral15" type="MeshInstance3D" parent="Model/Bit" unique_id=1569455784]
+[node name="Spiral15" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.2, -0.9798, 0, 0.9798, -0.2, 0, 0, 0, 1, -0.0237, -0.1163, -0.201)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral16" type="MeshInstance3D" parent="Model/Bit" unique_id=892391999]
+[node name="Spiral16" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.1205, -0.9927, 0, 0.9927, 0.1205, 0, 0, 0, 1, 0.0122, -0.1008, -0.2154)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral17" type="MeshInstance3D" parent="Model/Bit" unique_id=813855094]
+[node name="Spiral17" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.4287, -0.9035, 0, 0.9035, 0.4287, 0, 0, 0, 1, 0.0435, -0.0918, -0.2297)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral18" type="MeshInstance3D" parent="Model/Bit" unique_id=161542522]
+[node name="Spiral18" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.6927, -0.7212, 0, 0.7212, 0.6927, 0, 0, 0, 1, 0.0704, -0.0733, -0.2441)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral19" type="MeshInstance3D" parent="Model/Bit" unique_id=1258577117]
+[node name="Spiral19" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.8855, -0.4647, 0, 0.4647, 0.8855, 0, 0, 0, 1, 0.0899, -0.0472, -0.2585)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral20" type="MeshInstance3D" parent="Model/Bit" unique_id=354314715]
+[node name="Spiral20" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.9871, -0.1604, 0, 0.1604, 0.9871, 0, 0, 0, 1, 0.1003, -0.0163, -0.2728)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral21" type="MeshInstance3D" parent="Model/Bit" unique_id=909319938]
+[node name="Spiral21" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.9871, 0.1604, 0, -0.1604, 0.9871, 0, 0, 0, 1, 0.0833, 0.0135, -0.2872)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral22" type="MeshInstance3D" parent="Model/Bit" unique_id=823909843]
+[node name="Spiral22" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.8855, 0.4647, 0, -0.4647, 0.8855, 0, 0, 0, 1, 0.0748, 0.0392, -0.3015)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral23" type="MeshInstance3D" parent="Model/Bit" unique_id=1838948618]
+[node name="Spiral23" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.6927, 0.7212, 0, -0.7212, 0.6927, 0, 0, 0, 1, 0.0585, 0.0609, -0.3159)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral24" type="MeshInstance3D" parent="Model/Bit" unique_id=1655152507]
+[node name="Spiral24" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.4287, 0.9035, 0, -0.9035, 0.4287, 0, 0, 0, 1, 0.0362, 0.0763, -0.3303)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral25" type="MeshInstance3D" parent="Model/Bit" unique_id=225030981]
+[node name="Spiral25" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.1205, 0.9927, 0, -0.9927, 0.1205, 0, 0, 0, 1, 0.0102, 0.0838, -0.3446)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral26" type="MeshInstance3D" parent="Model/Bit" unique_id=955359217]
+[node name="Spiral26" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.2, 0.9798, 0, -0.9798, -0.2, 0, 0, 0, 1, -0.0135, 0.0659, -0.359)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral27" type="MeshInstance3D" parent="Model/Bit" unique_id=890703086]
+[node name="Spiral27" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.5, 0.866, 0, -0.866, -0.5, 0, 0, 0, 1, -0.0336, 0.0583, -0.3733)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral28" type="MeshInstance3D" parent="Model/Bit" unique_id=1372186636]
+[node name="Spiral28" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.7485, 0.6631, 0, -0.6631, -0.7485, 0, 0, 0, 1, -0.0504, 0.0446, -0.3877)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral29" type="MeshInstance3D" parent="Model/Bit" unique_id=937688078]
+[node name="Spiral29" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.92, 0.392, 0, -0.392, -0.92, 0, 0, 0, 1, -0.0619, 0.0264, -0.4021)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral30" type="MeshInstance3D" parent="Model/Bit" unique_id=794164729]
+[node name="Spiral30" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.9968, 0.0805, 0, -0.0805, -0.9968, 0, 0, 0, 1, -0.0671, 0.0054, -0.4164)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral31" type="MeshInstance3D" parent="Model/Bit" unique_id=923223656]
+[node name="Spiral31" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.9709, -0.2393, 0, 0.2393, -0.9709, 0, 0, 0, 1, -0.0487, -0.012, -0.4308)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral32" type="MeshInstance3D" parent="Model/Bit" unique_id=1089214727]
+[node name="Spiral32" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.8452, -0.5345, 0, 0.5345, -0.8452, 0, 0, 0, 1, -0.0424, -0.0268, -0.4451)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral33" type="MeshInstance3D" parent="Model/Bit" unique_id=1581108808]
+[node name="Spiral33" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.6324, -0.7746, 0, 0.7746, -0.6324, 0, 0, 0, 1, -0.0317, -0.0388, -0.4595)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral34" type="MeshInstance3D" parent="Model/Bit" unique_id=1166184090]
+[node name="Spiral34" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.3546, -0.935, 0, 0.935, -0.3546, 0, 0, 0, 1, -0.0178, -0.0469, -0.4738)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral35" type="MeshInstance3D" parent="Model/Bit" unique_id=1207707406]
+[node name="Spiral35" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(-0.0403, -0.9992, 0, 0.9992, -0.0403, 0, 0, 0, 1, -0.002, -0.0501, -0.4882)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral36" type="MeshInstance3D" parent="Model/Bit" unique_id=2046228081]
+[node name="Spiral36" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.2782, -0.9605, 0, 0.9605, 0.2782, 0, 0, 0, 1, 0.0092, -0.0317, -0.5026)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral37" type="MeshInstance3D" parent="Model/Bit" unique_id=1226205341]
+[node name="Spiral37" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.5681, -0.823, 0, 0.823, 0.5681, 0, 0, 0, 1, 0.0187, -0.0272, -0.5169)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral38" type="MeshInstance3D" parent="Model/Bit" unique_id=215674349]
+[node name="Spiral38" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.7994, -0.6007, 0, 0.6007, 0.7994, 0, 0, 0, 1, 0.0264, -0.0198, -0.5313)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral39" type="MeshInstance3D" parent="Model/Bit" unique_id=231355389]
+[node name="Spiral39" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(0.9485, -0.3167, 0, 0.3167, 0.9485, 0, 0, 0, 1, 0.0313, -0.0105, -0.5456)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Spiral40" type="MeshInstance3D" parent="Model/Bit" unique_id=284249746]
+[node name="Spiral40" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.033, 0, -0.56)
 mesh = SubResource("BoxMesh_spiral")
 
-[node name="Point" type="MeshInstance3D" parent="Model/Bit" unique_id=1869478607]
+[node name="Point" type="MeshInstance3D" parent="Model/Bit"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.65)
 mesh = SubResource("SphereMesh_point")
 
-[node name="DamagePips" type="Node3D" parent="." unique_id=131028908]
+[node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.05, 0.13, -0.06)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="RatePips" type="Node3D" parent="." unique_id=1422160593]
+[node name="RatePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.13, -0.06)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)
 spacing = 0.032
 
-[node name="RampPips" type="Node3D" parent="." unique_id=1709458099]
+[node name="RampPips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0.05, 0.13, -0.06)
 script = ExtResource("9_pips")
 pip_size = Vector3(0.024, 0.012, 0.024)

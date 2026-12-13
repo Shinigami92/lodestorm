@@ -21,80 +21,80 @@ height = 1.1
 height = 0.805
 radius = 0.46
 
-[node name="RichVein" type="Node3D" unique_id=1881575236]
+[node name="RichVein" type="Node3D"]
 script = ExtResource("1_vqaw7")
 display_name = "Rich vein"
 footprint = 11.0
 area_kinds = Array[int]([3, 1, 2])
 
-[node name="Wall" type="StaticBody3D" parent="." unique_id=1467328830]
+[node name="Wall" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.072, 0, 4.405)
 
-[node name="Mesh" type="MeshInstance3D" parent="Wall" unique_id=326174487]
+[node name="Mesh" type="MeshInstance3D" parent="Wall"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_vein")
 part = &"Vein_wall"
 
-[node name="Shape" type="CollisionShape3D" parent="Wall" unique_id=1451451220]
+[node name="Shape" type="CollisionShape3D" parent="Wall"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.072, 2.5, 2.095)
 shape = SubResource("Box_1")
 
-[node name="Shape2" type="CollisionShape3D" parent="Wall" unique_id=28487699]
+[node name="Shape2" type="CollisionShape3D" parent="Wall"]
 transform = Transform3D(0.71934, 0, 0.69466, 0, 1, 0, -0.69466, 0, 0.71934, 4.587, 1.75, 0.271)
 shape = SubResource("Box_2")
 
-[node name="Shape3" type="CollisionShape3D" parent="Wall" unique_id=1309022419]
+[node name="Shape3" type="CollisionShape3D" parent="Wall"]
 transform = Transform3D(0.71934, 0, -0.69466, 0, 1, 0, 0.69466, 0, 0.71934, -4.443, 1.75, 0.271)
 shape = SubResource("Box_3")
 
-[node name="ClusterA" type="StaticBody3D" parent="." unique_id=1483147176]
+[node name="ClusterA" type="StaticBody3D" parent="."]
 transform = Transform3D(0.93969, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.93969, -5.7, 0, 0.1)
 
-[node name="Mesh" type="MeshInstance3D" parent="ClusterA" unique_id=97427923]
+[node name="Mesh" type="MeshInstance3D" parent="ClusterA"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_vein")
 part = &"Vein_cluster_a"
 
-[node name="Shape" type="CollisionShape3D" parent="ClusterA" unique_id=1072515932]
+[node name="Shape" type="CollisionShape3D" parent="ClusterA"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
 shape = SubResource("Box_4")
 
-[node name="ClusterB" type="StaticBody3D" parent="." unique_id=1514893897]
+[node name="ClusterB" type="StaticBody3D" parent="."]
 transform = Transform3D(0.81915, 0, -0.57358, 0, 1, 0, 0.57358, 0, 0.81915, 5.5, 0, -0.3)
 
-[node name="Mesh" type="MeshInstance3D" parent="ClusterB" unique_id=511379279]
+[node name="Mesh" type="MeshInstance3D" parent="ClusterB"]
 transform = Transform3D(1.15, 0, 0, 0, 1.15, 0, 0, 0, 1.15, 0, 0, 0)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_vein")
 part = &"Vein_cluster_b"
 
-[node name="Shape" type="CollisionShape3D" parent="ClusterB" unique_id=1274703522]
+[node name="Shape" type="CollisionShape3D" parent="ClusterB"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4025, 0)
 shape = SubResource("Box_5")
 
-[node name="Shards1" type="MeshInstance3D" parent="." unique_id=49228230]
+[node name="Shards1" type="MeshInstance3D" parent="."]
 transform = Transform3D(0.86603, 0, 0.5, 0, 1, 0, -0.5, 0, 0.86603, 2, 0, 4.6)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_vein")
 part = &"Vein_shards"
 
-[node name="Shards2" type="MeshInstance3D" parent="." unique_id=1015646809]
+[node name="Shards2" type="MeshInstance3D" parent="."]
 transform = Transform3D(-0.79874, 0, -0.29072, 0, 0.85, 0, 0.29072, 0, -0.79874, -1.6, 0, 4.9)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_vein")
 part = &"Vein_shards"
 
-[node name="Ore1" type="Marker3D" parent="." unique_id=1435812720]
+[node name="Ore1" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8, 0, 2.2)
 script = ExtResource("2_cbvr6")
 band = 2
 
-[node name="Ore2" type="Marker3D" parent="." unique_id=1624751468]
+[node name="Ore2" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.4)
 script = ExtResource("2_cbvr6")
 band = 2
 
-[node name="Ore3" type="Marker3D" parent="." unique_id=1258938422]
+[node name="Ore3" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8, 0, 2.2)
 script = ExtResource("2_cbvr6")
 band = 2

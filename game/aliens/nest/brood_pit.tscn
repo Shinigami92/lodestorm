@@ -10,19 +10,19 @@
 height = 1.3
 radius = 2.35
 
-[node name="BroodPit" type="Node3D" unique_id=534499255]
+[node name="BroodPit" type="Node3D"]
 script = ExtResource("1_script")
 settings = ExtResource("2_settings")
 hive = ExtResource("3_hive")
 kind = 2
 mouth_center = Vector3(0, 0.151, 0)
 
-[node name="Body" type="StaticBody3D" parent="." unique_id=1189275212]
+[node name="Body" type="StaticBody3D" parent="."]
 script = ExtResource("5_body")
 aim_height = 0.7
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2024001988]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
 shape = SubResource("CylinderShape3D_brood")
 
-[node name="Model" parent="." unique_id=1746588535 instance=ExtResource("4_model")]
+[node name="Model" parent="." instance=ExtResource("4_model")]

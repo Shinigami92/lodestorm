@@ -49,41 +49,41 @@ material = SubResource("StandardMaterial3D_highlight")
 inner_radius = 1.5
 outer_radius = 1.56
 
-[node name="MinerBay" type="Node3D" unique_id=457760254 node_paths=PackedStringArray("view_focus")]
+[node name="MinerBay" type="Node3D" node_paths=PackedStringArray("view_focus")]
 script = ExtResource("1_script")
 settings = ExtResource("11_settings")
 model_scene = ExtResource("6_model")
 view_height = 6.6
 view_focus = NodePath("Focus")
 
-[node name="Pad" type="StaticBody3D" parent="." unique_id=1647446367]
+[node name="Pad" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Pad" unique_id=1069671134]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pad"]
 shape = SubResource("CylinderShape3D_pad")
 
-[node name="Miner" type="CollisionShape3D" parent="Pad" unique_id=301144434]
+[node name="Miner" type="CollisionShape3D" parent="Pad"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.36, 0)
 shape = SubResource("CylinderShape3D_miner")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Pad" unique_id=1927192103]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pad"]
 mesh = SubResource("CylinderMesh_pad")
 
-[node name="Ring" type="MeshInstance3D" parent="Pad" unique_id=1332040771]
+[node name="Ring" type="MeshInstance3D" parent="Pad"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065, 0)
 layers = 4
 mesh = SubResource("TorusMesh_ring")
 
-[node name="Model" parent="." unique_id=69026542 instance=ExtResource("6_model")]
+[node name="Model" parent="." instance=ExtResource("6_model")]
 transform = Transform3D(-0.75, 0, 0, 0, 0.75, 0, 0, 0, -0.75, 0, 0.12, 0)
 
-[node name="Light" type="OmniLight3D" parent="." unique_id=872052049]
+[node name="Light" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8, 1.2)
 light_color = Color(0.3, 0.85, 1, 1)
 light_energy = 0.6
 omni_range = 4.0
 
-[node name="Drill" type="Node3D" parent="." unique_id=511633978 node_paths=PackedStringArray("outline")]
+[node name="Drill" type="Node3D" parent="." node_paths=PackedStringArray("outline")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0)
 script = ExtResource("5_part")
 item = ExtResource("7_drill")
@@ -91,7 +91,7 @@ pick_radius = 0.3
 card_offset = Vector2(2.25, 0.3)
 outline = NodePath("../Model/Miner/Drill")
 
-[node name="Tank" type="Node3D" parent="." unique_id=1478880275 node_paths=PackedStringArray("outline")]
+[node name="Tank" type="Node3D" parent="." node_paths=PackedStringArray("outline")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, 0)
 script = ExtResource("5_part")
 item = ExtResource("8_tank")
@@ -99,7 +99,7 @@ pick_radius = 0.4
 card_offset = Vector2(2.25, 0)
 outline = NodePath("../Model/Miner/Glass")
 
-[node name="Hose" type="Node3D" parent="." unique_id=1404632754 node_paths=PackedStringArray("outline")]
+[node name="Hose" type="Node3D" parent="." node_paths=PackedStringArray("outline")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.34, 0.42)
 script = ExtResource("5_part")
 item = ExtResource("9_hose")
@@ -107,7 +107,7 @@ pick_radius = 0.3
 card_offset = Vector2(2.25, -0.2)
 outline = NodePath("../Model/Miner/Cable")
 
-[node name="Plating" type="Node3D" parent="." unique_id=2138789433 node_paths=PackedStringArray("outline")]
+[node name="Plating" type="Node3D" parent="." node_paths=PackedStringArray("outline")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 1.35, 0)
 script = ExtResource("5_part")
 item = ExtResource("10_plating")
@@ -115,14 +115,14 @@ pick_radius = 0.3
 card_offset = Vector2(1.7, 0.1)
 outline = NodePath("../Model/Miner/Frame_Boxes")
 
-[node name="Miner" type="Node3D" parent="." unique_id=577285620 node_paths=PackedStringArray("outline")]
+[node name="Miner" type="Node3D" parent="." node_paths=PackedStringArray("outline")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 1.75)
 script = ExtResource("5_part")
 pick_radius = 0.35
 card_offset = Vector2(2.4, 1.7)
 outline = NodePath("../PadPlate")
 
-[node name="PadPlate" type="Label3D" parent="." unique_id=1009943154]
+[node name="PadPlate" type="Label3D" parent="."]
 auto_translate_mode = 2
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.015, 1.75)
 layers = 8
@@ -131,22 +131,22 @@ modulate = Color(0.95, 0.95, 0.9, 1)
 font_size = 64
 outline_size = 16
 
-[node name="Cradles" type="Node3D" parent="." unique_id=1806480232]
+[node name="Cradles" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.4)
 
-[node name="Focus" type="Marker3D" parent="." unique_id=1763676443]
+[node name="Focus" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 1, -1.1)
 
-[node name="Use" type="Node3D" parent="." unique_id=1856511383]
+[node name="Use" type="Node3D" parent="."]
 script = ExtResource("4_use")
 interact_range = 3.0
 
-[node name="Highlight" type="MeshInstance3D" parent="Use" unique_id=1919318760]
+[node name="Highlight" type="MeshInstance3D" parent="Use"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 0)
 visible = false
 mesh = SubResource("TorusMesh_highlight")
 
-[node name="Card" parent="." unique_id=23728707 instance=ExtResource("2_panel")]
+[node name="Card" parent="." instance=ExtResource("2_panel")]
 menu = ExtResource("3_card")
 size = Vector2(2.275, 3)
 pixels_per_meter = 220.0

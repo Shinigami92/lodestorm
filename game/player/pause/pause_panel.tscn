@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://b782pxoe3yqon" path="res://game/player/pause/pause_panel.gd" id="2_script"]
 [ext_resource type="PackedScene" uid="uid://dkp1jlh41sojy" path="res://game/player/pause/pause_card.tscn" id="3_card"]
 
-[node name="PausePanel" unique_id=678609127 instance=ExtResource("1_panel")]
+[node name="PausePanel" instance=ExtResource("1_panel")]
 process_mode = 3
 top_level = true
 visible = false

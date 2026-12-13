@@ -40,18 +40,18 @@ height = 0.12
 radial_segments = 8
 rings = 4
 
-[node name="Charge" type="Node3D" unique_id=401782415]
+[node name="Charge" type="Node3D"]
 script = ExtResource("1_script")
 
-[node name="Body" type="MeshInstance3D" parent="." unique_id=773942147]
+[node name="Body" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
 mesh = SubResource("CylinderMesh_body")
 
-[node name="Rim" type="MeshInstance3D" parent="." unique_id=911646812]
+[node name="Rim" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 0)
 mesh = SubResource("CylinderMesh_rim")
 
-[node name="Light" type="MeshInstance3D" parent="." unique_id=881265184]
+[node name="Light" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11, 0)
 cast_shadow = 0
 mesh = SubResource("SphereMesh_light")

@@ -41,52 +41,52 @@ albedo_color = Color(1, 0.75, 0.3, 1)
 material = SubResource("StandardMaterial3D_highlight")
 size = Vector3(1.4, 0.02, 1.6)
 
-[node name="CargoHatch" type="Node3D" unique_id=1004739765]
+[node name="CargoHatch" type="Node3D"]
 script = ExtResource("1_hatch")
 interact_range = 1.2
 footprint = Vector2(1, 1.2)
 
-[node name="RailFront" type="MeshInstance3D" parent="." unique_id=1053679891]
+[node name="RailFront" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 1.6, 0.45)
 mesh = SubResource("CylinderMesh_rail")
 
-[node name="RailBack" type="MeshInstance3D" parent="." unique_id=431620299]
+[node name="RailBack" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 1.6, -0.45)
 mesh = SubResource("CylinderMesh_rail")
 
-[node name="Slide" type="Node3D" parent="." unique_id=622099278]
+[node name="Slide" type="Node3D" parent="."]
 
-[node name="Body" type="StaticBody3D" parent="Slide" unique_id=273962330]
+[node name="Body" type="StaticBody3D" parent="Slide"]
 
-[node name="Shape" type="CollisionShape3D" parent="Slide/Body" unique_id=1338032850]
+[node name="Shape" type="CollisionShape3D" parent="Slide/Body"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 shape = SubResource("BoxShape3D_intake")
 
-[node name="Intake" type="MeshInstance3D" parent="Slide" unique_id=1679869026]
+[node name="Intake" type="MeshInstance3D" parent="Slide"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 mesh = SubResource("BoxMesh_intake")
 
-[node name="Mouth" type="MeshInstance3D" parent="Slide" unique_id=1630111912]
+[node name="Mouth" type="MeshInstance3D" parent="Slide"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.91, 0)
 mesh = SubResource("BoxMesh_mouth")
 
-[node name="Strip" type="MeshInstance3D" parent="Slide" unique_id=93269800]
+[node name="Strip" type="MeshInstance3D" parent="Slide"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_strip")
 
-[node name="Outlet" type="Marker3D" parent="Slide" unique_id=435424541]
+[node name="Outlet" type="Marker3D" parent="Slide"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.92, 0)
 
-[node name="Lamp" type="OmniLight3D" parent="Slide" unique_id=1681193693]
+[node name="Lamp" type="OmniLight3D" parent="Slide"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 1.6, 0)
 light_energy = 1.5
 omni_range = 3.0
 
-[node name="Obstacle" type="NavigationObstacle3D" parent="." unique_id=337893408]
+[node name="Obstacle" type="NavigationObstacle3D" parent="."]
 radius = 1.0
 
-[node name="Highlight" type="MeshInstance3D" parent="." unique_id=1724432017]
+[node name="Highlight" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
 visible = false
 cast_shadow = 0

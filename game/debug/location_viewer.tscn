@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c4y6bv1ktf7r5" path="res://game/debug/location_viewer.gd" id="1_viewer"]
 
-[node name="LocationViewer" type="Control" unique_id=541117229]
+[node name="LocationViewer" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +11,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_viewer")
 
-[node name="Background" type="ColorRect" parent="." unique_id=513358231]
+[node name="Background" type="ColorRect" parent="."]
 show_behind_parent = true
 layout_mode = 1
 anchors_preset = 15
@@ -22,7 +22,7 @@ grow_vertical = 2
 mouse_filter = 2
 color = Color(0.08, 0.08, 0.1, 1)
 
-[node name="Info" type="Label" parent="." unique_id=464750860]
+[node name="Info" type="Label" parent="."]
 layout_mode = 0
 offset_left = 12.0
 offset_top = 8.0

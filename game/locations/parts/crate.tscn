@@ -21,41 +21,41 @@ albedo_color = Color(1, 0.75, 0.3, 1)
 [sub_resource type="BoxMesh" id="BoxMesh_kq3vh"]
 size = Vector3(1.6, 0.02, 1.2)
 
-[node name="Crate" type="Node3D" unique_id=860444496]
+[node name="Crate" type="Node3D"]
 script = ExtResource("1_bqy41")
 interact_range = 1.6
 
-[node name="Body" type="StaticBody3D" parent="." unique_id=2024378135]
+[node name="Body" type="StaticBody3D" parent="."]
 
-[node name="Shape" type="CollisionShape3D" parent="Body" unique_id=801447883]
+[node name="Shape" type="CollisionShape3D" parent="Body"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37, 0)
 shape = SubResource("BoxShape3D_bqy41")
 
-[node name="Base" type="Node3D" parent="." unique_id=68756503]
+[node name="Base" type="Node3D" parent="."]
 
-[node name="Mesh" type="MeshInstance3D" parent="Base" unique_id=267985191]
+[node name="Mesh" type="MeshInstance3D" parent="Base"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Crate_base"
 
-[node name="Lid" type="Node3D" parent="." unique_id=67832136]
+[node name="Lid" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0.4)
 
-[node name="Top" type="Node3D" parent="Lid" unique_id=78829850]
+[node name="Top" type="Node3D" parent="Lid"]
 
-[node name="Mesh" type="MeshInstance3D" parent="Lid/Top" unique_id=1115875625]
+[node name="Mesh" type="MeshInstance3D" parent="Lid/Top"]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Crate_lid"
 
-[node name="Strip" type="MeshInstance3D" parent="." unique_id=1460207368]
+[node name="Strip" type="MeshInstance3D" parent="."]
 material_override = SubResource("StandardMaterial3D_gv5au")
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_field")
 part = &"Crate_strip"
 cover = false
 
-[node name="Highlight" type="MeshInstance3D" parent="." unique_id=1176835112]
+[node name="Highlight" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
 visible = false
 material_override = SubResource("StandardMaterial3D_ud2ww")

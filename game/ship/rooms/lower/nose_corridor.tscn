@@ -1,3 +1,3 @@
 [gd_scene format=3 uid="uid://2jwixpr1oqas"]
 
-[node name="NoseCorridor" type="Node3D" unique_id=1613028340]
+[node name="NoseCorridor" type="Node3D"]

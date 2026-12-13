@@ -9,21 +9,21 @@ size = Vector3(1.2, 0.5, 2.2)
 [sub_resource type="BoxMesh" id="BoxMesh_bed"]
 material = ExtResource("mat_bed")
 
-[node name="Crew5" type="Node3D" unique_id=3551679]
+[node name="Crew5" type="Node3D"]
 
-[node name="Sign" parent="." unique_id=1265356791 instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.75, -5.72)
 text = "Crew 5"
 color = Color(1, 0.72, 0.48, 1)
 font_size = 36
 anchor = 1
 
-[node name="Bed" type="StaticBody3D" parent="." unique_id=841893836]
+[node name="Bed" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0.25, 4.45)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed" unique_id=1693462169]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed"]
 shape = SubResource("BoxShape3D_n_1_2x0_5x2_2")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed" unique_id=982921243]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed"]
 transform = Transform3D(1.2, 0, 0, 0, 0.5, 0, 0, 0, 2.2, 0, 0, 0)
 mesh = SubResource("BoxMesh_bed")

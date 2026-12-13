@@ -13,39 +13,39 @@ size = Vector3(4, 1.1, 0.8)
 [sub_resource type="BoxMesh" id="BoxMesh_prop"]
 material = ExtResource("mat_prop")
 
-[node name="Armor" type="Node3D" unique_id=1372457074]
+[node name="Armor" type="Node3D"]
 
-[node name="Sign" parent="." unique_id=2002876336 instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.75, 1.75, -5.72)
 text = "Armor"
 color = Color(0.3, 0.9, 0.85, 1)
 font_size = 56
 anchor = 2
 
-[node name="Counter" type="StaticBody3D" parent="." unique_id=1854269493]
+[node name="Counter" type="StaticBody3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 3)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Counter" unique_id=752245982]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Counter"]
 shape = SubResource("BoxShape3D_n_4x1_1x0_8")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Counter" unique_id=715397967]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Counter"]
 transform = Transform3D(4, 0, 0, 0, 1.1, 0, 0, 0, 0.8, 0, 0, 0)
 mesh = SubResource("BoxMesh_prop")
 
-[node name="UpgradeStation" parent="." unique_id=1270469018 instance=ExtResource("16_armor_station")]
+[node name="UpgradeStation" parent="." instance=ExtResource("16_armor_station")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -4.4)
 
-[node name="SuitTech" parent="." unique_id=176543486 node_paths=PackedStringArray("work_spots") instance=ExtResource("90_npc")]
+[node name="SuitTech" parent="." node_paths=PackedStringArray("work_spots") instance=ExtResource("90_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, 0, 1.6)
 profile = ExtResource("91_profile")
 work_spots = [NodePath("../SuitTechFrame"), NodePath("../SuitTechCounter")]
 
-[node name="SuitTechFrame" type="Marker3D" parent="." unique_id=872631801]
+[node name="SuitTechFrame" type="Marker3D" parent="."]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1.5, 0, -3.4)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"Tap", &"CheckWrist"])
 
-[node name="SuitTechCounter" type="Marker3D" parent="." unique_id=66925048]
+[node name="SuitTechCounter" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.6)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"LookAround"])

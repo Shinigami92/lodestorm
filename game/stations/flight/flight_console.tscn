@@ -39,48 +39,48 @@ material = SubResource("StandardMaterial3D_highlight")
 inner_radius = 0.4
 outer_radius = 0.46
 
-[node name="FlightConsole" type="Node3D" unique_id=1151445350 node_paths=PackedStringArray("view_focus")]
+[node name="FlightConsole" type="Node3D" node_paths=PackedStringArray("view_focus")]
 script = ExtResource("1_script")
 view_height = 2.6
 view_focus = NodePath("Focus")
 
-[node name="Lever" type="Node3D" parent="." unique_id=1413927210]
+[node name="Lever" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
 
-[node name="Base" type="MeshInstance3D" parent="Lever" unique_id=703566241]
+[node name="Base" type="MeshInstance3D" parent="Lever"]
 mesh = SubResource("BoxMesh_base")
 
-[node name="Handle" type="Node3D" parent="Lever" unique_id=1121198809]
+[node name="Handle" type="Node3D" parent="Lever"]
 
-[node name="Stick" type="MeshInstance3D" parent="Lever/Handle" unique_id=1538112701]
+[node name="Stick" type="MeshInstance3D" parent="Lever/Handle"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
 mesh = SubResource("CylinderMesh_stick")
 
-[node name="Knob" type="MeshInstance3D" parent="Lever/Handle" unique_id=434689940]
+[node name="Knob" type="MeshInstance3D" parent="Lever/Handle"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, 0)
 mesh = SubResource("SphereMesh_knob")
 
-[node name="Part" type="Node3D" parent="Lever" unique_id=460106854 node_paths=PackedStringArray("outline")]
+[node name="Part" type="Node3D" parent="Lever" node_paths=PackedStringArray("outline")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
 script = ExtResource("5_part")
 pick_radius = 0.3
 card_offset = Vector2(1, 0.2)
 outline = NodePath("../Handle")
 
-[node name="Focus" type="Marker3D" parent="." unique_id=1927433940]
+[node name="Focus" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 1.2, 0)
 
-[node name="Use" type="Node3D" parent="." unique_id=254892976]
+[node name="Use" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
 script = ExtResource("4_use")
 interact_range = 1.4
 
-[node name="Highlight" type="MeshInstance3D" parent="Use" unique_id=409980469]
+[node name="Highlight" type="MeshInstance3D" parent="Use"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
 visible = false
 mesh = SubResource("TorusMesh_highlight")
 
-[node name="Card" parent="." unique_id=331206422 instance=ExtResource("2_panel")]
+[node name="Card" parent="." instance=ExtResource("2_panel")]
 menu = ExtResource("3_card")
 size = Vector2(1, 0.96)
 pixels_per_meter = 500.0

@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dw8k4xmfxgfmd" path="res://game/stations/hold/hold_card.gd" id="1_script"]
 [ext_resource type="Theme" uid="uid://jh0kgjpj5o31" path="res://assets/ui/terminal_theme.tres" id="2_theme"]
 
-[node name="HoldCard" type="PanelContainer" unique_id=830122244]
+[node name="HoldCard" type="PanelContainer"]
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
@@ -14,45 +14,45 @@ theme = ExtResource("2_theme")
 theme_type_variation = &"Card"
 script = ExtResource("1_script")
 
-[node name="Layout" type="VBoxContainer" parent="." unique_id=1244008057]
+[node name="Layout" type="VBoxContainer" parent="."]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Head" type="HBoxContainer" parent="Layout" unique_id=1789134820]
+[node name="Head" type="HBoxContainer" parent="Layout"]
 layout_mode = 2
 theme_override_constants/separation = 14
 
-[node name="Badge" type="CenterContainer" parent="Layout/Head" unique_id=426721901]
+[node name="Badge" type="CenterContainer" parent="Layout/Head"]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="Title" type="Label" parent="Layout/Head" unique_id=242159566]
+[node name="Title" type="Label" parent="Layout/Head"]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"CardTitle"
 
-[node name="Band" type="Label" parent="Layout" unique_id=145338176]
+[node name="Band" type="Label" parent="Layout"]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardNote"
 
-[node name="Amount" type="Label" parent="Layout" unique_id=1879950694]
+[node name="Amount" type="Label" parent="Layout"]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardText"
 
-[node name="FoundIn" type="Label" parent="Layout" unique_id=986328829]
+[node name="FoundIn" type="Label" parent="Layout"]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardText"
 autowrap_mode = 3
 
-[node name="Drill" type="Label" parent="Layout" unique_id=662976981]
+[node name="Drill" type="Label" parent="Layout"]
 unique_name_in_owner = true
 auto_translate_mode = 2
 modulate = Color(1, 1, 1, 0.75)
@@ -60,12 +60,12 @@ layout_mode = 2
 theme_type_variation = &"CardText"
 autowrap_mode = 3
 
-[node name="Buttons" type="HFlowContainer" parent="Layout" unique_id=1475912631]
+[node name="Buttons" type="HFlowContainer" parent="Layout"]
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 8
 
-[node name="Close" type="Button" parent="Layout/Buttons" unique_id=2091305830]
+[node name="Close" type="Button" parent="Layout/Buttons"]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0

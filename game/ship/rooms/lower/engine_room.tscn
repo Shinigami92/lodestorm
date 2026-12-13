@@ -6,29 +6,29 @@
 [ext_resource type="Resource" uid="uid://dvd7ogckuu0u5" path="res://game/npcs/crew/engineer.tres" id="91_profile"]
 [ext_resource type="Script" uid="uid://dppq7a1sy5iu8" path="res://game/npcs/work_spot.gd" id="95_work_spot"]
 
-[node name="EngineRoom" type="Node3D" unique_id=1379866674]
+[node name="EngineRoom" type="Node3D"]
 
-[node name="Sign" parent="." unique_id=1614848645 instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 1.75, -5.72)
 text = "Engine room"
 color = Color(1, 0.42, 0.12, 1)
 font_size = 56
 anchor = 1
 
-[node name="DriveCore" parent="." unique_id=1024037690 instance=ExtResource("1_drive_core")]
+[node name="DriveCore" parent="." instance=ExtResource("1_drive_core")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, 0.5)
 
-[node name="Engineer" parent="." unique_id=485607057 node_paths=PackedStringArray("work_spots") instance=ExtResource("90_npc")]
+[node name="Engineer" parent="." node_paths=PackedStringArray("work_spots") instance=ExtResource("90_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -1.5)
 profile = ExtResource("91_profile")
 work_spots = [NodePath("../EngineerCore"), NodePath("../EngineerWatch")]
 
-[node name="EngineerCore" type="Marker3D" parent="." unique_id=167040877]
+[node name="EngineerCore" type="Marker3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -5.4, 0, 0.5)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"Tap"])
 
-[node name="EngineerWatch" type="Marker3D" parent="." unique_id=1566200216]
+[node name="EngineerWatch" type="Marker3D" parent="."]
 transform = Transform3D(-0.5, 0, -0.866025, 0, 1, 0, 0.866025, 0, -0.5, -3, 0, 3)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"LookAround", &"CheckWrist"])

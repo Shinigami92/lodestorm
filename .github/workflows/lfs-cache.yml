@@ -1,0 +1,23 @@
+name: LFS cache
+
+# GitHub deletes caches unused for 7 days; without main's LFS cache the next run (e.g. a Renovate
+# pull request after weeks without a merge) pulls every LFS object again. This uses it twice a week.
+on:
+  schedule:
+    - cron: "17 3 * * 0,4"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  keep:
+    name: Keep the LFS cache
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Pull LFS objects
+        uses: ./.github/actions/lfs-pull

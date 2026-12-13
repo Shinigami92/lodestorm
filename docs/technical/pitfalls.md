@@ -12,6 +12,7 @@ Traps that cost time once, grouped by where they bite. The rules themselves are 
 - The editor log keeps parse errors from reloads in the middle of an edit: check whether the game run itself was clean.
 - godot-ai's `game_eval` fails with `EVAL_GAME_NOT_READY` while the game window is in the background. `input_mouse` motion doesn't move `get_viewport().get_mouse_position()` (aim through `player.aim.at_screen_position`); `input_action`/`input_sequence` set the action state without `InputEvent`s, so menus driven by `_input` ignore them: use `input_key`.
 - `source/` folders with `.blend` files need a `.gdignore` before the first `.blend` lands there, or the editor imports it (a stray `.blend.import` and `textures/` folder). `tmp/` has one too: keep it when cleaning up.
+- The editor's project upgrade to a new Godot version re-saves every scene and resource. The 4.8 one silently dropped overrides on instanced nodes (a `.glb` child's material, an instanced scene's child, a `PackedVector3Array` on an instance), merged a duplicated sub-resource id and added `unique_id`s everywhere. Before committing one: load every changed file in both versions headless and compare the stored values node by node, strip the `unique_id`s again, and run the scripts that write scenes (`hull_build.py`, `ostra_build.py`; `tools/lint.sh` fails on the editor's version). Headless runs can't read shader defaults (dummy renderer): compare written-out shader parameters with the uniforms in the shader files.
 
 ## GDScript
 

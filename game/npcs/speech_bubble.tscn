@@ -56,7 +56,6 @@ mouse_filter = 2
 bbcode_enabled = true
 fit_content = true
 scroll_active = false
-autowrap_mode = 3
 horizontal_alignment = 1
 
 [node name="Tail" type="Control" parent="Layout"]

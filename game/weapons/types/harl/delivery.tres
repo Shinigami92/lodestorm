@@ -4,5 +4,3 @@
 
 [resource]
 script = ExtResource("1_script")
-speed = 30.0
-reach = 25.0

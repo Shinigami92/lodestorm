@@ -5,13 +5,6 @@
 
 [resource]
 script = ExtResource("1_script")
-damage = 8.0
-reach = 14.0
-cooldown = 2.0
-wind_up = 0.3
-recovery = 0.2
-on_the_move = true
-against_miners = false
 min_range = 6.0
 glob_speed = 20.0
 min_flight_time = 0.15
@@ -21,4 +14,11 @@ splash_radius = 1.0
 puddle_radius = 1.0
 puddle_time = 3.0
 puddle_damage = 5.0
+damage = 8.0
+reach = 14.0
+cooldown = 2.0
+wind_up = 0.3
+recovery = 0.2
+against_miners = false
+on_the_move = true
 wind_up_sound = ExtResource("2_windup_spit")

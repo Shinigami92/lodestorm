@@ -8,12 +8,12 @@
 [ext_resource type="Script" uid="uid://dhdqw1mpkxnpa" path="res://game/weapons/weapon_part.gd" id="6_part"]
 [ext_resource type="Resource" uid="uid://c5loti54v81i2" path="res://assets/audio/sfx/weapons/auger_thrust.tres" id="7_sound"]
 [ext_resource type="Resource" uid="uid://d35g0d00lkle4" path="res://game/weapons/types/auger/trigger.tres" id="9_trigger"]
-[ext_resource type="Resource" uid="uid://b8pfanscv1yuq" path="res://game/weapons/types/auger/mk_damage.tres" id="mk_damage"]
-[ext_resource type="Resource" uid="uid://c4whuntbhj2ai" path="res://game/weapons/types/auger/mk_rate.tres" id="mk_rate"]
-[ext_resource type="Resource" uid="uid://j1bdigqgvctq" path="res://game/weapons/types/auger/mk_ramp.tres" id="mk_ramp"]
 [ext_resource type="Script" uid="uid://cg4q1jcoxlcav" path="res://game/items/item_type.gd" id="item_type"]
-[ext_resource type="Resource" uid="uid://io1gj2n1doh" path="res://game/ores/types/ore_kyrite.tres" id="ore_kyrite"]
+[ext_resource type="Resource" uid="uid://b8pfanscv1yuq" path="res://game/weapons/types/auger/mk_damage.tres" id="mk_damage"]
+[ext_resource type="Resource" uid="uid://j1bdigqgvctq" path="res://game/weapons/types/auger/mk_ramp.tres" id="mk_ramp"]
+[ext_resource type="Resource" uid="uid://c4whuntbhj2ai" path="res://game/weapons/types/auger/mk_rate.tres" id="mk_rate"]
 [ext_resource type="Resource" uid="uid://dsspev82ieiuo" path="res://game/ores/types/ore_indral.tres" id="ore_indral"]
+[ext_resource type="Resource" uid="uid://io1gj2n1doh" path="res://game/ores/types/ore_kyrite.tres" id="ore_kyrite"]
 
 [resource]
 script = ExtResource("1_script")
@@ -30,6 +30,7 @@ delivery = ExtResource("3_delivery")
 effects = Array[ExtResource("4_effect")]([ExtResource("5_damage")])
 parts = Array[ExtResource("6_part")]([ExtResource("mk_damage"), ExtResource("mk_rate"), ExtResource("mk_ramp")])
 build_cost = Dictionary[ExtResource("item_type"), int]({
-ExtResource("ore_kyrite"): 300, ExtResource("ore_indral"): 150
+ExtResource("ore_kyrite"): 300,
+ExtResource("ore_indral"): 150
 })
 attack_sound = ExtResource("7_sound")

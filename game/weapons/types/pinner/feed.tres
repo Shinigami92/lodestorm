@@ -5,5 +5,5 @@
 
 [resource]
 script = ExtResource("1_script")
-ore_per_round = 0.0
 charged_sound = ExtResource("2_charged")
+ore_per_round = 0.0

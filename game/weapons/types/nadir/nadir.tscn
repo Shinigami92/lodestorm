@@ -10,32 +10,22 @@ albedo_color = Color(0.13, 0.135, 0.145, 1)
 metallic = 0.6
 roughness = 0.45
 
+[sub_resource type="BoxMesh" id="BoxMesh_body"]
+material = SubResource("StandardMaterial3D_metal")
+size = Vector3(0.15, 0.15, 0.3)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_grip"]
 albedo_color = Color(0.07, 0.07, 0.075, 1)
 roughness = 0.8
+
+[sub_resource type="BoxMesh" id="BoxMesh_grip"]
+material = SubResource("StandardMaterial3D_grip")
+size = Vector3(0.05, 0.13, 0.06)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dark"]
 albedo_color = Color(0.2, 0.19, 0.18, 1)
 metallic = 0.7
 roughness = 0.35
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rim"]
-albedo_color = Color(0.05, 0.05, 0.05, 1)
-emission_enabled = true
-emission = Color(1, 0.78, 0.35, 1)
-emission_energy_multiplier = 2.5
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_core"]
-albedo_color = Color(0.015, 0.012, 0.01, 1)
-roughness = 0.2
-
-[sub_resource type="BoxMesh" id="BoxMesh_body"]
-material = SubResource("StandardMaterial3D_metal")
-size = Vector3(0.15, 0.15, 0.3)
-
-[sub_resource type="BoxMesh" id="BoxMesh_grip"]
-material = SubResource("StandardMaterial3D_grip")
-size = Vector3(0.05, 0.13, 0.06)
 
 [sub_resource type="TorusMesh" id="TorusMesh_emitter"]
 material = SubResource("StandardMaterial3D_dark")
@@ -44,6 +34,12 @@ outer_radius = 0.115
 rings = 16
 ring_segments = 8
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rim"]
+albedo_color = Color(0.05, 0.05, 0.05, 1)
+emission_enabled = true
+emission = Color(1, 0.78, 0.35, 1)
+emission_energy_multiplier = 2.5
+
 [sub_resource type="TorusMesh" id="TorusMesh_rim"]
 material = SubResource("StandardMaterial3D_rim")
 inner_radius = 0.06
@@ -51,12 +47,9 @@ outer_radius = 0.07
 rings = 16
 ring_segments = 8
 
-[sub_resource type="TorusMesh" id="TorusMesh_front"]
-material = SubResource("StandardMaterial3D_metal")
-inner_radius = 0.05
-outer_radius = 0.068
-rings = 16
-ring_segments = 8
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_core"]
+albedo_color = Color(0.015, 0.012, 0.01, 1)
+roughness = 0.2
 
 [sub_resource type="SphereMesh" id="SphereMesh_core"]
 material = SubResource("StandardMaterial3D_core")
@@ -64,6 +57,13 @@ radius = 0.055
 height = 0.11
 radial_segments = 12
 rings = 6
+
+[sub_resource type="TorusMesh" id="TorusMesh_front"]
+material = SubResource("StandardMaterial3D_metal")
+inner_radius = 0.05
+outer_radius = 0.068
+rings = 16
+ring_segments = 8
 
 [node name="Nadir" type="Node3D"]
 script = ExtResource("1_script")
@@ -104,11 +104,10 @@ color = Color(1, 0.78, 0.35, 1)
 [node name="AmmoGauge" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.077, 0.12, -0.02)
 script = ExtResource("10_gauge")
-color = Color(1, 0.78, 0.35, 1)
-energy = 3.0
 size = Vector3(0.004, 0.07, 0.2)
 gap = 0.006
-segments = 0
+color = Color(1, 0.78, 0.35, 1)
+energy = 3.0
 
 [node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -0.035, 0.196, 0.08)

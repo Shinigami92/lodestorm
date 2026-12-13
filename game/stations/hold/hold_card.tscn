@@ -30,8 +30,8 @@ layout_mode = 2
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
-theme_type_variation = &"CardTitle"
 size_flags_horizontal = 3
+theme_type_variation = &"CardTitle"
 
 [node name="Band" type="Label" parent="Layout"]
 unique_name_in_owner = true
@@ -55,9 +55,9 @@ autowrap_mode = 3
 [node name="Drill" type="Label" parent="Layout"]
 unique_name_in_owner = true
 auto_translate_mode = 2
-theme_type_variation = &"CardText"
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
+theme_type_variation = &"CardText"
 autowrap_mode = 3
 
 [node name="Buttons" type="HFlowContainer" parent="Layout"]

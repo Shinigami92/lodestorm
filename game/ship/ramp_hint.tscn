@@ -8,7 +8,7 @@
 script = ExtResource("1_script")
 
 [node name="Bubble" parent="." instance=ExtResource("2_panel")]
+menu = ExtResource("3_bubble")
 size = Vector2(1.8, 0.8)
 pixels_per_meter = 450.0
 transparent = true
-menu = ExtResource("3_bubble")

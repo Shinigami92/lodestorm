@@ -4,7 +4,3 @@
 
 [resource]
 script = ExtResource("1_script")
-reveal_range = 8.0
-shown_time = 3.0
-fade_time = 0.4
-bend = 0.035

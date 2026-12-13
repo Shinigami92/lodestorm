@@ -7,11 +7,10 @@
 
 [resource]
 script = ExtResource("1_script")
-scene = ExtResource("2_scene")
 display_name = "Darter"
+scene = ExtResource("2_scene")
 cap_share = 0.5
 tier = 5
-role = 1
 max_health = 20.0
 stagger_threshold = 12.0
 knockback = 1.2
@@ -22,6 +21,5 @@ detection_range = 22.0
 chase_range = 26.0
 keep_away = 4.0
 flight_height = 3.0
-dive_height = 1.0
 voice_pitch = 1.25
 attacks = Array[ExtResource("3_attack")]([ExtResource("4_dive")])

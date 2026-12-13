@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="AlloyCatalog" format=3 uid="uid://dx1c0fgtoyvlq"]
 
-[ext_resource type="Script" uid="uid://bajtoboqlfg3g" path="res://game/refinery/alloy_catalog.gd" id="1_script"]
 [ext_resource type="Script" uid="uid://clssy2q7i261w" path="res://game/refinery/alloy_type.gd" id="1_alloy_type"]
+[ext_resource type="Script" uid="uid://bajtoboqlfg3g" path="res://game/refinery/alloy_catalog.gd" id="1_script"]
 [ext_resource type="Resource" uid="uid://bfxngh48jlfwu" path="res://game/refinery/alloys/alloy_cobrel.tres" id="2_cobrel"]
 [ext_resource type="Resource" uid="uid://dvkvf6q0x7p5x" path="res://game/refinery/alloys/alloy_gantrite.tres" id="3_gantrite"]
 [ext_resource type="Resource" uid="uid://cyl735aw0m2ag" path="res://game/refinery/alloys/alloy_merisk.tres" id="4_merisk"]

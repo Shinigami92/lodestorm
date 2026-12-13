@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://mvfidldmdr6j"]
 
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
-[ext_resource type="Script" uid="uid://drxy3f7k8buie" path="res://game/talks/talk_spot.gd" id="96_talk_spot"]
 [ext_resource type="Script" uid="uid://db7cvixuwi3wy" path="res://game/story/story_shown.gd" id="40_story_shown"]
 [ext_resource type="PackedScene" uid="uid://n746p13jywoe" path="res://game/mining/old_miner.tscn" id="41_old_miner"]
+[ext_resource type="Script" uid="uid://drxy3f7k8buie" path="res://game/talks/talk_spot.gd" id="96_talk_spot"]
 
 [node name="CargoBay" type="Node3D"]
 
@@ -17,14 +17,16 @@ font_size = 56
 
 [node name="ToLowerDeck" parent="Guides" instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.75, 2.7, -14.47)
-text = "Armory · Upgrades\nRange · Medical · Engine"
+text = "Armory · Upgrades
+Range · Medical · Engine"
 color = Color(1, 0.72, 0.3, 1)
 font_size = 32
 arrow = 1
 
 [node name="ToLift" parent="Guides" instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.15, 2.9, -14.47)
-text = "Lift\nMess · Cabins · Bridge"
+text = "Lift
+Mess · Cabins · Bridge"
 color = Color(1, 0.72, 0.3, 1)
 font_size = 36
 arrow = 3

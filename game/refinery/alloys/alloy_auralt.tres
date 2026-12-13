@@ -9,8 +9,12 @@
 [resource]
 script = ExtResource("1_script")
 tier = 4
-recipe = Dictionary[ExtResource("2_ore_type"), int]({ExtResource("3_tessar"): 10, ExtResource("4_duskine"): 5, ExtResource("5_aethrine"): 3})
+recipe = Dictionary[ExtResource("2_ore_type"), int]({
+ExtResource("3_tessar"): 10,
+ExtResource("4_duskine"): 5,
+ExtResource("5_aethrine"): 3
+})
 seconds_per_bar = 600.0
 display_name = "Auralt"
-color = Color(1.0, 0.94, 0.72, 1)
+color = Color(1, 0.94, 0.72, 1)
 glow = 7

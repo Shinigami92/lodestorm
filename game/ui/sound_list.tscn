@@ -26,9 +26,9 @@ step = 0.1
 value = 1.0
 
 [node name="Value" type="Label" parent="Master"]
+auto_translate_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-auto_translate_mode = 2
 text = "100 %"
 
 [node name="EffectsLabel" type="Label" parent="."]
@@ -49,9 +49,9 @@ step = 0.1
 value = 1.0
 
 [node name="Value" type="Label" parent="Effects"]
+auto_translate_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-auto_translate_mode = 2
 text = "100 %"
 
 [node name="AmbienceLabel" type="Label" parent="."]
@@ -72,9 +72,9 @@ step = 0.1
 value = 1.0
 
 [node name="Value" type="Label" parent="Ambience"]
+auto_translate_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-auto_translate_mode = 2
 text = "100 %"
 
 [node name="VoiceLabel" type="Label" parent="."]
@@ -95,7 +95,7 @@ step = 0.1
 value = 1.0
 
 [node name="Value" type="Label" parent="Voice"]
+auto_translate_mode = 2
 custom_minimum_size = Vector2(100, 0)
 layout_mode = 2
-auto_translate_mode = 2
 text = "100 %"

@@ -9,4 +9,3 @@ transform = Transform3D(0.682, 0, 0.731, 0, 1, 0, -0.731, 0, 0.682, -2.295, 2.3,
 text = "Specimen lab"
 color = Color(0.55, 1, 0.75, 1)
 font_size = 56
-

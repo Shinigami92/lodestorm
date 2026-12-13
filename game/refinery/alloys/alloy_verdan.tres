@@ -9,7 +9,11 @@
 [resource]
 script = ExtResource("1_script")
 tier = 2
-recipe = Dictionary[ExtResource("2_ore_type"), int]({ExtResource("3_tessar"): 10, ExtResource("4_ressa"): 5, ExtResource("5_emerin"): 3})
+recipe = Dictionary[ExtResource("2_ore_type"), int]({
+ExtResource("3_tessar"): 10,
+ExtResource("4_ressa"): 5,
+ExtResource("5_emerin"): 3
+})
 seconds_per_bar = 180.0
 display_name = "Verdan"
 color = Color(0.7, 0.78, 0.22, 1)

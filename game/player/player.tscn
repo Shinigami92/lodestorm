@@ -10,21 +10,22 @@
 [ext_resource type="Shader" uid="uid://dd3jkjn1xo700" path="res://assets/shaders/occluded_silhouette.gdshader" id="8_silhouette"]
 [ext_resource type="Material" uid="uid://c3ugtgrs1cj2n" path="res://assets/shaders/rim_light.tres" id="9_rim"]
 [ext_resource type="PackedScene" uid="uid://yj82i5sgqayt" path="res://assets/player/player.glb" id="10_model"]
-[ext_resource type="Resource" uid="uid://uxhufyc1cck0" path="res://game/player/default_arsenal.tres" id="11_arsenal"]
 [ext_resource type="Script" uid="uid://dqnkf5jxxct5w" path="res://game/player/player_animator.gd" id="11_animator"]
+[ext_resource type="Resource" uid="uid://uxhufyc1cck0" path="res://game/player/default_arsenal.tres" id="11_arsenal"]
 [ext_resource type="Resource" uid="uid://ggx6tlfvpyaw" path="res://game/progression/upgrades/armor.tres" id="12_armor"]
 [ext_resource type="Script" uid="uid://deeyxoo5wte0w" path="res://game/player/suit_ring.gd" id="13_suit_ring"]
 [ext_resource type="Script" uid="uid://bnwehkhg05fkb" path="res://game/player/target_marker.gd" id="14_target_marker"]
 [ext_resource type="Script" uid="uid://bprh6h24j2r2n" path="res://game/player/ore_arrival.gd" id="15_ore_arrival"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
-radius = 0.4
-height = 1.8
-
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_silhouette"]
 render_priority = 1
 next_pass = ExtResource("9_rim")
 shader = ExtResource("8_silhouette")
+shader_parameter/color = Color(0.95, 0.55, 0.15, 0.7)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.4
+height = 1.8
 
 [node name="Player" type="CharacterBody3D"]
 collision_mask = 5
@@ -71,9 +72,9 @@ script = ExtResource("6_ship_pointer")
 [node name="Countdown" type="Label3D" parent="ShipPointer"]
 auto_translate_mode = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, -2.8)
+pixel_size = 0.009
 billboard = 1
 no_depth_test = true
-pixel_size = 0.009
 font_size = 96
 outline_size = 24
 uppercase = true

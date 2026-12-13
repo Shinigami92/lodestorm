@@ -3,21 +3,21 @@
 [ext_resource type="PackedScene" uid="uid://d057noxvdl5cn" path="res://game/ui/terminal.tscn" id="9_terminal"]
 [ext_resource type="PackedScene" uid="uid://c1m25gkd63oyd" path="res://game/ui/settings_menu.tscn" id="10_settings_menu"]
 [ext_resource type="PackedScene" uid="uid://4mmh6l2lffob" path="res://game/stations/bed/bed.tscn" id="19_bed"]
-[ext_resource type="StandardMaterial3D" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
-[ext_resource type="StandardMaterial3D" uid="uid://bsxkdanvkne6s" path="res://game/ship/materials/locker.tres" id="mat_locker"]
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_bed"]
-material = ExtResource("mat_bed")
-
-[sub_resource type="BoxMesh" id="BoxMesh_locker"]
-material = ExtResource("mat_locker")
+[ext_resource type="Material" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
+[ext_resource type="Material" uid="uid://bsxkdanvkne6s" path="res://game/ship/materials/locker.tres" id="mat_locker"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_1_2x0_5x2_2"]
 size = Vector3(1.2, 0.5, 2.2)
 
+[sub_resource type="BoxMesh" id="BoxMesh_bed"]
+material = ExtResource("mat_bed")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_1x2x0_6"]
 size = Vector3(1, 2, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_locker"]
+material = ExtResource("mat_locker")
 
 [node name="Cabin1" type="Node3D"]
 
@@ -53,5 +53,4 @@ menu = ExtResource("10_settings_menu")
 
 [node name="BedStation" parent="." node_paths=PackedStringArray("bed") instance=ExtResource("19_bed")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.75, 0, -4.45)
-number = 1
 bed = NodePath("../Bed")

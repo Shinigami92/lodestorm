@@ -9,8 +9,8 @@
 
 [resource]
 script = ExtResource("1_script")
-scene = ExtResource("2_scene")
 display_name = "Ravager"
+scene = ExtResource("2_scene")
 cap_share = 0.0
 tier = 3
 role = 0

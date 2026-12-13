@@ -10,14 +10,6 @@ albedo_color = Color(0.13, 0.135, 0.145, 1)
 metallic = 0.6
 roughness = 0.45
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_grip"]
-albedo_color = Color(0.07, 0.07, 0.075, 1)
-roughness = 0.8
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hazard"]
-albedo_color = Color(0.5, 0.38, 0.08, 1)
-roughness = 0.7
-
 [sub_resource type="CylinderMesh" id="CylinderMesh_tube"]
 material = SubResource("StandardMaterial3D_metal")
 top_radius = 0.075
@@ -25,6 +17,10 @@ bottom_radius = 0.075
 height = 0.62
 radial_segments = 16
 rings = 1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hazard"]
+albedo_color = Color(0.5, 0.38, 0.08, 1)
+roughness = 0.7
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_band"]
 material = SubResource("StandardMaterial3D_hazard")
@@ -37,6 +33,10 @@ rings = 1
 [sub_resource type="BoxMesh" id="BoxMesh_breech"]
 material = SubResource("StandardMaterial3D_metal")
 size = Vector3(0.16, 0.16, 0.22)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_grip"]
+albedo_color = Color(0.07, 0.07, 0.075, 1)
+roughness = 0.8
 
 [sub_resource type="BoxMesh" id="BoxMesh_grip"]
 material = SubResource("StandardMaterial3D_grip")
@@ -81,10 +81,10 @@ color = Color(1, 0.5, 0.18, 1)
 [node name="AmmoGauge" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.081, 0.12, -0.02)
 script = ExtResource("10_gauge")
-color = Color(1, 0.5, 0.18, 1)
-energy = 3.0
 size = Vector3(0.004, 0.06, 0.18)
 gap = 0.01
+color = Color(1, 0.5, 0.18, 1)
+energy = 3.0
 
 [node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.206, 0.06)

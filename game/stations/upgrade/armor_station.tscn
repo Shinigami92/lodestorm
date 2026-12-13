@@ -12,13 +12,20 @@ albedo_color = Color(0.17, 0.175, 0.185, 1)
 metallic = 0.2
 roughness = 0.6
 
+[sub_resource type="CylinderMesh" id="CylinderMesh_plate"]
+material = SubResource("StandardMaterial3D_body")
+top_radius = 0.6
+bottom_radius = 0.65
+height = 0.05
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glow"]
 shading_mode = 0
 albedo_color = Color(0.3, 0.85, 1, 1)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
-shading_mode = 0
-albedo_color = Color(1, 0.75, 0.3, 1)
+[sub_resource type="TorusMesh" id="TorusMesh_ring"]
+material = SubResource("StandardMaterial3D_glow")
+inner_radius = 0.58
+outer_radius = 0.62
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_post"]
 size = Vector3(0.14, 2.4, 0.14)
@@ -27,24 +34,17 @@ size = Vector3(0.14, 2.4, 0.14)
 material = SubResource("StandardMaterial3D_body")
 size = Vector3(0.14, 2.4, 0.14)
 
-[sub_resource type="BoxMesh" id="BoxMesh_beam"]
-material = SubResource("StandardMaterial3D_body")
-size = Vector3(1.5, 0.14, 0.14)
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_plate"]
-material = SubResource("StandardMaterial3D_body")
-top_radius = 0.6
-bottom_radius = 0.65
-height = 0.05
-
 [sub_resource type="BoxMesh" id="BoxMesh_strip"]
 material = SubResource("StandardMaterial3D_glow")
 size = Vector3(0.02, 2.2, 0.02)
 
-[sub_resource type="TorusMesh" id="TorusMesh_ring"]
-material = SubResource("StandardMaterial3D_glow")
-inner_radius = 0.58
-outer_radius = 0.62
+[sub_resource type="BoxMesh" id="BoxMesh_beam"]
+material = SubResource("StandardMaterial3D_body")
+size = Vector3(1.5, 0.14, 0.14)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
+shading_mode = 0
+albedo_color = Color(1, 0.75, 0.3, 1)
 
 [sub_resource type="TorusMesh" id="TorusMesh_highlight"]
 material = SubResource("StandardMaterial3D_highlight")
@@ -61,8 +61,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
 mesh = SubResource("CylinderMesh_plate")
 
 [node name="Ring" type="MeshInstance3D" parent="."]
-layers = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+layers = 4
 mesh = SubResource("TorusMesh_ring")
 
 [node name="PostLeft" type="StaticBody3D" parent="."]
@@ -109,7 +109,7 @@ pick_radius = 0.45
 card_offset = Vector2(1.05, 0.25)
 
 [node name="Focus" type="Marker3D" parent="."]
-position = Vector3(0.5, 1.2, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.2, 0)
 
 [node name="Use" type="Node3D" parent="."]
 script = ExtResource("4_use")
@@ -121,7 +121,7 @@ visible = false
 mesh = SubResource("TorusMesh_highlight")
 
 [node name="Card" parent="." instance=ExtResource("2_panel")]
+menu = ExtResource("3_card")
 size = Vector2(1, 1.2)
 pixels_per_meter = 500.0
 transparent = true
-menu = ExtResource("3_card")

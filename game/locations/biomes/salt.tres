@@ -6,23 +6,37 @@
 [ext_resource type="Material" uid="uid://nx37wdaeeuii" path="res://assets/terrain/salt_terrain.tres" id="9_terrain"]
 [ext_resource type="Script" uid="uid://dryscppkdg2ut" path="res://game/aliens/alien_strain.gd" id="alien_strain"]
 [ext_resource type="Resource" uid="uid://b1qi3mgf8juj8" path="res://game/aliens/strains/burrower/burrower.tres" id="burrower"]
+[ext_resource type="Material" uid="uid://bnmwlff41rdgn" path="res://assets/terrain/brine.tres" id="fill_brine"]
+[ext_resource type="PackedScene" uid="uid://bqw0r6nxgskt4" path="res://assets/biomes/salt/salt.glb" id="kit_salt"]
 [ext_resource type="Resource" uid="uid://btgl46jl831y2" path="res://game/ores/types/ore_olvane.tres" id="ore_olvane"]
 [ext_resource type="Resource" uid="uid://cad77sebiwhrt" path="res://game/ores/types/ore_ressa.tres" id="ore_ressa"]
 [ext_resource type="Resource" uid="uid://dymgaqh26njgt" path="res://game/ores/types/ore_tessar.tres" id="ore_tessar"]
 [ext_resource type="Resource" uid="uid://b3rmqqe4l0edl" path="res://game/ores/types/ore_vyrel.tres" id="ore_vyrel"]
 [ext_resource type="PackedScene" uid="uid://btunae83bcr70" path="res://game/locations/parts/meteor_crater.tscn" id="part_crater"]
 [ext_resource type="PackedScene" uid="uid://cnejc8qe1ltf4" path="res://game/locations/parts/outpost.tscn" id="part_outpost"]
+[ext_resource type="PackedScene" uid="uid://buc3phhd4luj7" path="res://game/locations/parts/pump_station.tscn" id="part_own"]
 [ext_resource type="Script" uid="uid://bw3tdlxmcsmku" path="res://game/locations/parts/part_placement.gd" id="part_placement"]
 [ext_resource type="PackedScene" uid="uid://whlciwm73uw6" path="res://game/locations/parts/rich_vein.tscn" id="part_vein"]
 [ext_resource type="PackedScene" uid="uid://e35o38gpbntk" path="res://game/locations/parts/wreck.tscn" id="part_wreck"]
-[ext_resource type="PackedScene" uid="uid://buc3phhd4luj7" path="res://game/locations/parts/pump_station.tscn" id="part_own"]
-[ext_resource type="Material" uid="uid://bnmwlff41rdgn" path="res://assets/terrain/brine.tres" id="fill_brine"]
-[ext_resource type="PackedScene" uid="uid://bqw0r6nxgskt4" path="res://assets/biomes/salt/salt.glb" id="kit_salt"]
 [ext_resource type="Resource" uid="uid://bhxbjvfi1fru4" path="res://game/locations/weather/salt.tres" id="weather"]
 
-[sub_resource type="Resource" id="Placement_own"]
-script = ExtResource("part_placement")
-scene = ExtResource("part_own")
+[sub_resource type="Resource" id="Resource_salt_cliff_a"]
+script = ExtResource("2_scatter")
+display_name = "Cliff a"
+model = ExtResource("kit_salt")
+model_part = &"Cliff_a"
+min_scale = 0.5
+max_scale = 1.6
+sink = 0.45
+
+[sub_resource type="Resource" id="Resource_salt_cliff_b"]
+script = ExtResource("2_scatter")
+display_name = "Cliff b"
+model = ExtResource("kit_salt")
+model_part = &"Cliff_b"
+min_scale = 0.5
+max_scale = 1.6
+sink = 0.45
 
 [sub_resource type="Resource" id="Placement_wreck"]
 script = ExtResource("part_placement")
@@ -43,6 +57,10 @@ script = ExtResource("part_placement")
 scene = ExtResource("part_crater")
 rule = 3
 weight = 0.8
+
+[sub_resource type="Resource" id="Placement_own"]
+script = ExtResource("part_placement")
+scene = ExtResource("part_own")
 
 [sub_resource type="Resource" id="Resource_salt_boulder_a"]
 script = ExtResource("2_scatter")
@@ -84,8 +102,6 @@ model_part = &"Pillar_a"
 density = 0.03
 clustering = 0.7
 patch_size = 60.0
-min_scale = 0.8
-max_scale = 1.2
 max_slope = 0.4
 sink = 0.1
 max_tilt = 3.0
@@ -103,7 +119,6 @@ clustering = 0.8
 patch_size = 20.0
 min_scale = 0.7
 max_scale = 1.3
-max_slope = 0.6
 sink = 0.04
 max_tilt = 10.0
 visibility_range = 80.0
@@ -131,8 +146,6 @@ model = ExtResource("kit_salt")
 model_part = &"Bones_a"
 density = 0.015
 clustering = 0.2
-patch_size = 40.0
-min_scale = 0.8
 max_scale = 1.3
 max_slope = 0.3
 sink = 0.03
@@ -146,9 +159,6 @@ model = ExtResource("kit_salt")
 model_part = &"Bones_b"
 density = 0.03
 clustering = 0.3
-patch_size = 40.0
-min_scale = 0.8
-max_scale = 1.2
 max_slope = 0.4
 sink = 0.02
 max_tilt = 5.0
@@ -161,9 +171,7 @@ display_name = "Crust a"
 model = ExtResource("kit_salt")
 model_part = &"Crust_a"
 density = 0.6
-clustering = 0.5
 patch_size = 20.0
-min_scale = 0.8
 max_scale = 1.5
 max_slope = 0.3
 sink = 0.01
@@ -171,27 +179,8 @@ max_tilt = 3.0
 visibility_range = 60.0
 cast_shadow = false
 
-[sub_resource type="Resource" id="Resource_salt_cliff_a"]
-script = ExtResource("2_scatter")
-display_name = "Cliff a"
-model = ExtResource("kit_salt")
-model_part = &"Cliff_a"
-min_scale = 0.5
-max_scale = 1.6
-sink = 0.45
-
-[sub_resource type="Resource" id="Resource_salt_cliff_b"]
-script = ExtResource("2_scatter")
-display_name = "Cliff b"
-model = ExtResource("kit_salt")
-model_part = &"Cliff_b"
-min_scale = 0.5
-max_scale = 1.6
-sink = 0.45
-
 [resource]
 script = ExtResource("1_biome")
-weather = ExtResource("weather")
 display_name = "Salt pans"
 map_color = Color(0.92, 0.9, 0.82, 1)
 area_radius = Vector2(22, 42)
@@ -208,6 +197,7 @@ gap_width = Vector2(5, 9)
 gap_depth = 7.0
 gap_tint = Color(0.2, 0.32, 0.34, 1)
 lip_tint = Color(1, 0.97, 0.9, 1)
+gap_fill = ExtResource("fill_brine")
 gap_fill_level = 2.0
 area_kinds = Array[int]([9, 10])
 floor_relief = 0.8
@@ -221,10 +211,10 @@ bump_height = 0.3
 ground_material = ExtResource("9_terrain")
 tint_variation = 0.05
 scree = 0.3
+weather = ExtResource("weather")
+scatter = Array[ExtResource("2_scatter")]([SubResource("Resource_salt_boulder_a"), SubResource("Resource_salt_boulder_b"), SubResource("Resource_salt_pillar_a"), SubResource("Resource_salt_halite_a"), SubResource("Resource_salt_shrub_a"), SubResource("Resource_salt_bones_a"), SubResource("Resource_salt_bones_b"), SubResource("Resource_salt_crust_a")])
+cliff_dressing = Array[ExtResource("2_scatter")]([SubResource("Resource_salt_cliff_a"), SubResource("Resource_salt_cliff_b")])
 part_pool = Array[ExtResource("part_placement")]([SubResource("Placement_wreck"), SubResource("Placement_outpost"), SubResource("Placement_vein"), SubResource("Placement_crater"), SubResource("Placement_own")])
 part_cover = 0.45
 ores = Array[ExtResource("3_ore_type")]([ExtResource("ore_olvane"), ExtResource("ore_tessar"), ExtResource("ore_vyrel"), ExtResource("ore_ressa")])
 favored_strains = Array[ExtResource("alien_strain")]([ExtResource("burrower")])
-gap_fill = ExtResource("fill_brine")
-scatter = Array[ExtResource("2_scatter")]([SubResource("Resource_salt_boulder_a"), SubResource("Resource_salt_boulder_b"), SubResource("Resource_salt_pillar_a"), SubResource("Resource_salt_halite_a"), SubResource("Resource_salt_shrub_a"), SubResource("Resource_salt_bones_a"), SubResource("Resource_salt_bones_b"), SubResource("Resource_salt_crust_a")])
-cliff_dressing = Array[ExtResource("2_scatter")]([SubResource("Resource_salt_cliff_a"), SubResource("Resource_salt_cliff_b")])

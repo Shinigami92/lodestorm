@@ -49,18 +49,18 @@ columns = 3
 layout_mode = 2
 
 [node name="Paid" type="Label" parent="Layout/CostGrid" groups=["cost_header"]]
-theme_type_variation = &"CardText"
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
 size_flags_horizontal = 3
+theme_type_variation = &"CardText"
 text = "Paid"
 horizontal_alignment = 2
 
 [node name="Hold" type="Label" parent="Layout/CostGrid" groups=["cost_header"]]
-theme_type_variation = &"CardText"
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
 size_flags_horizontal = 3
+theme_type_variation = &"CardText"
 text = "Hold"
 horizontal_alignment = 2
 

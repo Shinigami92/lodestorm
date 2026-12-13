@@ -6,23 +6,43 @@
 [ext_resource type="Material" uid="uid://ch0rp5jvgixln" path="res://assets/terrain/ash_terrain.tres" id="9_terrain"]
 [ext_resource type="Script" uid="uid://dryscppkdg2ut" path="res://game/aliens/alien_strain.gd" id="alien_strain"]
 [ext_resource type="Resource" uid="uid://6hywtomscl4b" path="res://game/aliens/strains/darter/darter.tres" id="darter"]
+[ext_resource type="Material" uid="uid://bonvjwys17std" path="res://assets/terrain/lava.tres" id="fill_lava"]
+[ext_resource type="PackedScene" uid="uid://daet1u0tieuu" path="res://assets/biomes/ash/ash.glb" id="kit_ash"]
 [ext_resource type="Resource" uid="uid://dfy3xlckv7gf7" path="res://game/ores/types/ore_duskine.tres" id="ore_duskine"]
 [ext_resource type="Resource" uid="uid://1uonnxu85sni" path="res://game/ores/types/ore_halcyne.tres" id="ore_halcyne"]
 [ext_resource type="Resource" uid="uid://io1gj2n1doh" path="res://game/ores/types/ore_kyrite.tres" id="ore_kyrite"]
 [ext_resource type="Resource" uid="uid://dymgaqh26njgt" path="res://game/ores/types/ore_tessar.tres" id="ore_tessar"]
 [ext_resource type="PackedScene" uid="uid://btunae83bcr70" path="res://game/locations/parts/meteor_crater.tscn" id="part_crater"]
 [ext_resource type="PackedScene" uid="uid://cnejc8qe1ltf4" path="res://game/locations/parts/outpost.tscn" id="part_outpost"]
+[ext_resource type="PackedScene" uid="uid://b5kq5sc13mgcr" path="res://game/locations/parts/heat_tap.tscn" id="part_own"]
 [ext_resource type="Script" uid="uid://bw3tdlxmcsmku" path="res://game/locations/parts/part_placement.gd" id="part_placement"]
 [ext_resource type="PackedScene" uid="uid://whlciwm73uw6" path="res://game/locations/parts/rich_vein.tscn" id="part_vein"]
 [ext_resource type="PackedScene" uid="uid://e35o38gpbntk" path="res://game/locations/parts/wreck.tscn" id="part_wreck"]
-[ext_resource type="PackedScene" uid="uid://b5kq5sc13mgcr" path="res://game/locations/parts/heat_tap.tscn" id="part_own"]
-[ext_resource type="Material" uid="uid://bonvjwys17std" path="res://assets/terrain/lava.tres" id="fill_lava"]
-[ext_resource type="PackedScene" uid="uid://daet1u0tieuu" path="res://assets/biomes/ash/ash.glb" id="kit_ash"]
 [ext_resource type="Resource" uid="uid://qn8mde21w314" path="res://game/locations/weather/ash.tres" id="weather"]
 
-[sub_resource type="Resource" id="Placement_own"]
-script = ExtResource("part_placement")
-scene = ExtResource("part_own")
+[sub_resource type="Resource" id="Resource_ash_cliff_a"]
+script = ExtResource("2_scatter")
+display_name = "Cliff a"
+model = ExtResource("kit_ash")
+model_part = &"Cliff_a"
+min_scale = 0.5
+max_scale = 1.6
+sink = 0.45
+
+[sub_resource type="Resource" id="Resource_ash_cliff_b"]
+script = ExtResource("2_scatter")
+display_name = "Cliff b"
+model = ExtResource("kit_ash")
+model_part = &"Cliff_b"
+min_scale = 0.5
+max_scale = 1.6
+sink = 0.45
+
+[sub_resource type="Resource" id="Resource_ash_vent"]
+script = ExtResource("2_scatter")
+display_name = "Ash vent"
+model = ExtResource("kit_ash")
+model_part = &"Vent_a"
 
 [sub_resource type="Resource" id="Placement_wreck"]
 script = ExtResource("part_placement")
@@ -44,6 +64,10 @@ scene = ExtResource("part_crater")
 rule = 3
 weight = 0.8
 
+[sub_resource type="Resource" id="Placement_own"]
+script = ExtResource("part_placement")
+scene = ExtResource("part_own")
+
 [sub_resource type="Resource" id="Resource_ash_boulder_a"]
 script = ExtResource("2_scatter")
 display_name = "Boulder a"
@@ -53,7 +77,6 @@ density = 0.05
 clustering = 0.6
 patch_size = 30.0
 min_scale = 0.6
-max_scale = 1.2
 max_slope = 0.8
 sink = 0.08
 max_tilt = 12.0
@@ -83,9 +106,6 @@ model = ExtResource("kit_ash")
 model_part = &"Columns_a"
 density = 0.015
 clustering = 0.8
-patch_size = 40.0
-min_scale = 0.8
-max_scale = 1.2
 max_slope = 0.5
 sink = 0.15
 max_tilt = 4.0
@@ -99,7 +119,6 @@ display_name = "Scoria a"
 model = ExtResource("kit_ash")
 model_part = &"Scoria_a"
 density = 0.6
-clustering = 0.5
 patch_size = 20.0
 min_scale = 0.6
 max_scale = 1.3
@@ -133,9 +152,6 @@ model_part = &"Stump_a"
 density = 0.04
 clustering = 0.7
 patch_size = 35.0
-min_scale = 0.8
-max_scale = 1.2
-max_slope = 0.6
 sink = 0.05
 max_tilt = 6.0
 blocking_radius = 0.45
@@ -150,39 +166,13 @@ model_part = &"Stump_b"
 density = 0.03
 clustering = 0.6
 patch_size = 30.0
-min_scale = 0.8
 max_scale = 1.15
 max_slope = 0.4
 sink = 0.04
 max_tilt = 4.0
 
-[sub_resource type="Resource" id="Resource_ash_cliff_a"]
-script = ExtResource("2_scatter")
-display_name = "Cliff a"
-model = ExtResource("kit_ash")
-model_part = &"Cliff_a"
-min_scale = 0.5
-max_scale = 1.6
-sink = 0.45
-
-[sub_resource type="Resource" id="Resource_ash_cliff_b"]
-script = ExtResource("2_scatter")
-display_name = "Cliff b"
-model = ExtResource("kit_ash")
-model_part = &"Cliff_b"
-min_scale = 0.5
-max_scale = 1.6
-sink = 0.45
-
-[sub_resource type="Resource" id="Resource_ash_vent"]
-script = ExtResource("2_scatter")
-display_name = "Ash vent"
-model = ExtResource("kit_ash")
-model_part = &"Vent_a"
-
 [resource]
 script = ExtResource("1_biome")
-weather = ExtResource("weather")
 display_name = "Ash fields"
 map_color = Color(0.5, 0.46, 0.48, 1)
 area_radius = Vector2(18, 34)
@@ -196,11 +186,13 @@ gap_width = Vector2(6, 10)
 gap_depth = 4.5
 gap_tint = Color(0.85, 0.28, 0.06, 1)
 lip_tint = Color(0.2, 0.18, 0.18, 1)
+gap_fill = ExtResource("fill_lava")
 gap_fill_level = 1.5
 area_kinds = Array[int]([11, 12])
 hazard = 2
 hazard_tint = Color(0.32, 0.18, 0.14, 1)
 hazard_damage = 15.0
+hazard_dressing = SubResource("Resource_ash_vent")
 floor_relief = 2.5
 floor_relief_size = 45.0
 wall_height = 8.5
@@ -213,11 +205,10 @@ ground_material = ExtResource("9_terrain")
 low_ground_tint = Color(0.85, 0.85, 0.85, 1)
 tint_variation = 0.1
 scree = 0.6
+weather = ExtResource("weather")
+scatter = Array[ExtResource("2_scatter")]([SubResource("Resource_ash_boulder_a"), SubResource("Resource_ash_boulder_b"), SubResource("Resource_ash_columns_a"), SubResource("Resource_ash_scoria_a"), SubResource("Resource_ash_cinders"), SubResource("Resource_ash_stump_a"), SubResource("Resource_ash_stump_b")])
+cliff_dressing = Array[ExtResource("2_scatter")]([SubResource("Resource_ash_cliff_a"), SubResource("Resource_ash_cliff_b")])
 part_pool = Array[ExtResource("part_placement")]([SubResource("Placement_wreck"), SubResource("Placement_outpost"), SubResource("Placement_vein"), SubResource("Placement_crater"), SubResource("Placement_own")])
 part_cover = 0.5
 ores = Array[ExtResource("3_ore_type")]([ExtResource("ore_kyrite"), ExtResource("ore_tessar"), ExtResource("ore_duskine"), ExtResource("ore_halcyne")])
 favored_strains = Array[ExtResource("alien_strain")]([ExtResource("darter")])
-gap_fill = ExtResource("fill_lava")
-scatter = Array[ExtResource("2_scatter")]([SubResource("Resource_ash_boulder_a"), SubResource("Resource_ash_boulder_b"), SubResource("Resource_ash_columns_a"), SubResource("Resource_ash_scoria_a"), SubResource("Resource_ash_cinders"), SubResource("Resource_ash_stump_a"), SubResource("Resource_ash_stump_b")])
-cliff_dressing = Array[ExtResource("2_scatter")]([SubResource("Resource_ash_cliff_a"), SubResource("Resource_ash_cliff_b")])
-hazard_dressing = SubResource("Resource_ash_vent")

@@ -5,27 +5,26 @@
 
 [sub_resource type="Resource" id="Particles_ash_0"]
 script = ExtResource("2_particles")
-motion = 0
 amount = 900
 color = Color(0.58, 0.55, 0.53, 0.85)
 size = Vector2(0.13, 0.22)
 lifetime = 9.0
 speed = 0.9
 wind = 1.2
-heights = Vector2(0.0, 16.0)
+heights = Vector2(0, 16)
 
 [sub_resource type="Resource" id="Particles_ash_1"]
 script = ExtResource("2_particles")
 motion = 3
 amount = 80
-color = Color(1.0, 0.45, 0.12, 0.9)
+color = Color(1, 0.45, 0.12, 0.9)
 glow = 2.5
 size = Vector2(0.05, 0.09)
 lifetime = 4.0
 speed = 1.5
 wind = 0.8
 reach = 26.0
-heights = Vector2(-3.0, 1.0)
+heights = Vector2(-3, 1)
 
 [resource]
 script = ExtResource("1_weather")

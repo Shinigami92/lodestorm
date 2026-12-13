@@ -1,18 +1,15 @@
 [gd_scene format=3 uid="uid://cnejc8qe1ltf4"]
 
 [ext_resource type="Script" uid="uid://x5qe10ai7345" path="res://game/locations/parts/map_part.gd" id="1_ip6xt"]
-
 [ext_resource type="Script" uid="uid://uqm3dgi8uv5j" path="res://game/locations/parts/part_marker.gd" id="2_cpnof"]
-
 [ext_resource type="Script" uid="uid://cf1hytkgr80i2" path="res://game/models/kit_mesh.gd" id="kit_mesh"]
-
 [ext_resource type="PackedScene" uid="uid://b4rr27m0867dh" path="res://assets/parts/structures/structures.glb" id="kit_structures"]
 
 [sub_resource type="BoxShape3D" id="Box_1"]
-size = Vector3(6.9, 3.0, 3.5)
+size = Vector3(6.9, 3, 3.5)
 
 [sub_resource type="BoxShape3D" id="Box_2"]
-size = Vector3(6.9, 3.0, 3.5)
+size = Vector3(6.9, 3, 3.5)
 
 [sub_resource type="BoxShape3D" id="Box_3"]
 size = Vector3(5.1, 2.8, 3.3)
@@ -35,14 +32,14 @@ footprint = 16.0
 prop_radius = 11.0
 
 [node name="Pad" type="MeshInstance3D" parent="."]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.6, 0.0, -5.4)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0, -5.4)
+cast_shadow = 0
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_structures")
 part = &"Landing_pad"
-cast_shadow = 0
 
 [node name="ModuleA" type="StaticBody3D" parent="."]
-transform = Transform3D(0.0, 0.0, 1.0, 0.0, 1.0, 0.0, -1.0, 0.0, 0.0, -5.4, 0.0, 2.0)
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -5.4, 0, 2)
 
 [node name="Mesh" type="MeshInstance3D" parent="ModuleA"]
 script = ExtResource("kit_mesh")
@@ -50,11 +47,11 @@ model = ExtResource("kit_structures")
 part = &"Module_a"
 
 [node name="Shape" type="CollisionShape3D" parent="ModuleA"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.5, 0.0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("Box_1")
 
 [node name="ModuleC" type="StaticBody3D" parent="."]
-transform = Transform3D(-1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, -1.0, 0.4, 0.0, 6.8)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.4, 0, 6.8)
 
 [node name="Mesh" type="MeshInstance3D" parent="ModuleC"]
 script = ExtResource("kit_mesh")
@@ -62,11 +59,11 @@ model = ExtResource("kit_structures")
 part = &"Module_a"
 
 [node name="Shape" type="CollisionShape3D" parent="ModuleC"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.5, 0.0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("Box_2")
 
 [node name="ModuleB" type="StaticBody3D" parent="."]
-transform = Transform3D(-0.17365, 0.0, -0.98481, 0.0, 1.0, 0.0, 0.98481, 0.0, -0.17365, 5.8, 0.0, 1.6)
+transform = Transform3D(-0.17365, 0, -0.98481, 0, 1, 0, 0.98481, 0, -0.17365, 5.8, 0, 1.6)
 
 [node name="Mesh" type="MeshInstance3D" parent="ModuleB"]
 script = ExtResource("kit_mesh")
@@ -74,11 +71,11 @@ model = ExtResource("kit_structures")
 part = &"Module_b"
 
 [node name="Shape" type="CollisionShape3D" parent="ModuleB"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.4, 0.0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
 shape = SubResource("Box_3")
 
 [node name="Tank" type="StaticBody3D" parent="."]
-transform = Transform3D(0.86603, 0.0, 0.5, 0.0, 1.0, 0.0, -0.5, 0.0, 0.86603, -5.6, 0.0, 7.8)
+transform = Transform3D(0.86603, 0, 0.5, 0, 1, 0, -0.5, 0, 0.86603, -5.6, 0, 7.8)
 
 [node name="Mesh" type="MeshInstance3D" parent="Tank"]
 script = ExtResource("kit_mesh")
@@ -86,11 +83,11 @@ model = ExtResource("kit_structures")
 part = &"Tank"
 
 [node name="Shape" type="CollisionShape3D" parent="Tank"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.6, 0.0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
 shape = SubResource("Box_4")
 
 [node name="Mast" type="StaticBody3D" parent="."]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 6.6, 0.0, -4.4)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.6, 0, -4.4)
 
 [node name="Mesh" type="MeshInstance3D" parent="Mast"]
 script = ExtResource("kit_mesh")
@@ -98,11 +95,11 @@ model = ExtResource("kit_structures")
 part = &"Mast"
 
 [node name="Shape" type="CollisionShape3D" parent="Mast"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 3.0, 0.0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
 shape = SubResource("Box_5")
 
 [node name="Shape2" type="CollisionShape3D" parent="Mast"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.1, 0.53, 0.9)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.53, 0.9)
 shape = SubResource("Box_6")
 
 [node name="Crate" type="Marker3D" parent="."]

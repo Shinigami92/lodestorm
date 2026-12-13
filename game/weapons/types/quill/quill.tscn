@@ -10,10 +10,6 @@ albedo_color = Color(0.13, 0.135, 0.145, 1)
 metallic = 0.6
 roughness = 0.45
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_grip"]
-albedo_color = Color(0.07, 0.07, 0.075, 1)
-roughness = 0.8
-
 [sub_resource type="BoxMesh" id="BoxMesh_receiver"]
 material = SubResource("StandardMaterial3D_metal")
 size = Vector3(0.09, 0.13, 0.4)
@@ -21,6 +17,10 @@ size = Vector3(0.09, 0.13, 0.4)
 [sub_resource type="BoxMesh" id="BoxMesh_rail"]
 material = SubResource("StandardMaterial3D_metal")
 size = Vector3(0.018, 0.05, 0.62)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_grip"]
+albedo_color = Color(0.07, 0.07, 0.075, 1)
+roughness = 0.8
 
 [sub_resource type="BoxMesh" id="BoxMesh_coil"]
 material = SubResource("StandardMaterial3D_grip")
@@ -64,15 +64,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -0.9)
 
 [node name="SightLine" type="MeshInstance3D" parent="."]
 script = ExtResource("2_sight")
-color = Color(1, 0.86, 0.66, 1)
 
 [node name="AmmoGauge" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046, 0.1, -0.1)
 script = ExtResource("10_gauge")
-color = Color(1, 0.86, 0.66, 1)
-energy = 3.0
 size = Vector3(0.004, 0.05, 0.24)
 gap = 0.008
+energy = 3.0
 
 [node name="DamagePips" type="Node3D" parent="."]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.166, 0.06)

@@ -7,4 +7,3 @@ script = ExtResource("1_script")
 reach = 25.0
 pierce = true
 ramp = 3.0
-ramp_time = 2.0

@@ -7,14 +7,14 @@
 script = ExtResource("2_particles")
 motion = 5
 amount = 160
-color = Color(1.0, 1.0, 1.0, 0.8)
+color = Color(1, 1, 1, 0.8)
 glow = 1.5
 size = Vector2(0.08, 0.14)
 lifetime = 1.2
 speed = 0.0
 wind = 0.0
 reach = 22.0
-heights = Vector2(0.0, 0.2)
+heights = Vector2(0, 0.2)
 
 [sub_resource type="Resource" id="Particles_salt_1"]
 script = ExtResource("2_particles")
@@ -26,7 +26,7 @@ lifetime = 3.0
 speed = 2.0
 wind = 2.0
 stretch = 5.0
-heights = Vector2(0.0, 1.0)
+heights = Vector2(0, 1)
 
 [resource]
 script = ExtResource("1_weather")

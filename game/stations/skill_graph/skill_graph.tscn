@@ -6,28 +6,24 @@
 [ext_resource type="PackedScene" uid="uid://dn07no8cv20yv" path="res://game/stations/skill_graph/skill_card.tscn" id="4_card"]
 [ext_resource type="Script" uid="uid://c642f1wr07wux" path="res://game/interaction/interactable.gd" id="5_use"]
 
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_emitter"]
+height = 0.3
+radius = 0.45
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_body"]
 albedo_color = Color(0.17, 0.175, 0.185, 1)
 metallic = 0.2
 roughness = 0.6
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glow"]
-shading_mode = 0
-albedo_color = Color(0.3, 0.85, 1, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
-shading_mode = 0
-albedo_color = Color(1, 0.75, 0.3, 1)
-
-[sub_resource type="CylinderShape3D" id="CylinderShape3D_emitter"]
-height = 0.3
-radius = 0.45
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_emitter"]
 material = SubResource("StandardMaterial3D_body")
 top_radius = 0.4
 bottom_radius = 0.45
 height = 0.3
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glow"]
+shading_mode = 0
+albedo_color = Color(0.3, 0.85, 1, 1)
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_lens"]
 material = SubResource("StandardMaterial3D_glow")
@@ -39,6 +35,10 @@ height = 0.02
 material = SubResource("StandardMaterial3D_glow")
 inner_radius = 0.43
 outer_radius = 0.46
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
+shading_mode = 0
+albedo_color = Color(1, 0.75, 0.3, 1)
 
 [sub_resource type="TorusMesh" id="TorusMesh_highlight"]
 material = SubResource("StandardMaterial3D_highlight")
@@ -66,8 +66,8 @@ cast_shadow = 0
 mesh = SubResource("CylinderMesh_lens")
 
 [node name="Ring" type="MeshInstance3D" parent="."]
-layers = 4
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+layers = 4
 cast_shadow = 0
 mesh = SubResource("TorusMesh_ring")
 
@@ -92,7 +92,7 @@ visible = false
 mesh = SubResource("TorusMesh_highlight")
 
 [node name="Card" parent="." instance=ExtResource("3_panel")]
+menu = ExtResource("4_card")
 size = Vector2(1.1, 1.24)
 pixels_per_meter = 450.0
 transparent = true
-menu = ExtResource("4_card")

@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://n6hnmmk4vwfx"]
 
-[ext_resource type="StandardMaterial3D" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_bed"]
-material = ExtResource("mat_bed")
+[ext_resource type="Material" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_1_2x0_5x2_2"]
 size = Vector3(1.2, 0.5, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bed"]
+material = ExtResource("mat_bed")
 
 [node name="Crew8" type="Node3D"]
 

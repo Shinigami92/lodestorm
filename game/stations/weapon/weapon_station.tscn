@@ -7,25 +7,21 @@
 [ext_resource type="Script" uid="uid://c642f1wr07wux" path="res://game/interaction/interactable.gd" id="5_use"]
 [ext_resource type="Script" uid="uid://d02d3j544rgc" path="res://game/stations/weapon_rack.gd" id="6_rack"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_bench"]
+size = Vector3(1.8, 0.9, 0.7)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_body"]
 albedo_color = Color(0.17, 0.175, 0.185, 1)
 metallic = 0.2
 roughness = 0.6
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glow"]
-shading_mode = 0
-albedo_color = Color(0.3, 0.85, 1, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
-shading_mode = 0
-albedo_color = Color(1, 0.75, 0.3, 1)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_bench"]
-size = Vector3(1.8, 0.9, 0.7)
-
 [sub_resource type="BoxMesh" id="BoxMesh_bench"]
 material = SubResource("StandardMaterial3D_body")
 size = Vector3(1.8, 0.9, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glow"]
+shading_mode = 0
+albedo_color = Color(0.3, 0.85, 1, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_strip"]
 material = SubResource("StandardMaterial3D_glow")
@@ -34,6 +30,10 @@ size = Vector3(1.7, 0.02, 0.02)
 [sub_resource type="BoxMesh" id="BoxMesh_panel"]
 material = SubResource("StandardMaterial3D_body")
 size = Vector3(3, 0.8, 0.05)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
+shading_mode = 0
+albedo_color = Color(1, 0.75, 0.3, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_highlight"]
 material = SubResource("StandardMaterial3D_highlight")
@@ -59,8 +59,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.35)
 mesh = SubResource("BoxMesh_strip")
 
 [node name="BenchSpot" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0)
-rotation = Vector3(0, -1.5708, 0)
+transform = Transform3D(-3.6199901e-06, 0, -1, 0, 1, 0, 1, 0, -3.6199901e-06, 0, 0.92, 0)
 
 [node name="Light" type="OmniLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0.3)
@@ -77,19 +76,18 @@ row_spacing = 0.45
 label_space = 0.2
 columns = 3
 grow_up = true
-margin = 0.15
 panel = NodePath("Panel")
+margin = 0.15
 
 [node name="Panel" type="MeshInstance3D" parent="Rack"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.07)
 mesh = SubResource("BoxMesh_panel")
 
 [node name="Focus" type="Marker3D" parent="."]
-position = Vector3(0.45, 1.25, -0.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.25, -0.5)
 
 [node name="Use" type="Node3D" parent="."]
 script = ExtResource("5_use")
-interact_range = 1.5
 footprint = Vector2(1.8, 0.7)
 
 [node name="Highlight" type="MeshInstance3D" parent="Use"]
@@ -98,7 +96,7 @@ visible = false
 mesh = SubResource("BoxMesh_highlight")
 
 [node name="Card" parent="." instance=ExtResource("3_panel")]
+menu = ExtResource("4_card")
 size = Vector2(1, 1.2)
 pixels_per_meter = 500.0
 transparent = true
-menu = ExtResource("4_card")

@@ -4,16 +4,16 @@
 [ext_resource type="PackedScene" uid="uid://xp1d0x746ncg" path="res://game/weapons/types/zenith/zenith.tscn" id="2_scene"]
 [ext_resource type="Resource" uid="uid://cqfdbjv43g15n" path="res://game/weapons/types/zenith/delivery.tres" id="3_delivery"]
 [ext_resource type="Script" uid="uid://0l72pws3tgha" path="res://game/weapons/effects/weapon_effect.gd" id="4_effect"]
+[ext_resource type="Resource" uid="uid://bi84biu1f2nq" path="res://game/weapons/types/zenith/damage.tres" id="5_damage"]
 [ext_resource type="Script" uid="uid://dhdqw1mpkxnpa" path="res://game/weapons/weapon_part.gd" id="6_part"]
 [ext_resource type="Resource" uid="uid://cnim2qyin0rkq" path="res://game/weapons/types/zenith/feed.tres" id="8_feed"]
-[ext_resource type="Resource" uid="uid://bi84biu1f2nq" path="res://game/weapons/types/zenith/damage.tres" id="5_damage"]
-[ext_resource type="Resource" uid="uid://35gydblvrnar" path="res://game/weapons/types/zenith/mk_damage.tres" id="mk_damage"]
+[ext_resource type="Resource" uid="uid://bi0noykyil7gp" path="res://game/refinery/alloys/alloy_auralt.tres" id="alloy_auralt"]
+[ext_resource type="Script" uid="uid://cg4q1jcoxlcav" path="res://game/items/item_type.gd" id="item_type"]
 [ext_resource type="Resource" uid="uid://cpf21vjt0gsoe" path="res://game/weapons/types/zenith/mk_cell.tres" id="mk_cell"]
 [ext_resource type="Resource" uid="uid://b5m6mrgjsre2o" path="res://game/weapons/types/zenith/mk_cooling.tres" id="mk_cooling"]
-[ext_resource type="Script" uid="uid://cg4q1jcoxlcav" path="res://game/items/item_type.gd" id="item_type"]
-[ext_resource type="Resource" uid="uid://io1gj2n1doh" path="res://game/ores/types/ore_kyrite.tres" id="ore_kyrite"]
+[ext_resource type="Resource" uid="uid://35gydblvrnar" path="res://game/weapons/types/zenith/mk_damage.tres" id="mk_damage"]
 [ext_resource type="Resource" uid="uid://1v26qj8f1fdi" path="res://game/ores/types/ore_aethrine.tres" id="ore_aethrine"]
-[ext_resource type="Resource" uid="uid://bi0noykyil7gp" path="res://game/refinery/alloys/alloy_auralt.tres" id="alloy_auralt"]
+[ext_resource type="Resource" uid="uid://io1gj2n1doh" path="res://game/ores/types/ore_kyrite.tres" id="ore_kyrite"]
 
 [resource]
 script = ExtResource("1_script")
@@ -29,5 +29,7 @@ delivery = ExtResource("3_delivery")
 effects = Array[ExtResource("4_effect")]([ExtResource("5_damage")])
 parts = Array[ExtResource("6_part")]([ExtResource("mk_damage"), ExtResource("mk_cell"), ExtResource("mk_cooling")])
 build_cost = Dictionary[ExtResource("item_type"), int]({
-ExtResource("ore_kyrite"): 500, ExtResource("ore_aethrine"): 300, ExtResource("alloy_auralt"): 15
+ExtResource("ore_kyrite"): 500,
+ExtResource("ore_aethrine"): 300,
+ExtResource("alloy_auralt"): 15
 })

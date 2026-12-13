@@ -4,9 +4,3 @@
 
 [resource]
 script = ExtResource("1_script")
-reach = 14.0
-angle = 60.0
-jumps = 3
-jump_reach = 5.0
-jump_share = 0.75
-ground_reach = 8.0

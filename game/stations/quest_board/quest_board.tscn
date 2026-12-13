@@ -48,9 +48,9 @@ mesh = SubResource("BoxMesh_rim")
 
 [node name="Screen" parent="." instance=ExtResource("2_panel")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.05, 0.09)
+menu = ExtResource("3_screen")
 size = Vector2(5.2, 2.6)
 pixels_per_meter = 250.0
-menu = ExtResource("3_screen")
 
 [node name="Focus" type="Marker3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45, 1.95, 0.3)
@@ -67,7 +67,7 @@ visible = false
 mesh = SubResource("BoxMesh_highlight")
 
 [node name="Card" parent="." instance=ExtResource("2_panel")]
+menu = ExtResource("4_card")
 size = Vector2(2.6, 3.6)
 pixels_per_meter = 250.0
 transparent = true
-menu = ExtResource("4_card")

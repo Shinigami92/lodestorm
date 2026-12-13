@@ -8,10 +8,9 @@
 
 [resource]
 script = ExtResource("1_script")
-scene = ExtResource("2_scene")
 display_name = "Tender"
+scene = ExtResource("2_scene")
 tier = 4
-role = 1
 max_health = 55.0
 stagger_threshold = 20.0
 move_speed = 4.6

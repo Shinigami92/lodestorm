@@ -11,14 +11,6 @@ albedo_color = Color(0.17, 0.175, 0.185, 1)
 metallic = 0.4
 roughness = 0.5
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_knob"]
-shading_mode = 0
-albedo_color = Color(0.3, 0.85, 1, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
-shading_mode = 0
-albedo_color = Color(1, 0.75, 0.3, 1)
-
 [sub_resource type="BoxMesh" id="BoxMesh_base"]
 material = SubResource("StandardMaterial3D_body")
 size = Vector3(0.3, 0.08, 0.4)
@@ -29,10 +21,18 @@ top_radius = 0.025
 bottom_radius = 0.03
 height = 0.4
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_knob"]
+shading_mode = 0
+albedo_color = Color(0.3, 0.85, 1, 1)
+
 [sub_resource type="SphereMesh" id="SphereMesh_knob"]
 material = SubResource("StandardMaterial3D_knob")
 radius = 0.06
 height = 0.12
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
+shading_mode = 0
+albedo_color = Color(1, 0.75, 0.3, 1)
 
 [sub_resource type="TorusMesh" id="TorusMesh_highlight"]
 material = SubResource("StandardMaterial3D_highlight")
@@ -64,14 +64,14 @@ mesh = SubResource("SphereMesh_knob")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
 script = ExtResource("5_part")
 pick_radius = 0.3
-card_offset = Vector2(1.0, 0.2)
+card_offset = Vector2(1, 0.2)
 outline = NodePath("../Handle")
 
 [node name="Focus" type="Marker3D" parent="."]
-position = Vector3(0.7, 1.2, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 1.2, 0)
 
 [node name="Use" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
 script = ExtResource("4_use")
 interact_range = 1.4
 
@@ -81,7 +81,7 @@ visible = false
 mesh = SubResource("TorusMesh_highlight")
 
 [node name="Card" parent="." instance=ExtResource("2_panel")]
+menu = ExtResource("3_card")
 size = Vector2(1, 0.96)
 pixels_per_meter = 500.0
 transparent = true
-menu = ExtResource("3_card")

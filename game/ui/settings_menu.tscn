@@ -103,15 +103,15 @@ text = "Sound"
 
 [node name="ShowCredits" type="Button" parent="Layout/Footer"]
 unique_name_in_owner = true
-focus_neighbor_right = NodePath("../Close")
 layout_mode = 2
+focus_neighbor_right = NodePath("../Close")
 text = "Credits"
 
 [node name="Back" type="Button" parent="Layout/Footer"]
 unique_name_in_owner = true
-focus_neighbor_right = NodePath("../Close")
 visible = false
 layout_mode = 2
+focus_neighbor_right = NodePath("../Close")
 text = "Back"
 
 [node name="FooterSpacer" type="Control" parent="Layout/Footer"]

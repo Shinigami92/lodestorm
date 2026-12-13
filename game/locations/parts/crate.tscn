@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dh32if5e0j780"]
 
 [ext_resource type="Script" uid="uid://bkg4geaqlo5lh" path="res://game/locations/parts/crate.gd" id="1_bqy41"]
-[ext_resource type="Script" uid="uid://cf1hytkgr80i2" path="res://game/models/kit_mesh.gd" id="kit_mesh"]
 [ext_resource type="PackedScene" uid="uid://bii3i8etj461j" path="res://assets/parts/field/field.glb" id="kit_field"]
+[ext_resource type="Script" uid="uid://cf1hytkgr80i2" path="res://game/models/kit_mesh.gd" id="kit_mesh"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bqy41"]
 size = Vector3(1.2, 0.74, 0.8)

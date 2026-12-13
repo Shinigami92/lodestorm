@@ -1,20 +1,17 @@
 [gd_scene format=3 uid="uid://ds53bpwny3pdg"]
 
-[ext_resource type="StandardMaterial3D" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
-[ext_resource type="PackedScene" uid="uid://c4cyv6r7rc7df" path="res://game/stations/med_bed/med_bed.tscn" id="med_bed"]
+[ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 [ext_resource type="PackedScene" uid="uid://xtv7qgd52xd4" path="res://game/npcs/npc.tscn" id="90_npc"]
 [ext_resource type="Resource" uid="uid://cxih2upgkspuc" path="res://game/npcs/crew/medic.tres" id="91_profile"]
-[ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 [ext_resource type="Script" uid="uid://dppq7a1sy5iu8" path="res://game/npcs/work_spot.gd" id="95_work_spot"]
+[ext_resource type="Material" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
+[ext_resource type="PackedScene" uid="uid://c4cyv6r7rc7df" path="res://game/stations/med_bed/med_bed.tscn" id="med_bed"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_respawn_pad"]
 albedo_color = Color(0.35, 0.75, 0.55, 1)
 emission_enabled = true
 emission = Color(0.35, 0.75, 0.55, 1)
 emission_energy_multiplier = 0.4
-
-[sub_resource type="BoxMesh" id="BoxMesh_bed"]
-material = ExtResource("mat_bed")
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_respawn_pad"]
 material = SubResource("StandardMaterial3D_respawn_pad")
@@ -26,6 +23,9 @@ rings = 1
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_1_2x0_7x2_2"]
 size = Vector3(1.2, 0.7, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bed"]
+material = ExtResource("mat_bed")
 
 [node name="MedicalBay" type="Node3D"]
 

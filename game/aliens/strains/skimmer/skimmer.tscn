@@ -12,7 +12,6 @@ collision_mask = 0
 script = ExtResource("1_script")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0, 0)
 shape = SubResource("Shape_body")
 
 [node name="Body" type="Node3D" parent="."]
@@ -24,7 +23,6 @@ transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
 script = ExtResource("4_animator")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
-path_desired_distance = 1.0
 path_search_max_polygons = 0
 radius = 0.6
 neighbor_distance = 6.0

@@ -6,7 +6,6 @@
 
 [resource]
 script = ExtResource("1_script")
-ore_per_round = 1.0
 magazine = 6
 reload_mode = 1
 reload_time = 0.5
@@ -17,3 +16,4 @@ chain_speedup = 0.05
 max_chain_speedup = 0.1
 reload_sound = ExtResource("2_reload_start")
 load_sound = ExtResource("3_load")
+ore_per_round = 1.0

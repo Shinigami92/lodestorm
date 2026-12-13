@@ -9,9 +9,13 @@
 [resource]
 script = ExtResource("1_script")
 tier = 4
-recipe = Dictionary[ExtResource("2_ore_type"), int]({ExtResource("3_pallin"): 10, ExtResource("4_ressa"): 5, ExtResource("5_noctile"): 3})
+recipe = Dictionary[ExtResource("2_ore_type"), int]({
+ExtResource("3_pallin"): 10,
+ExtResource("4_ressa"): 5,
+ExtResource("5_noctile"): 3
+})
 seconds_per_bar = 600.0
 display_name = "Noxar"
-color = Color(0.5, 1.0, 0.75, 1)
+color = Color(0.5, 1, 0.75, 1)
 glow = 6
 dark_body = true

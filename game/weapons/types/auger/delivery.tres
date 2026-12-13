@@ -5,11 +5,4 @@
 
 [resource]
 script = ExtResource("1_script")
-reach = 4.0
-width = 0.6
-drill_rate = 10.0
-drill_damage = 0.25
-drill_stagger = 0.1
-ramp = 3.0
-ramp_time = 2.0
 hit_sound = ExtResource("2_hit_sound")

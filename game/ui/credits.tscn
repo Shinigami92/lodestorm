@@ -4,7 +4,6 @@
 
 [node name="Credits" type="ScrollContainer"]
 custom_minimum_size = Vector2(0, 360)
-focus_mode = 0
 horizontal_scroll_mode = 0
 script = ExtResource("1_script")
 

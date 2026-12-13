@@ -5,25 +5,21 @@
 [ext_resource type="PackedScene" uid="uid://c1yqvikxucboi" path="res://game/stations/loadout/loadout_card.tscn" id="4_card"]
 [ext_resource type="Script" uid="uid://c642f1wr07wux" path="res://game/interaction/interactable.gd" id="5_use"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_body"]
-albedo_color = Color(0.17, 0.175, 0.185, 1)
-metallic = 0.2
-roughness = 0.6
+[sub_resource type="BoxShape3D" id="BoxShape3D_locker"]
+size = Vector3(1.3, 2.3, 0.6)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_inside"]
 albedo_color = Color(0.09, 0.1, 0.11, 1)
 roughness = 0.8
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
-shading_mode = 0
-albedo_color = Color(1, 0.75, 0.3, 1)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_locker"]
-size = Vector3(1.3, 2.3, 0.6)
-
 [sub_resource type="BoxMesh" id="BoxMesh_back"]
 material = SubResource("StandardMaterial3D_inside")
 size = Vector3(1.3, 2.3, 0.04)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_body"]
+albedo_color = Color(0.17, 0.175, 0.185, 1)
+metallic = 0.2
+roughness = 0.6
 
 [sub_resource type="BoxMesh" id="BoxMesh_side"]
 material = SubResource("StandardMaterial3D_body")
@@ -37,8 +33,8 @@ size = Vector3(1.3, 0.05, 0.6)
 material = SubResource("StandardMaterial3D_body")
 size = Vector3(1.2, 0.03, 0.18)
 
-[sub_resource type="BoxMesh" id="BoxMesh_cradle"]
-size = Vector3(0.9, 0.02, 0.06)
+[sub_resource type="BoxMesh" id="BoxMesh_strip"]
+size = Vector3(0.03, 2.2, 0.03)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_divider"]
 shading_mode = 0
@@ -48,12 +44,16 @@ albedo_color = Color(1, 0.75, 0.3, 1)
 material = SubResource("StandardMaterial3D_divider")
 size = Vector3(1.15, 0.012, 0.012)
 
+[sub_resource type="BoxMesh" id="BoxMesh_cradle"]
+size = Vector3(0.9, 0.02, 0.06)
+
 [sub_resource type="BoxMesh" id="BoxMesh_door"]
 material = SubResource("StandardMaterial3D_body")
 size = Vector3(1.3, 2.3, 0.04)
 
-[sub_resource type="BoxMesh" id="BoxMesh_strip"]
-size = Vector3(0.03, 2.2, 0.03)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
+shading_mode = 0
+albedo_color = Color(1, 0.75, 0.3, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_highlight"]
 material = SubResource("StandardMaterial3D_highlight")
@@ -95,17 +95,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.64, 1.15, 0.31)
 mesh = SubResource("BoxMesh_strip")
 
 [node name="Number" type="Label3D" parent="."]
-layers = 8
 auto_translate_mode = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.42, 0.31)
+layers = 8
 pixel_size = 0.008
 text = "1"
 font_size = 48
 outline_size = 8
 
 [node name="LoadoutSign" type="Label3D" parent="."]
-layers = 8
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 1.75, 0.2)
+layers = 8
 pixel_size = 0.0035
 modulate = Color(1, 0.75, 0.3, 1)
 text = "Loadout"
@@ -115,8 +115,8 @@ horizontal_alignment = 0
 uppercase = true
 
 [node name="Divider" type="MeshInstance3D" parent="LoadoutSign"]
-layers = 8
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, -0.08, 0)
+layers = 8
 mesh = SubResource("BoxMesh_divider")
 
 [node name="Cradle1" type="Node3D" parent="."]
@@ -127,9 +127,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0.12)
 mesh = SubResource("BoxMesh_cradle")
 
 [node name="Label" type="Label3D" parent="Cradle1"]
-layers = 8
 auto_translate_mode = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 0.12)
+layers = 8
 pixel_size = 0.006
 text = "1"
 font_size = 40
@@ -143,9 +143,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0.12)
 mesh = SubResource("BoxMesh_cradle")
 
 [node name="Label" type="Label3D" parent="Cradle2"]
-layers = 8
 auto_translate_mode = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 0.12)
+layers = 8
 pixel_size = 0.006
 text = "2"
 font_size = 40
@@ -163,7 +163,7 @@ light_energy = 0.4
 omni_range = 2.5
 
 [node name="Focus" type="Marker3D" parent="."]
-position = Vector3(0.4, 1.25, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 1.25, 0)
 
 [node name="Use" type="Node3D" parent="."]
 script = ExtResource("5_use")
@@ -176,7 +176,7 @@ visible = false
 mesh = SubResource("BoxMesh_highlight")
 
 [node name="Card" parent="." instance=ExtResource("3_panel")]
+menu = ExtResource("4_card")
 size = Vector2(1, 0.96)
 pixels_per_meter = 500.0
 transparent = true
-menu = ExtResource("4_card")

@@ -1,26 +1,20 @@
 [gd_scene format=3 uid="uid://wcom3psepci4"]
 
-[ext_resource type="Script" uid="uid://curuiumocswp3" path="res://game/camera/camera_zone.gd" id="6_camera_zone"]
 [ext_resource type="Shader" uid="uid://bflh6hi53tf0h" path="res://assets/shaders/hologram.gdshader" id="5_hologram"]
+[ext_resource type="Script" uid="uid://curuiumocswp3" path="res://game/camera/camera_zone.gd" id="6_camera_zone"]
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n_0_2x1_6x1"]
+size = Vector3(0.2, 1.6, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_target"]
 albedo_color = Color(0.85, 0.82, 0.75, 1)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bullseye"]
-albedo_color = Color(0.9, 0.2, 0.15, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_firing_line"]
-albedo_color = Color(1, 0.8, 0.2, 1)
-emission_enabled = true
-emission = Color(1, 0.8, 0.2, 1)
-emission_energy_multiplier = 1
-
 [sub_resource type="BoxMesh" id="BoxMesh_target"]
 material = SubResource("StandardMaterial3D_target")
 
-[sub_resource type="BoxMesh" id="BoxMesh_firing_line"]
-material = SubResource("StandardMaterial3D_firing_line")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bullseye"]
+albedo_color = Color(0.9, 0.2, 0.15, 1)
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_bullseye"]
 material = SubResource("StandardMaterial3D_bullseye")
@@ -30,18 +24,13 @@ height = 0.02
 radial_segments = 24
 rings = 1
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_barrier"]
-render_priority = 0
-shader = ExtResource("5_hologram")
-shader_parameter/color = Color(1, 0.6, 0.2, 1)
-shader_parameter/energy = 0.6
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_firing_line"]
+albedo_color = Color(1, 0.8, 0.2, 1)
+emission_enabled = true
+emission = Color(1, 0.8, 0.2, 1)
 
-[sub_resource type="BoxMesh" id="BoxMesh_barrier"]
-material = SubResource("ShaderMaterial_barrier")
-size = Vector3(2, 3, 0.05)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_n_0_2x1_6x1"]
-size = Vector3(0.2, 1.6, 1)
+[sub_resource type="BoxMesh" id="BoxMesh_firing_line"]
+material = SubResource("StandardMaterial3D_firing_line")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_29_5x3x9_5"]
 size = Vector3(29.5, 3, 9.5)
@@ -51,6 +40,18 @@ size = Vector3(29.5, 4, 11.5)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_2x3x0_5"]
 size = Vector3(2, 3, 0.5)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_barrier"]
+render_priority = 0
+shader = ExtResource("5_hologram")
+shader_parameter/color = Color(1, 0.6, 0.2, 1)
+shader_parameter/energy = 0.6
+shader_parameter/line_spacing = 0.03
+shader_parameter/scroll_speed = 0.02
+
+[sub_resource type="BoxMesh" id="BoxMesh_barrier"]
+material = SubResource("ShaderMaterial_barrier")
+size = Vector3(2, 3, 0.05)
 
 [node name="ShootingRange" type="Node3D"]
 

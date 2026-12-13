@@ -1,21 +1,21 @@
 [gd_scene format=3 uid="uid://byr4a1l24k6im"]
 
 [ext_resource type="PackedScene" uid="uid://4mmh6l2lffob" path="res://game/stations/bed/bed.tscn" id="19_bed"]
-[ext_resource type="StandardMaterial3D" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
-[ext_resource type="StandardMaterial3D" uid="uid://bsxkdanvkne6s" path="res://game/ship/materials/locker.tres" id="mat_locker"]
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_bed"]
-material = ExtResource("mat_bed")
-
-[sub_resource type="BoxMesh" id="BoxMesh_locker"]
-material = ExtResource("mat_locker")
+[ext_resource type="Material" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
+[ext_resource type="Material" uid="uid://bsxkdanvkne6s" path="res://game/ship/materials/locker.tres" id="mat_locker"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_1_2x0_5x2_2"]
 size = Vector3(1.2, 0.5, 2.2)
 
+[sub_resource type="BoxMesh" id="BoxMesh_bed"]
+material = ExtResource("mat_bed")
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_1x2x0_6"]
 size = Vector3(1, 2, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_locker"]
+material = ExtResource("mat_locker")
 
 [node name="Cabin3" type="Node3D"]
 

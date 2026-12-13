@@ -8,10 +8,9 @@
 
 [resource]
 script = ExtResource("1_script")
-scene = ExtResource("2_scene")
 display_name = "Brute"
+scene = ExtResource("2_scene")
 tier = 3
-role = 1
 max_health = 200.0
 armor = 8.0
 armor_arc = 160.0

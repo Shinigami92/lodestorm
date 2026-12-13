@@ -7,14 +7,6 @@ albedo_color = Color(0.3, 0.31, 0.33, 1)
 metallic = 0.5
 roughness = 0.5
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mouth"]
-albedo_color = Color(0.03, 0.03, 0.035, 1)
-roughness = 0.9
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
-shading_mode = 0
-albedo_color = Color(1, 0.75, 0.3, 1)
-
 [sub_resource type="CylinderMesh" id="CylinderMesh_rail"]
 material = SubResource("StandardMaterial3D_metal")
 top_radius = 0.07
@@ -30,12 +22,20 @@ size = Vector3(1, 1, 1.2)
 material = SubResource("StandardMaterial3D_metal")
 size = Vector3(1, 0.9, 1.2)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mouth"]
+albedo_color = Color(0.03, 0.03, 0.035, 1)
+roughness = 0.9
+
 [sub_resource type="BoxMesh" id="BoxMesh_mouth"]
 material = SubResource("StandardMaterial3D_mouth")
 size = Vector3(0.6, 0.04, 0.8)
 
 [sub_resource type="BoxMesh" id="BoxMesh_strip"]
 size = Vector3(1.04, 0.06, 1.24)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
+shading_mode = 0
+albedo_color = Color(1, 0.75, 0.3, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_highlight"]
 material = SubResource("StandardMaterial3D_highlight")
@@ -85,7 +85,6 @@ omni_range = 3.0
 
 [node name="Obstacle" type="NavigationObstacle3D" parent="."]
 radius = 1.0
-avoidance_enabled = true
 
 [node name="Highlight" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)

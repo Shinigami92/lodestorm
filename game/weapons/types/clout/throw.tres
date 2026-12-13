@@ -6,6 +6,5 @@
 
 [resource]
 script = ExtResource("1_script")
-
 land_sound = ExtResource("2_land_sound")
 crash_sound = ExtResource("3_crash_sound")

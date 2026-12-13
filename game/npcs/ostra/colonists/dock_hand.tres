@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="NpcProfile" format=3 uid="uid://bla2n4vf7xlbf"]
 
 [ext_resource type="Script" uid="uid://c8q6bkm7m3hp6" path="res://game/npcs/npc_profile.gd" id="1_profile"]
+[ext_resource type="Script" uid="uid://dn5vusrjjqgbe" path="res://game/npcs/crew_reaction.gd" id="1_rj2uv"]
 
 [resource]
 script = ExtResource("1_profile")

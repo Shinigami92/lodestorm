@@ -1,15 +1,12 @@
 [gd_scene format=3 uid="uid://whlciwm73uw6"]
 
 [ext_resource type="Script" uid="uid://x5qe10ai7345" path="res://game/locations/parts/map_part.gd" id="1_vqaw7"]
-
 [ext_resource type="Script" uid="uid://uqm3dgi8uv5j" path="res://game/locations/parts/part_marker.gd" id="2_cbvr6"]
-
 [ext_resource type="Script" uid="uid://cf1hytkgr80i2" path="res://game/models/kit_mesh.gd" id="kit_mesh"]
-
 [ext_resource type="PackedScene" uid="uid://dqumtm0h8x026" path="res://assets/parts/vein/vein.glb" id="kit_vein"]
 
 [sub_resource type="BoxShape3D" id="Box_1"]
-size = Vector3(4.8, 5.0, 1.8)
+size = Vector3(4.8, 5, 1.8)
 
 [sub_resource type="BoxShape3D" id="Box_2"]
 size = Vector3(4.8, 3.5, 1.8)
@@ -19,7 +16,6 @@ size = Vector3(4.8, 3.5, 1.8)
 
 [sub_resource type="CylinderShape3D" id="Box_4"]
 height = 1.1
-radius = 0.5
 
 [sub_resource type="CylinderShape3D" id="Box_5"]
 height = 0.805
@@ -32,7 +28,7 @@ footprint = 11.0
 area_kinds = Array[int]([3, 1, 2])
 
 [node name="Wall" type="StaticBody3D" parent="."]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, -0.072, 0.0, 4.405)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.072, 0, 4.405)
 
 [node name="Mesh" type="MeshInstance3D" parent="Wall"]
 script = ExtResource("kit_mesh")
@@ -40,19 +36,19 @@ model = ExtResource("kit_vein")
 part = &"Vein_wall"
 
 [node name="Shape" type="CollisionShape3D" parent="Wall"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.072, 2.5, 2.095)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.072, 2.5, 2.095)
 shape = SubResource("Box_1")
 
 [node name="Shape2" type="CollisionShape3D" parent="Wall"]
-transform = Transform3D(0.71934, 0.0, 0.69466, 0.0, 1.0, 0.0, -0.69466, 0.0, 0.71934, 4.587, 1.75, 0.271)
+transform = Transform3D(0.71934, 0, 0.69466, 0, 1, 0, -0.69466, 0, 0.71934, 4.587, 1.75, 0.271)
 shape = SubResource("Box_2")
 
 [node name="Shape3" type="CollisionShape3D" parent="Wall"]
-transform = Transform3D(0.71934, 0.0, -0.69466, 0.0, 1.0, 0.0, 0.69466, 0.0, 0.71934, -4.443, 1.75, 0.271)
+transform = Transform3D(0.71934, 0, -0.69466, 0, 1, 0, 0.69466, 0, 0.71934, -4.443, 1.75, 0.271)
 shape = SubResource("Box_3")
 
 [node name="ClusterA" type="StaticBody3D" parent="."]
-transform = Transform3D(0.93969, 0.0, 0.34202, 0.0, 1.0, 0.0, -0.34202, 0.0, 0.93969, -5.7, 0.0, 0.1)
+transform = Transform3D(0.93969, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.93969, -5.7, 0, 0.1)
 
 [node name="Mesh" type="MeshInstance3D" parent="ClusterA"]
 script = ExtResource("kit_mesh")
@@ -60,30 +56,30 @@ model = ExtResource("kit_vein")
 part = &"Vein_cluster_a"
 
 [node name="Shape" type="CollisionShape3D" parent="ClusterA"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.55, 0.0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
 shape = SubResource("Box_4")
 
 [node name="ClusterB" type="StaticBody3D" parent="."]
-transform = Transform3D(0.81915, 0.0, -0.57358, 0.0, 1.0, 0.0, 0.57358, 0.0, 0.81915, 5.5, 0.0, -0.3)
+transform = Transform3D(0.81915, 0, -0.57358, 0, 1, 0, 0.57358, 0, 0.81915, 5.5, 0, -0.3)
 
 [node name="Mesh" type="MeshInstance3D" parent="ClusterB"]
-transform = Transform3D(1.15, 0.0, 0.0, 0.0, 1.15, 0.0, 0.0, 0.0, 1.15, 0.0, 0.0, 0.0)
+transform = Transform3D(1.15, 0, 0, 0, 1.15, 0, 0, 0, 1.15, 0, 0, 0)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_vein")
 part = &"Vein_cluster_b"
 
 [node name="Shape" type="CollisionShape3D" parent="ClusterB"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.4025, 0.0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4025, 0)
 shape = SubResource("Box_5")
 
 [node name="Shards1" type="MeshInstance3D" parent="."]
-transform = Transform3D(0.86603, 0.0, 0.5, 0.0, 1.0, 0.0, -0.5, 0.0, 0.86603, 2.0, 0.0, 4.6)
+transform = Transform3D(0.86603, 0, 0.5, 0, 1, 0, -0.5, 0, 0.86603, 2, 0, 4.6)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_vein")
 part = &"Vein_shards"
 
 [node name="Shards2" type="MeshInstance3D" parent="."]
-transform = Transform3D(-0.79874, 0.0, -0.29072, 0.0, 0.85, 0.0, 0.29072, 0.0, -0.79874, -1.6, 0.0, 4.9)
+transform = Transform3D(-0.79874, 0, -0.29072, 0, 0.85, 0, 0.29072, 0, -0.79874, -1.6, 0, 4.9)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_vein")
 part = &"Vein_shards"

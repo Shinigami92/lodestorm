@@ -5,7 +5,6 @@
 [ext_resource type="Script" uid="uid://05m4526f30dr" path="res://game/aliens/alien_animator.gd" id="4_animator"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
-radius = 0.5
 height = 1.0
 
 [node name="Alien" type="CharacterBody3D"]
@@ -25,7 +24,6 @@ transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
 script = ExtResource("4_animator")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
-path_desired_distance = 1.0
 path_search_max_polygons = 0
 radius = 0.7
 neighbor_distance = 6.0

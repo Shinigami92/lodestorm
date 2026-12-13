@@ -11,7 +11,7 @@ albedo_color = Color(1, 0.75, 0.3, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_highlight"]
 material = SubResource("StandardMaterial3D_highlight")
-size = Vector3(2.0, 0.02, 0.08)
+size = Vector3(2, 0.02, 0.08)
 
 [node name="IngotRack" type="Node3D" node_paths=PackedStringArray("view_focus")]
 script = ExtResource("1_script")
@@ -33,7 +33,7 @@ visible = false
 mesh = SubResource("BoxMesh_highlight")
 
 [node name="Card" parent="." instance=ExtResource("2_panel")]
+menu = ExtResource("3_card")
 size = Vector2(1.9, 1.6)
 pixels_per_meter = 300.0
 transparent = true
-menu = ExtResource("3_card")

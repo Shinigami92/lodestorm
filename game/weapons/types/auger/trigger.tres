@@ -5,5 +5,4 @@
 
 [resource]
 script = ExtResource("1_script")
-drilling_move_share = 0.4
 drill_sound = ExtResource("2_drill_sound")

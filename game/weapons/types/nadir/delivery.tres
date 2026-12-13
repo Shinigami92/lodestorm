@@ -7,14 +7,12 @@
 
 [resource]
 script = ExtResource("1_script")
+hum_sound = ExtResource("4_hum_sound")
 reach = 20.0
-stick_reach = 12.0
 speed = 12.0
 min_flight_time = 0.4
 arc_per_meter = 0.08
 min_arc = 0.4
 blast_radius = 5.0
-hold_time = 3.0
 shot_scene = ExtResource("2_shot_scene")
 blast_sound = ExtResource("3_blast_sound")
-hum_sound = ExtResource("4_hum_sound")

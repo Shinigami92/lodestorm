@@ -5,15 +5,10 @@
 
 [resource]
 script = ExtResource("1_script")
+mouth = Vector3(0, 1.33, -0.84)
 damage = 4.0
 cooldown = 6.0
 wind_up = 0.5
 recovery = 0.4
 against_miners = false
-min_range = 6.0
-max_range = 10.0
-hook_speed = 24.0
-snare = 0.5
-snare_time = 1.5
-mouth = Vector3(0, 1.33, -0.84)
 wind_up_sound = ExtResource("2_windup_hook")

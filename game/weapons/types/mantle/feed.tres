@@ -6,6 +6,6 @@
 
 [resource]
 script = ExtResource("1_script")
-ore_per_round = 0.0
 break_sound = ExtResource("2_break_sound")
 back_sound = ExtResource("3_back_sound")
+ore_per_round = 0.0

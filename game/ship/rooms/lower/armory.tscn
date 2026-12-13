@@ -12,35 +12,32 @@
 [node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 2.65, -5.2)
 text = "Armory"
-color = Color(1, 0.6, 0.16, 1)
 font_size = 56
 
 [node name="Locker1" parent="." node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
-wall = NodePath("../WeaponWall")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -5.4)
-number = 1
-color = Color(0.3, 0.85, 1, 1)
+wall = NodePath("../WeaponWall")
 
 [node name="Locker2" parent="." node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
-wall = NodePath("../WeaponWall")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 0, -5.4)
+wall = NodePath("../WeaponWall")
 number = 2
 color = Color(0.45, 0.9, 0.4, 1)
 
 [node name="Locker3" parent="." node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
-wall = NodePath("../WeaponWall")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0, -5.4)
+wall = NodePath("../WeaponWall")
 number = 3
 color = Color(0.9, 0.45, 0.85, 1)
 
 [node name="Locker4" parent="." node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
-wall = NodePath("../WeaponWall")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0, -5.4)
+wall = NodePath("../WeaponWall")
 number = 4
 color = Color(0.95, 0.9, 0.4, 1)
 
 [node name="WeaponWall" parent="." instance=ExtResource("13_weapon_wall")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0, -0.8)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -0.8)
 
 [node name="Quartermaster" parent="." node_paths=PackedStringArray("work_spots") instance=ExtResource("21_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 1.6)

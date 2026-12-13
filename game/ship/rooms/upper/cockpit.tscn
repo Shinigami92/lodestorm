@@ -1,17 +1,20 @@
 [gd_scene format=3 uid="uid://bgkql5ud28cj7"]
 
 [ext_resource type="PackedScene" uid="uid://bm2aoqjie67tb" path="res://game/stations/flight/flight_console.tscn" id="18_flight_console"]
-[ext_resource type="StandardMaterial3D" uid="uid://d0bdki1n4b0el" path="res://game/ship/materials/prop.tres" id="mat_prop"]
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
+[ext_resource type="Material" uid="uid://d0bdki1n4b0el" path="res://game/ship/materials/prop.tres" id="mat_prop"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n_1_2x1_1x8"]
+size = Vector3(1.2, 1.1, 8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_prop"]
+material = ExtResource("mat_prop")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_screen"]
 albedo_color = Color(0.3, 0.85, 1, 1)
 emission_enabled = true
 emission = Color(0.3, 0.85, 1, 1)
 emission_energy_multiplier = 0.8
-
-[sub_resource type="BoxMesh" id="BoxMesh_prop"]
-material = ExtResource("mat_prop")
 
 [sub_resource type="BoxMesh" id="BoxMesh_screen"]
 material = SubResource("StandardMaterial3D_screen")
@@ -21,9 +24,6 @@ size = Vector3(0.55, 0.45, 0.55)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_back"]
 size = Vector3(0.1, 0.75, 0.55)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_n_1_2x1_1x8"]
-size = Vector3(1.2, 1.1, 8)
 
 [node name="Cockpit" type="Node3D"]
 

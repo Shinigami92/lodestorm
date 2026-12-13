@@ -5,5 +5,3 @@
 [resource]
 script = ExtResource("1_script")
 damage = 6.0
-reach = 1.4
-cooldown = 1.0

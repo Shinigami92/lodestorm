@@ -32,7 +32,7 @@ visible = false
 mesh = SubResource("BoxMesh_highlight")
 
 [node name="Card" parent="." instance=ExtResource("2_panel")]
+menu = ExtResource("3_card")
 size = Vector2(2.4, 2.4)
 pixels_per_meter = 300.0
 transparent = true
-menu = ExtResource("3_card")

@@ -23,8 +23,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("CapsuleShape3D_body")
 
 [node name="NamePlate" type="Label3D" parent="."]
-layers = 8
+auto_translate_mode = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0)
+layers = 8
 pixel_size = 0.006
 billboard = 1
 modulate = Color(0.75, 0.92, 1, 1)
@@ -32,4 +33,3 @@ outline_modulate = Color(0, 0, 0, 0.85)
 text = "Name · Role"
 font_size = 64
 outline_size = 16
-auto_translate_mode = 2

@@ -6,11 +6,11 @@
 
 [resource]
 script = ExtResource("1_script")
-display_name = "Tessar"
 tier = 4
 ammo_yield = 1.25
+model = ExtResource("2_model")
+variants = Array[StringName]([&"Ore_tessar_a", &"Ore_tessar_b"])
+display_name = "Tessar"
 color = Color(0.1, 0.85, 0.6, 1)
 glow = 4
 icon = ExtResource("3_icon")
-model = ExtResource("2_model")
-variants = Array[StringName]([&"Ore_tessar_a", &"Ore_tessar_b"])

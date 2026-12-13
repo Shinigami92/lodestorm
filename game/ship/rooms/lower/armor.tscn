@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://ba7n3hrikcla5"]
 
 [ext_resource type="PackedScene" uid="uid://d85w7ekts23d" path="res://game/stations/upgrade/armor_station.tscn" id="16_armor_station"]
-[ext_resource type="StandardMaterial3D" uid="uid://d0bdki1n4b0el" path="res://game/ship/materials/prop.tres" id="mat_prop"]
+[ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 [ext_resource type="PackedScene" uid="uid://xtv7qgd52xd4" path="res://game/npcs/npc.tscn" id="90_npc"]
 [ext_resource type="Resource" uid="uid://bmbq5xnawcxbp" path="res://game/npcs/crew/suit_tech.tres" id="91_profile"]
-[ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 [ext_resource type="Script" uid="uid://dppq7a1sy5iu8" path="res://game/npcs/work_spot.gd" id="95_work_spot"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_prop"]
-material = ExtResource("mat_prop")
+[ext_resource type="Material" uid="uid://d0bdki1n4b0el" path="res://game/ship/materials/prop.tres" id="mat_prop"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_4x1_1x0_8"]
 size = Vector3(4, 1.1, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_prop"]
+material = ExtResource("mat_prop")
 
 [node name="Armor" type="Node3D"]
 

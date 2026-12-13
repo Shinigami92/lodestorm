@@ -58,10 +58,23 @@ jobs:
       - name: Check formatting and lint
         run: tools/lint.sh python
 
+  # Pulls the LFS objects once and caches them for the shares (the LFS bandwidth quota)
+  lfs:
+    name: LFS objects
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Pull LFS objects
+        uses: ./.github/actions/lfs-pull
+
   # The tests in shares on parallel runners (balanced by tests/timings.txt), four processes each
   test-shard:
     name: Test ${{ matrix.shard }}/8
     timeout-minutes: 15
+    needs: lfs
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -73,6 +86,8 @@ jobs:
 
       - name: Pull LFS objects
         uses: ./.github/actions/lfs-pull
+        with:
+          cached: "true"
 
       - name: Setup Godot
         uses: ./.github/actions/setup-godot

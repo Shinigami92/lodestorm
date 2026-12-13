@@ -2,13 +2,13 @@
 
 [ext_resource type="Script" uid="uid://bwusc8yqtxmxv" path="res://game/ui/world_panel.gd" id="1_script"]
 
-[node name="WorldPanel" type="Node3D"]
+[node name="WorldPanel" type="Node3D" unique_id=723944891]
 script = ExtResource("1_script")
 
-[node name="Viewport" type="SubViewport" parent="."]
+[node name="Viewport" type="SubViewport" parent="." unique_id=181593774]
 disable_3d = true
 gui_embed_subwindows = true
 size = Vector2i(960, 600)
 
-[node name="Screen" type="MeshInstance3D" parent="."]
+[node name="Screen" type="MeshInstance3D" parent="." unique_id=2046871947]
 cast_shadow = 0

@@ -6,41 +6,46 @@
 
 [sub_resource type="Environment" id="Environment_boot"]
 background_mode = 1
-background_color = Color(0, 0, 0, 1)
 glow_enabled = true
 glow_intensity = 0.6
 glow_hdr_threshold = 1.2
 
-[sub_resource type="QuadMesh" id="QuadMesh_ring"]
-size = Vector2(2.2, 2.2)
-
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ring"]
 render_priority = 1
 shader = ExtResource("3_ring")
+shader_parameter/color = Color(0.45, 1, 1, 1)
+shader_parameter/energy = 1.6
+shader_parameter/progress = 0.0
+shader_parameter/inner = 0.93
+shader_parameter/outer = 0.97
+shader_parameter/track_alpha = 0.07
 
-[node name="BootScreen" type="Node3D"]
+[sub_resource type="QuadMesh" id="QuadMesh_ring"]
+size = Vector2(2.2, 2.2)
+
+[node name="BootScreen" type="Node3D" unique_id=743554885]
 script = ExtResource("1_script")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1250224462]
 environment = SubResource("Environment_boot")
 
-[node name="Camera" type="Camera3D" parent="."]
+[node name="Camera" type="Camera3D" parent="." unique_id=1609149014]
 current = true
 fov = 30.0
 
-[node name="Emblem" type="Sprite3D" parent="."]
+[node name="Emblem" type="Sprite3D" parent="." unique_id=1296591271]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, -10)
 pixel_size = 0.0045
 texture = ExtResource("2_emblem")
 
-[node name="Ring" type="MeshInstance3D" parent="."]
+[node name="Ring" type="MeshInstance3D" parent="." unique_id=1830456260]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, -9.99)
-mesh = SubResource("QuadMesh_ring")
 material_override = SubResource("ShaderMaterial_ring")
+mesh = SubResource("QuadMesh_ring")
 
-[node name="Name" type="Label3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.25, -10)
+[node name="Name" type="Label3D" parent="." unique_id=731472075]
 auto_translate_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.25, -10)
 pixel_size = 0.004
 modulate = Color(0.45, 1.1, 1.4, 1)
 outline_modulate = Color(0.02, 0.15, 0.22, 0.8)

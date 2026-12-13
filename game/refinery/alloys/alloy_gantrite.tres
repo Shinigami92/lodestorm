@@ -7,9 +7,10 @@
 
 [resource]
 script = ExtResource("1_script")
-tier = 1
-recipe = Dictionary[ExtResource("2_ore_type"), int]({ExtResource("3_olvane"): 10, ExtResource("4_halcyne"): 5})
-seconds_per_bar = 60.0
+recipe = Dictionary[ExtResource("2_ore_type"), int]({
+ExtResource("3_olvane"): 10,
+ExtResource("4_halcyne"): 5
+})
 display_name = "Gantrite"
 color = Color(0.95, 0.82, 0.45, 1)
 glow = 1

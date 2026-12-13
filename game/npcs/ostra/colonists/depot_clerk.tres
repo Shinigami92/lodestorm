@@ -1,5 +1,6 @@
 [gd_resource type="Resource" script_class="NpcProfile" format=3 uid="uid://qlh6ghisk4lw"]
 
+[ext_resource type="Script" uid="uid://dn5vusrjjqgbe" path="res://game/npcs/crew_reaction.gd" id="1_1bfch"]
 [ext_resource type="Script" uid="uid://c8q6bkm7m3hp6" path="res://game/npcs/npc_profile.gd" id="1_profile"]
 
 [resource]

@@ -1,29 +1,29 @@
 [gd_scene format=3 uid="uid://n6hnmmk4vwfx"]
 
-[ext_resource type="StandardMaterial3D" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_bed"]
-material = ExtResource("mat_bed")
+[ext_resource type="Material" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_1_2x0_5x2_2"]
 size = Vector3(1.2, 0.5, 2.2)
 
-[node name="Crew8" type="Node3D"]
+[sub_resource type="BoxMesh" id="BoxMesh_bed"]
+material = ExtResource("mat_bed")
 
-[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
+[node name="Crew8" type="Node3D" unique_id=429754024]
+
+[node name="Sign" parent="." unique_id=782763072 instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.75, -5.72)
 text = "Crew 8"
 color = Color(1, 0.72, 0.48, 1)
 font_size = 36
 anchor = 1
 
-[node name="Bed" type="StaticBody3D" parent="."]
+[node name="Bed" type="StaticBody3D" parent="." unique_id=795787518]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0.25, 4.45)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed" unique_id=50807021]
 shape = SubResource("BoxShape3D_n_1_2x0_5x2_2")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed" unique_id=72812704]
 transform = Transform3D(1.2, 0, 0, 0, 0.5, 0, 0, 0, 2.2, 0, 0, 0)
 mesh = SubResource("BoxMesh_bed")

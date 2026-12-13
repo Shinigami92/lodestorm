@@ -1,13 +1,14 @@
 [gd_resource type="Resource" script_class="Quest" format=3 uid="uid://bc2klc84e822n"]
 
-[ext_resource type="Script" uid="uid://w5l30l8frnjf" path="res://game/npcs/topic.gd" id="s_topic"]
-[ext_resource type="Script" uid="uid://bdto4xx2jvios" path="res://game/quests/quest.gd" id="s_quest"]
-[ext_resource type="Script" uid="uid://7vg4utlxx3ie" path="res://game/quests/quest_step.gd" id="s_step"]
-[ext_resource type="Script" uid="uid://bbh57jogeoedv" path="res://game/quests/quest_goal.gd" id="s_goal"]
-[ext_resource type="Script" uid="uid://dwkdaijmiqcvw" path="res://game/quests/radio_line.gd" id="s_radio"]
-[ext_resource type="Script" uid="uid://bw3tdlxmcsmku" path="res://game/locations/parts/part_placement.gd" id="s_placement"]
-[ext_resource type="Script" uid="uid://d4oba3ngd53d" path="res://game/quests/recover_fragments_goal.gd" id="s_fragments"]
+[ext_resource type="Script" uid="uid://cg4q1jcoxlcav" path="res://game/items/item_type.gd" id="9_gsraq"]
 [ext_resource type="PackedScene" uid="uid://cnejc8qe1ltf4" path="res://game/locations/parts/outpost.tscn" id="outpost_scene"]
+[ext_resource type="Script" uid="uid://d4oba3ngd53d" path="res://game/quests/recover_fragments_goal.gd" id="s_fragments"]
+[ext_resource type="Script" uid="uid://bbh57jogeoedv" path="res://game/quests/quest_goal.gd" id="s_goal"]
+[ext_resource type="Script" uid="uid://bw3tdlxmcsmku" path="res://game/locations/parts/part_placement.gd" id="s_placement"]
+[ext_resource type="Script" uid="uid://bdto4xx2jvios" path="res://game/quests/quest.gd" id="s_quest"]
+[ext_resource type="Script" uid="uid://dwkdaijmiqcvw" path="res://game/quests/radio_line.gd" id="s_radio"]
+[ext_resource type="Script" uid="uid://7vg4utlxx3ie" path="res://game/quests/quest_step.gd" id="s_step"]
+[ext_resource type="Script" uid="uid://w5l30l8frnjf" path="res://game/npcs/topic.gd" id="s_topic"]
 
 [sub_resource type="Resource" id="Topic_offer"]
 script = ExtResource("s_topic")
@@ -32,17 +33,17 @@ task = "Recover the suit's pieces"
 region = &"cinder"
 landing_line = SubResource("RadioLine_landing")
 
-[sub_resource type="Resource" id="RadioLine_ready"]
-script = ExtResource("s_radio")
-text = "That's the last piece. Now get the pieces back to the ship."
-coop_text = "That's the last piece. Now everyone back to the ship with the pieces."
-speaker = &"pilot"
-
 [sub_resource type="Resource" id="Topic_suit"]
 script = ExtResource("s_topic")
 id = &"suit_tech.out_there_suit"
 title = "The survey suit"
 lines = Array[String](["Is that all of it? Look at these seals! Nobody on Ostra could ever make seals like these.", "It needs work, but I can do that aboard. The first time I step onto a planet, I'll be wearing this.", "I'll grab my bag. Don't you dare leave without me!"])
+
+[sub_resource type="Resource" id="RadioLine_ready"]
+script = ExtResource("s_radio")
+text = "That's the last piece. Now get the pieces back to the ship."
+coop_text = "That's the last piece. Now everyone back to the ship with the pieces."
+speaker = &"pilot"
 
 [sub_resource type="Resource" id="QuestStep_suit"]
 script = ExtResource("s_step")

@@ -6,7 +6,7 @@
 [ext_resource type="Script" uid="uid://b425vy8ch1q3q" path="res://game/ui/badge_row.gd" id="badgerow_script"]
 [ext_resource type="Script" uid="uid://m2f2bidj4r5w" path="res://game/ui/pip_row.gd" id="piprow_script"]
 
-[node name="UpgradeCard" type="PanelContainer"]
+[node name="UpgradeCard" type="PanelContainer" unique_id=765460308]
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
@@ -17,130 +17,130 @@ theme = ExtResource("2_theme")
 theme_type_variation = &"Card"
 script = ExtResource("1_script")
 
-[node name="Layout" type="VBoxContainer" parent="."]
+[node name="Layout" type="VBoxContainer" parent="." unique_id=847090350]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="Title" type="Label" parent="Layout"]
+[node name="Title" type="Label" parent="Layout" unique_id=317127610]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardTitle"
 autowrap_mode = 3
 
-[node name="Description" type="Label" parent="Layout"]
+[node name="Description" type="Label" parent="Layout" unique_id=1181084674]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardNote"
 autowrap_mode = 3
 
-[node name="Level" type="HBoxContainer" parent="Layout"]
+[node name="Level" type="HBoxContainer" parent="Layout" unique_id=461249606]
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="Effect" type="Label" parent="Layout/Level"]
+[node name="Effect" type="Label" parent="Layout/Level" unique_id=608109890]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Pips" type="HBoxContainer" parent="Layout/Level"]
-script = ExtResource("piprow_script")
+[node name="Pips" type="HBoxContainer" parent="Layout/Level" unique_id=1331376300]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 6
+script = ExtResource("piprow_script")
 
-[node name="Reach" type="VBoxContainer" parent="Layout"]
+[node name="Reach" type="VBoxContainer" parent="Layout" unique_id=1562102639]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 4
 
-[node name="ReachLabel" type="Label" parent="Layout/Reach"]
+[node name="ReachLabel" type="Label" parent="Layout/Reach" unique_id=2073166141]
 unique_name_in_owner = true
 auto_translate_mode = 2
-theme_type_variation = &"CardText"
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
+theme_type_variation = &"CardText"
 
-[node name="ReachOres" type="HFlowContainer" parent="Layout/Reach"]
-script = ExtResource("badgerow_script")
+[node name="ReachOres" type="HFlowContainer" parent="Layout/Reach" unique_id=1181934697]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/h_separation = 8
 theme_override_constants/v_separation = 4
+script = ExtResource("badgerow_script")
 
-[node name="ReachNext" type="HFlowContainer" parent="Layout"]
+[node name="ReachNext" type="HFlowContainer" parent="Layout" unique_id=1021810962]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 4
 
-[node name="ReachNextLabel" type="Label" parent="Layout/ReachNext"]
+[node name="ReachNextLabel" type="Label" parent="Layout/ReachNext" unique_id=941973840]
 unique_name_in_owner = true
 auto_translate_mode = 2
-theme_type_variation = &"CardText"
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
+theme_type_variation = &"CardText"
 
-[node name="ReachNextOres" type="HFlowContainer" parent="Layout/ReachNext"]
-script = ExtResource("badgerow_script")
+[node name="ReachNextOres" type="HFlowContainer" parent="Layout/ReachNext" unique_id=1217391739]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/h_separation = 8
 theme_override_constants/v_separation = 4
+script = ExtResource("badgerow_script")
 
-[node name="CostRow" type="HFlowContainer" parent="Layout"]
+[node name="CostRow" type="HFlowContainer" parent="Layout" unique_id=534326296]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 4
 
-[node name="CostLabel" type="Label" parent="Layout/CostRow"]
-theme_type_variation = &"CardText"
+[node name="CostLabel" type="Label" parent="Layout/CostRow" unique_id=841743075]
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
+theme_type_variation = &"CardText"
 text = "Cost / hold"
 
-[node name="Cost" type="HFlowContainer" parent="Layout/CostRow"]
+[node name="Cost" type="HFlowContainer" parent="Layout/CostRow" unique_id=1222321074]
 unique_name_in_owner = true
 layout_mode = 2
-script = ExtResource("3_cost")
 size_flags_horizontal = 3
 theme_override_constants/h_separation = 8
 theme_override_constants/v_separation = 4
+script = ExtResource("3_cost")
 
-[node name="Time" type="Label" parent="Layout"]
+[node name="Time" type="Label" parent="Layout" unique_id=1001909367]
 unique_name_in_owner = true
 auto_translate_mode = 2
-theme_type_variation = &"CardText"
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
+theme_type_variation = &"CardText"
 
-[node name="Status" type="Label" parent="Layout"]
+[node name="Status" type="Label" parent="Layout" unique_id=1132733947]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardStatus"
 autowrap_mode = 3
 
-[node name="Buttons" type="HFlowContainer" parent="Layout"]
+[node name="Buttons" type="HFlowContainer" parent="Layout" unique_id=506960916]
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 8
 alignment = 2
 
-[node name="Close" type="Button" parent="Layout/Buttons"]
+[node name="Close" type="Button" parent="Layout/Buttons" unique_id=1592007794]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0
 text = "Close"
 
-[node name="Action" type="Button" parent="Layout/Buttons"]
+[node name="Action" type="Button" parent="Layout/Buttons" unique_id=172952767]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2

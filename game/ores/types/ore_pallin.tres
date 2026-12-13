@@ -6,10 +6,10 @@
 
 [resource]
 script = ExtResource("1_script")
-display_name = "Pallin"
 tier = 3
+model = ExtResource("2_model")
+variants = Array[StringName]([&"Ore_pallin_a", &"Ore_pallin_b"])
+display_name = "Pallin"
 color = Color(0.7, 0.88, 1, 1)
 glow = 1
 icon = ExtResource("3_icon")
-model = ExtResource("2_model")
-variants = Array[StringName]([&"Ore_pallin_a", &"Ore_pallin_b"])

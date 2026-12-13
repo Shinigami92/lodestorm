@@ -3,22 +3,37 @@
 [ext_resource type="Script" uid="uid://c0m4q1xpgee51" path="res://game/locations/location_biome.gd" id="1_biome"]
 [ext_resource type="Script" uid="uid://bmkkrh2gm0kjs" path="res://game/locations/scatter_type.gd" id="2_scatter"]
 [ext_resource type="Script" uid="uid://dosnyf5q78qco" path="res://game/ores/ore_type.gd" id="3_ore_type"]
+[ext_resource type="Script" uid="uid://dryscppkdg2ut" path="res://game/aliens/alien_strain.gd" id="3_v0txg"]
 [ext_resource type="Material" uid="uid://d17v3dc4rawmw" path="res://assets/terrain/frost_terrain.tres" id="9_terrain"]
+[ext_resource type="PackedScene" uid="uid://bt0nlx631s63" path="res://assets/biomes/frost/frost.glb" id="kit_frost"]
 [ext_resource type="Resource" uid="uid://1uonnxu85sni" path="res://game/ores/types/ore_halcyne.tres" id="ore_halcyne"]
 [ext_resource type="Resource" uid="uid://io1gj2n1doh" path="res://game/ores/types/ore_kyrite.tres" id="ore_kyrite"]
 [ext_resource type="Resource" uid="uid://cgxpfq8uqcagh" path="res://game/ores/types/ore_pallin.tres" id="ore_pallin"]
 [ext_resource type="PackedScene" uid="uid://btunae83bcr70" path="res://game/locations/parts/meteor_crater.tscn" id="part_crater"]
 [ext_resource type="PackedScene" uid="uid://cnejc8qe1ltf4" path="res://game/locations/parts/outpost.tscn" id="part_outpost"]
+[ext_resource type="PackedScene" uid="uid://d11qbc10wi64s" path="res://game/locations/parts/drill_rig.tscn" id="part_own"]
 [ext_resource type="Script" uid="uid://bw3tdlxmcsmku" path="res://game/locations/parts/part_placement.gd" id="part_placement"]
 [ext_resource type="PackedScene" uid="uid://whlciwm73uw6" path="res://game/locations/parts/rich_vein.tscn" id="part_vein"]
 [ext_resource type="PackedScene" uid="uid://e35o38gpbntk" path="res://game/locations/parts/wreck.tscn" id="part_wreck"]
-[ext_resource type="PackedScene" uid="uid://d11qbc10wi64s" path="res://game/locations/parts/drill_rig.tscn" id="part_own"]
-[ext_resource type="PackedScene" uid="uid://bt0nlx631s63" path="res://assets/biomes/frost/frost.glb" id="kit_frost"]
 [ext_resource type="Resource" uid="uid://bniiqakpuqlym" path="res://game/locations/weather/frost.tres" id="weather"]
 
-[sub_resource type="Resource" id="Placement_own"]
-script = ExtResource("part_placement")
-scene = ExtResource("part_own")
+[sub_resource type="Resource" id="Resource_frost_cliff_a"]
+script = ExtResource("2_scatter")
+display_name = "Cliff a"
+model = ExtResource("kit_frost")
+model_part = &"Cliff_a"
+min_scale = 0.5
+max_scale = 1.6
+sink = 0.45
+
+[sub_resource type="Resource" id="Resource_frost_cliff_b"]
+script = ExtResource("2_scatter")
+display_name = "Cliff b"
+model = ExtResource("kit_frost")
+model_part = &"Cliff_b"
+min_scale = 0.5
+max_scale = 1.6
+sink = 0.45
 
 [sub_resource type="Resource" id="Placement_wreck"]
 script = ExtResource("part_placement")
@@ -39,6 +54,10 @@ script = ExtResource("part_placement")
 scene = ExtResource("part_crater")
 rule = 3
 weight = 0.8
+
+[sub_resource type="Resource" id="Placement_own"]
+script = ExtResource("part_placement")
+scene = ExtResource("part_own")
 
 [sub_resource type="Resource" id="Resource_frost_boulder_a"]
 script = ExtResource("2_scatter")
@@ -127,7 +146,6 @@ display_name = "Drift a"
 model = ExtResource("kit_frost")
 model_part = &"Drift_a"
 density = 0.6
-clustering = 0.5
 patch_size = 30.0
 min_scale = 0.7
 max_scale = 1.4
@@ -163,7 +181,6 @@ clustering = 0.6
 patch_size = 15.0
 min_scale = 0.7
 max_scale = 1.4
-max_slope = 0.6
 sink = 0.05
 max_tilt = 10.0
 visibility_range = 120.0
@@ -185,27 +202,8 @@ max_tilt = 20.0
 visibility_range = 50.0
 cast_shadow = false
 
-[sub_resource type="Resource" id="Resource_frost_cliff_a"]
-script = ExtResource("2_scatter")
-display_name = "Cliff a"
-model = ExtResource("kit_frost")
-model_part = &"Cliff_a"
-min_scale = 0.5
-max_scale = 1.6
-sink = 0.45
-
-[sub_resource type="Resource" id="Resource_frost_cliff_b"]
-script = ExtResource("2_scatter")
-display_name = "Cliff b"
-model = ExtResource("kit_frost")
-model_part = &"Cliff_b"
-min_scale = 0.5
-max_scale = 1.6
-sink = 0.45
-
 [resource]
 script = ExtResource("1_biome")
-weather = ExtResource("weather")
 display_name = "Frost fields"
 map_color = Color(0.7, 0.84, 1, 1)
 area_radius = Vector2(24, 44)
@@ -228,8 +226,9 @@ ground_material = ExtResource("9_terrain")
 low_ground_tint = Color(0.8, 0.8, 0.82, 1)
 tint_variation = 0.06
 scree = 0.4
+weather = ExtResource("weather")
+scatter = Array[ExtResource("2_scatter")]([SubResource("Resource_frost_boulder_a"), SubResource("Resource_frost_boulder_b"), SubResource("Resource_frost_ice_a"), SubResource("Resource_frost_ice_b"), SubResource("Resource_frost_pinnacle_a"), SubResource("Resource_frost_drift_a"), SubResource("Resource_frost_shrub_a"), SubResource("Resource_frost_rubble_a"), SubResource("Resource_frost_stones")])
+cliff_dressing = Array[ExtResource("2_scatter")]([SubResource("Resource_frost_cliff_a"), SubResource("Resource_frost_cliff_b")])
 part_pool = Array[ExtResource("part_placement")]([SubResource("Placement_wreck"), SubResource("Placement_outpost"), SubResource("Placement_vein"), SubResource("Placement_crater"), SubResource("Placement_own")])
 part_cover = 0.65
 ores = Array[ExtResource("3_ore_type")]([ExtResource("ore_kyrite"), ExtResource("ore_pallin"), ExtResource("ore_halcyne")])
-scatter = Array[ExtResource("2_scatter")]([SubResource("Resource_frost_boulder_a"), SubResource("Resource_frost_boulder_b"), SubResource("Resource_frost_ice_a"), SubResource("Resource_frost_ice_b"), SubResource("Resource_frost_pinnacle_a"), SubResource("Resource_frost_drift_a"), SubResource("Resource_frost_shrub_a"), SubResource("Resource_frost_rubble_a"), SubResource("Resource_frost_stones")])
-cliff_dressing = Array[ExtResource("2_scatter")]([SubResource("Resource_frost_cliff_a"), SubResource("Resource_frost_cliff_b")])

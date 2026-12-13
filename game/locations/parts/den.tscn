@@ -1,24 +1,21 @@
 [gd_scene format=3 uid="uid://chht2ihlpjqpq"]
 
 [ext_resource type="Script" uid="uid://x5qe10ai7345" path="res://game/locations/parts/map_part.gd" id="1_part"]
-
 [ext_resource type="Script" uid="uid://uqm3dgi8uv5j" path="res://game/locations/parts/part_marker.gd" id="2_marker"]
-
+[ext_resource type="PackedScene" uid="uid://b21v0531hqpsj" path="res://assets/parts/lairs/lairs.glb" id="kit_lairs"]
 [ext_resource type="Script" uid="uid://cf1hytkgr80i2" path="res://game/models/kit_mesh.gd" id="kit_mesh"]
 
-[ext_resource type="PackedScene" uid="uid://b21v0531hqpsj" path="res://assets/parts/lairs/lairs.glb" id="kit_lairs"]
-
 [sub_resource type="BoxShape3D" id="Box_1"]
-size = Vector3(2.9, 4.2, 1.0)
+size = Vector3(2.9, 4.2, 1)
 
 [sub_resource type="BoxShape3D" id="Box_2"]
 size = Vector3(1.2, 0.6, 0.8)
 
 [sub_resource type="BoxShape3D" id="Box_3"]
-size = Vector3(2.6, 3.5, 1.0)
+size = Vector3(2.6, 3.5, 1)
 
 [sub_resource type="BoxShape3D" id="Box_4"]
-size = Vector3(2.0, 2.8, 0.85)
+size = Vector3(2, 2.8, 0.85)
 
 [sub_resource type="BoxShape3D" id="Box_5"]
 size = Vector3(2.61, 3.78, 0.9)
@@ -27,7 +24,7 @@ size = Vector3(2.61, 3.78, 0.9)
 size = Vector3(1.08, 0.54, 0.72)
 
 [sub_resource type="BoxShape3D" id="Box_7"]
-size = Vector3(2.1, 1.1, 2.0)
+size = Vector3(2.1, 1.1, 2)
 
 [sub_resource type="BoxShape3D" id="Box_8"]
 size = Vector3(1.5, 0.9, 1.8)
@@ -62,7 +59,7 @@ size = Vector3(1.5, 0.44, 1.1)
 [sub_resource type="BoxShape3D" id="Box_18"]
 size = Vector3(1.275, 0.374, 0.935)
 
-[node name="Den" type="Node3D"]
+[node name="Den" type="Node3D" unique_id=704887000]
 script = ExtResource("1_part")
 display_name = "Den"
 footprint = 15.5
@@ -70,173 +67,173 @@ prop_radius = 12.5
 min_area_radius = 18.0
 area_kinds = Array[int]([1, 2, 6])
 
-[node name="Ground1" type="MeshInstance3D" parent="."]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.4)
+[node name="Ground1" type="MeshInstance3D" parent="." unique_id=1943023985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.4)
+cast_shadow = 0
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_ground"
 cover = false
-cast_shadow = 0
 
-[node name="SlabA1" type="StaticBody3D" parent="."]
-transform = Transform3D(-0.97815, 0.0, 0.20791, 0.0, 1.0, 0.0, -0.20791, 0.0, -0.97815, -1.79, 0.0, 8.41)
+[node name="SlabA1" type="StaticBody3D" parent="." unique_id=1233281684]
+transform = Transform3D(-0.97815, 0, 0.20791, 0, 1, 0, -0.20791, 0, -0.97815, -1.79, 0, 8.41)
 
-[node name="Mesh" type="MeshInstance3D" parent="SlabA1"]
+[node name="Mesh" type="MeshInstance3D" parent="SlabA1" unique_id=1389644196]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_slab_a"
 
-[node name="Shape" type="CollisionShape3D" parent="SlabA1"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 0.97437, -0.22495, 0.0, 0.22495, 0.97437, 0.0, 2.05, 0.47)
+[node name="Shape" type="CollisionShape3D" parent="SlabA1" unique_id=820952819]
+transform = Transform3D(1, 0, 0, 0, 0.97437, -0.22495, 0, 0.22495, 0.97437, 0, 2.05, 0.47)
 shape = SubResource("Box_1")
 
-[node name="Shape2" type="CollisionShape3D" parent="SlabA1"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.95, 0.3, 1.2)
+[node name="Shape2" type="CollisionShape3D" parent="SlabA1" unique_id=2102277865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95, 0.3, 1.2)
 shape = SubResource("Box_2")
 
-[node name="SlabB1" type="StaticBody3D" parent="."]
-transform = Transform3D(-0.86603, 0.0, -0.5, 0.0, 1.0, 0.0, 0.5, 0.0, -0.86603, 3.46, 0.0, 7.77)
+[node name="SlabB1" type="StaticBody3D" parent="." unique_id=111652557]
+transform = Transform3D(-0.86603, 0, -0.5, 0, 1, 0, 0.5, 0, -0.86603, 3.46, 0, 7.77)
 
-[node name="Mesh" type="MeshInstance3D" parent="SlabB1"]
+[node name="Mesh" type="MeshInstance3D" parent="SlabB1" unique_id=1673732609]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_slab_b"
 
-[node name="Shape" type="CollisionShape3D" parent="SlabB1"]
-transform = Transform3D(0.96126, 0.27564, 0.0, -0.27564, 0.96126, 0.0, 0.0, 0.0, 1.0, -0.55, 1.75, -0.2)
+[node name="Shape" type="CollisionShape3D" parent="SlabB1" unique_id=1757963893]
+transform = Transform3D(0.96126, 0.27564, 0, -0.27564, 0.96126, 0, 0, 0, 1, -0.55, 1.75, -0.2)
 shape = SubResource("Box_3")
 
-[node name="Shape2" type="CollisionShape3D" parent="SlabB1"]
-transform = Transform3D(0.93969, -0.34202, 0.0, 0.34202, 0.93969, 0.0, 0.0, 0.0, 1.0, 0.9, 1.4, 0.55)
+[node name="Shape2" type="CollisionShape3D" parent="SlabB1" unique_id=888548644]
+transform = Transform3D(0.93969, -0.34202, 0, 0.34202, 0.93969, 0, 0, 0, 1, 0.9, 1.4, 0.55)
 shape = SubResource("Box_4")
 
-[node name="SlabA2" type="StaticBody3D" parent="."]
-transform = Transform3D(-0.61566, 0.0, -0.78801, 0.0, 1.0, 0.0, 0.78801, 0.0, -0.61566, 7.19, 0.0, 4.15)
+[node name="SlabA2" type="StaticBody3D" parent="." unique_id=1193578908]
+transform = Transform3D(-0.61566, 0, -0.78801, 0, 1, 0, 0.78801, 0, -0.61566, 7.19, 0, 4.15)
 
-[node name="Mesh" type="MeshInstance3D" parent="SlabA2"]
-transform = Transform3D(0.9, 0.0, 0.0, 0.0, 0.9, 0.0, 0.0, 0.0, 0.9, 0.0, 0.0, 0.0)
+[node name="Mesh" type="MeshInstance3D" parent="SlabA2" unique_id=252590392]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0, 0)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_slab_a"
 
-[node name="Shape" type="CollisionShape3D" parent="SlabA2"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 0.97437, -0.22495, 0.0, 0.22495, 0.97437, 0.0, 1.845, 0.423)
+[node name="Shape" type="CollisionShape3D" parent="SlabA2" unique_id=1097909131]
+transform = Transform3D(1, 0, 0, 0, 0.97437, -0.22495, 0, 0.22495, 0.97437, 0, 1.845, 0.423)
 shape = SubResource("Box_5")
 
-[node name="Shape2" type="CollisionShape3D" parent="SlabA2"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.855, 0.27, 1.08)
+[node name="Shape2" type="CollisionShape3D" parent="SlabA2" unique_id=1061118514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.855, 0.27, 1.08)
 shape = SubResource("Box_6")
 
-[node name="SlabC1" type="StaticBody3D" parent="."]
-transform = Transform3D(0.13917, 0.0, -0.99027, 0.0, 1.0, 0.0, 0.99027, 0.0, 0.13917, 9.11, 0.0, -1.28)
+[node name="SlabC1" type="StaticBody3D" parent="." unique_id=942102009]
+transform = Transform3D(0.13917, 0, -0.99027, 0, 1, 0, 0.99027, 0, 0.13917, 9.11, 0, -1.28)
 
-[node name="Mesh" type="MeshInstance3D" parent="SlabC1"]
+[node name="Mesh" type="MeshInstance3D" parent="SlabC1" unique_id=536898058]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_slab_c"
 
-[node name="Shape" type="CollisionShape3D" parent="SlabC1"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, -1.0, 0.55, 0.0)
+[node name="Shape" type="CollisionShape3D" parent="SlabC1" unique_id=1608657431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.55, 0)
 shape = SubResource("Box_7")
 
-[node name="Shape2" type="CollisionShape3D" parent="SlabC1"]
-transform = Transform3D(0.98481, 0.0, 0.17365, 0.0, 1.0, 0.0, -0.17365, 0.0, 0.98481, 1.12, 0.45, 0.15)
+[node name="Shape2" type="CollisionShape3D" parent="SlabC1" unique_id=367425473]
+transform = Transform3D(0.98481, 0, 0.17365, 0, 1, 0, -0.17365, 0, 0.98481, 1.12, 0.45, 0.15)
 shape = SubResource("Box_8")
 
-[node name="SlabB2" type="StaticBody3D" parent="."]
-transform = Transform3D(-0.54464, 0.0, 0.83867, 0.0, 1.0, 0.0, -0.83867, 0.0, -0.54464, -6.62, 0.0, 5.17)
+[node name="SlabB2" type="StaticBody3D" parent="." unique_id=496796250]
+transform = Transform3D(-0.54464, 0, 0.83867, 0, 1, 0, -0.83867, 0, -0.54464, -6.62, 0, 5.17)
 
-[node name="Mesh" type="MeshInstance3D" parent="SlabB2"]
-transform = Transform3D(0.92, 0.0, 0.0, 0.0, 0.92, 0.0, 0.0, 0.0, 0.92, 0.0, 0.0, 0.0)
+[node name="Mesh" type="MeshInstance3D" parent="SlabB2" unique_id=358932953]
+transform = Transform3D(0.92, 0, 0, 0, 0.92, 0, 0, 0, 0.92, 0, 0, 0)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_slab_b"
 
-[node name="Shape" type="CollisionShape3D" parent="SlabB2"]
-transform = Transform3D(0.96126, 0.27564, 0.0, -0.27564, 0.96126, 0.0, 0.0, 0.0, 1.0, -0.506, 1.61, -0.184)
+[node name="Shape" type="CollisionShape3D" parent="SlabB2" unique_id=751951267]
+transform = Transform3D(0.96126, 0.27564, 0, -0.27564, 0.96126, 0, 0, 0, 1, -0.506, 1.61, -0.184)
 shape = SubResource("Box_9")
 
-[node name="Shape2" type="CollisionShape3D" parent="SlabB2"]
-transform = Transform3D(0.93969, -0.34202, 0.0, 0.34202, 0.93969, 0.0, 0.0, 0.0, 1.0, 0.828, 1.288, 0.506)
+[node name="Shape2" type="CollisionShape3D" parent="SlabB2" unique_id=789933944]
+transform = Transform3D(0.93969, -0.34202, 0, 0.34202, 0.93969, 0, 0, 0, 1, 0.828, 1.288, 0.506)
 shape = SubResource("Box_10")
 
-[node name="SlabA3" type="StaticBody3D" parent="."]
-transform = Transform3D(-0.17365, 0.0, 0.98481, 0.0, 1.0, 0.0, -0.98481, 0.0, -0.17365, -8.2, 0.0, 0.0)
+[node name="SlabA3" type="StaticBody3D" parent="." unique_id=358094763]
+transform = Transform3D(-0.17365, 0, 0.98481, 0, 1, 0, -0.98481, 0, -0.17365, -8.2, 0, 0)
 
-[node name="Mesh" type="MeshInstance3D" parent="SlabA3"]
-transform = Transform3D(0.85, 0.0, 0.0, 0.0, 0.85, 0.0, 0.0, 0.0, 0.85, 0.0, 0.0, 0.0)
+[node name="Mesh" type="MeshInstance3D" parent="SlabA3" unique_id=1195960567]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, 0, 0, 0)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_slab_a"
 
-[node name="Shape" type="CollisionShape3D" parent="SlabA3"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 0.97437, -0.22495, 0.0, 0.22495, 0.97437, 0.0, 1.7425, 0.3995)
+[node name="Shape" type="CollisionShape3D" parent="SlabA3" unique_id=2115731491]
+transform = Transform3D(1, 0, 0, 0, 0.97437, -0.22495, 0, 0.22495, 0.97437, 0, 1.7425, 0.3995)
 shape = SubResource("Box_11")
 
-[node name="Shape2" type="CollisionShape3D" parent="SlabA3"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.8075, 0.255, 1.02)
+[node name="Shape2" type="CollisionShape3D" parent="SlabA3" unique_id=1907899643]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8075, 0.255, 1.02)
 shape = SubResource("Box_12")
 
-[node name="SlabC2" type="StaticBody3D" parent="."]
-transform = Transform3D(0.39073, 0.0, 0.9205, 0.0, 1.0, 0.0, -0.9205, 0.0, 0.39073, -7.33, 0.0, -5.73)
+[node name="SlabC2" type="StaticBody3D" parent="." unique_id=235712274]
+transform = Transform3D(0.39073, 0, 0.9205, 0, 1, 0, -0.9205, 0, 0.39073, -7.33, 0, -5.73)
 
-[node name="Mesh" type="MeshInstance3D" parent="SlabC2"]
-transform = Transform3D(0.9, 0.0, 0.0, 0.0, 0.9, 0.0, 0.0, 0.0, 0.9, 0.0, 0.0, 0.0)
+[node name="Mesh" type="MeshInstance3D" parent="SlabC2" unique_id=436614255]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0, 0)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_slab_c"
 
-[node name="Shape" type="CollisionShape3D" parent="SlabC2"]
-transform = Transform3D(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, -0.9, 0.495, 0.0)
+[node name="Shape" type="CollisionShape3D" parent="SlabC2" unique_id=402296553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9, 0.495, 0)
 shape = SubResource("Box_13")
 
-[node name="Shape2" type="CollisionShape3D" parent="SlabC2"]
-transform = Transform3D(0.98481, 0.0, 0.17365, 0.0, 1.0, 0.0, -0.17365, 0.0, 0.98481, 1.008, 0.405, 0.135)
+[node name="Shape2" type="CollisionShape3D" parent="SlabC2" unique_id=1179329533]
+transform = Transform3D(0.98481, 0, 0.17365, 0, 1, 0, -0.17365, 0, 0.98481, 1.008, 0.405, 0.135)
 shape = SubResource("Box_14")
 
-[node name="SlabB3" type="StaticBody3D" parent="."]
-transform = Transform3D(0.52992, 0.0, -0.84805, 0.0, 1.0, 0.0, 0.84805, 0.0, 0.52992, 6.47, 0.0, -5.82)
+[node name="SlabB3" type="StaticBody3D" parent="." unique_id=675371652]
+transform = Transform3D(0.52992, 0, -0.84805, 0, 1, 0, 0.84805, 0, 0.52992, 6.47, 0, -5.82)
 
-[node name="Mesh" type="MeshInstance3D" parent="SlabB3"]
-transform = Transform3D(0.8, 0.0, 0.0, 0.0, 0.8, 0.0, 0.0, 0.0, 0.8, 0.0, 0.0, 0.0)
+[node name="Mesh" type="MeshInstance3D" parent="SlabB3" unique_id=846698634]
+transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_slab_b"
 
-[node name="Shape" type="CollisionShape3D" parent="SlabB3"]
-transform = Transform3D(0.96126, 0.27564, 0.0, -0.27564, 0.96126, 0.0, 0.0, 0.0, 1.0, -0.44, 1.4, -0.16)
+[node name="Shape" type="CollisionShape3D" parent="SlabB3" unique_id=1786965378]
+transform = Transform3D(0.96126, 0.27564, 0, -0.27564, 0.96126, 0, 0, 0, 1, -0.44, 1.4, -0.16)
 shape = SubResource("Box_15")
 
-[node name="Shape2" type="CollisionShape3D" parent="SlabB3"]
-transform = Transform3D(0.93969, -0.34202, 0.0, 0.34202, 0.93969, 0.0, 0.0, 0.0, 1.0, 0.72, 1.12, 0.44)
+[node name="Shape2" type="CollisionShape3D" parent="SlabB3" unique_id=1214020941]
+transform = Transform3D(0.93969, -0.34202, 0, 0.34202, 0.93969, 0, 0, 0, 1, 0.72, 1.12, 0.44)
 shape = SubResource("Box_16")
 
-[node name="Bones1" type="StaticBody3D" parent="."]
-transform = Transform3D(-0.84805, 0.0, -0.52992, 0.0, 1.0, 0.0, 0.52992, 0.0, -0.84805, -4.06, 0.0, 5.2)
+[node name="Bones1" type="StaticBody3D" parent="." unique_id=861288228]
+transform = Transform3D(-0.84805, 0, -0.52992, 0, 1, 0, 0.52992, 0, -0.84805, -4.06, 0, 5.2)
 
-[node name="Mesh" type="MeshInstance3D" parent="Bones1"]
+[node name="Mesh" type="MeshInstance3D" parent="Bones1" unique_id=289328626]
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_bones"
 
-[node name="Shape" type="CollisionShape3D" parent="Bones1"]
-transform = Transform3D(0.93969, 0.0, -0.34202, 0.0, 1.0, 0.0, 0.34202, 0.0, 0.93969, 0.45, 0.22, -0.1)
+[node name="Shape" type="CollisionShape3D" parent="Bones1" unique_id=1125900772]
+transform = Transform3D(0.93969, 0, -0.34202, 0, 1, 0, 0.34202, 0, 0.93969, 0.45, 0.22, -0.1)
 shape = SubResource("Box_17")
 
-[node name="Bones2" type="StaticBody3D" parent="."]
-transform = Transform3D(-0.20791, 0.0, -0.97815, 0.0, 1.0, 0.0, 0.97815, 0.0, -0.20791, 5.47, 0.0, -2.91)
+[node name="Bones2" type="StaticBody3D" parent="." unique_id=1187129047]
+transform = Transform3D(-0.20791, 0, -0.97815, 0, 1, 0, 0.97815, 0, -0.20791, 5.47, 0, -2.91)
 
-[node name="Mesh" type="MeshInstance3D" parent="Bones2"]
-transform = Transform3D(0.85, 0.0, 0.0, 0.0, 0.85, 0.0, 0.0, 0.0, 0.85, 0.0, 0.0, 0.0)
+[node name="Mesh" type="MeshInstance3D" parent="Bones2" unique_id=390578375]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, 0, 0, 0, 0.85, 0, 0, 0)
 script = ExtResource("kit_mesh")
 model = ExtResource("kit_lairs")
 part = &"Den_bones"
 
-[node name="Shape" type="CollisionShape3D" parent="Bones2"]
-transform = Transform3D(0.93969, 0.0, -0.34202, 0.0, 1.0, 0.0, 0.34202, 0.0, 0.93969, 0.3825, 0.187, -0.085)
+[node name="Shape" type="CollisionShape3D" parent="Bones2" unique_id=965017997]
+transform = Transform3D(0.93969, 0, -0.34202, 0, 1, 0, 0.34202, 0, 0.93969, 0.3825, 0.187, -0.085)
 shape = SubResource("Box_18")
 
-[node name="QuestAnchor" type="Marker3D" parent="."]
+[node name="QuestAnchor" type="Marker3D" parent="." unique_id=934344477]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6)
 script = ExtResource("2_marker")
 kind = 3

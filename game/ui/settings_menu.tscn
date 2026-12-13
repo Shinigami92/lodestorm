@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://dox0qtjp3jjkp" path="res://game/ui/credits.tscn" id="4_credits"]
 [ext_resource type="PackedScene" uid="uid://7uv5opu14ho4" path="res://game/ui/sound_list.tscn" id="5_sound"]
 
-[node name="SettingsMenu" type="PanelContainer"]
+[node name="SettingsMenu" type="PanelContainer" unique_id=368920605]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -15,35 +15,35 @@ grow_vertical = 2
 theme = ExtResource("2_theme")
 script = ExtResource("1_script")
 
-[node name="Layout" type="VBoxContainer" parent="."]
+[node name="Layout" type="VBoxContainer" parent="." unique_id=1653009082]
 layout_mode = 2
 theme_override_constants/separation = 12
 
-[node name="Title" type="Label" parent="Layout"]
+[node name="Title" type="Label" parent="Layout" unique_id=479324594]
 layout_mode = 2
 theme_type_variation = &"Title"
 text = "Settings"
 uppercase = true
 
-[node name="HSeparator" type="HSeparator" parent="Layout"]
+[node name="HSeparator" type="HSeparator" parent="Layout" unique_id=1599729858]
 layout_mode = 2
 
-[node name="Settings" parent="Layout" instance=ExtResource("3_settings")]
+[node name="Settings" parent="Layout" unique_id=164239440 instance=ExtResource("3_settings")]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="Progress" type="Label" parent="Layout"]
+[node name="Progress" type="Label" parent="Layout" unique_id=927477356]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Progress"
 
-[node name="ResetProgress" type="Button" parent="Layout"]
+[node name="ResetProgress" type="Button" parent="Layout" unique_id=735926220]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Reset progress"
 
-[node name="ResetHint" type="Label" parent="Layout"]
+[node name="ResetHint" type="Label" parent="Layout" unique_id=1099787575]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
@@ -51,74 +51,74 @@ theme_override_colors/font_color = Color(1, 1, 1, 0.55)
 text = "Only while you're alone. With others in your session, everyone keeps their progress."
 autowrap_mode = 3
 
-[node name="Wipe" type="VBoxContainer" parent="Layout"]
+[node name="Wipe" type="VBoxContainer" parent="Layout" unique_id=1682460066]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 12
 
-[node name="WipeWarning" type="Label" parent="Layout/Wipe"]
+[node name="WipeWarning" type="Label" parent="Layout/Wipe" unique_id=1845829932]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.4, 0.35, 1)
 autowrap_mode = 3
 
-[node name="Buttons" type="HBoxContainer" parent="Layout/Wipe"]
+[node name="Buttons" type="HBoxContainer" parent="Layout/Wipe" unique_id=1545358448]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="WipeConfirm" type="Button" parent="Layout/Wipe/Buttons"]
+[node name="WipeConfirm" type="Button" parent="Layout/Wipe/Buttons" unique_id=699376055]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.4, 0.35, 1)
 
-[node name="WipeCancel" type="Button" parent="Layout/Wipe/Buttons"]
+[node name="WipeCancel" type="Button" parent="Layout/Wipe/Buttons" unique_id=180895707]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Cancel"
 
-[node name="Sound" parent="Layout" instance=ExtResource("5_sound")]
+[node name="Sound" parent="Layout" unique_id=80417472 instance=ExtResource("5_sound")]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 
-[node name="Credits" parent="Layout" instance=ExtResource("4_credits")]
+[node name="Credits" parent="Layout" unique_id=1825543085 instance=ExtResource("4_credits")]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Spacer" type="Control" parent="Layout"]
+[node name="Spacer" type="Control" parent="Layout" unique_id=670776400]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Footer" type="HBoxContainer" parent="Layout"]
+[node name="Footer" type="HBoxContainer" parent="Layout" unique_id=1560200015]
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="ShowSound" type="Button" parent="Layout/Footer"]
+[node name="ShowSound" type="Button" parent="Layout/Footer" unique_id=241843854]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Sound"
 
-[node name="ShowCredits" type="Button" parent="Layout/Footer"]
+[node name="ShowCredits" type="Button" parent="Layout/Footer" unique_id=1343606236]
 unique_name_in_owner = true
-focus_neighbor_right = NodePath("../Close")
 layout_mode = 2
+focus_neighbor_right = NodePath("../Close")
 text = "Credits"
 
-[node name="Back" type="Button" parent="Layout/Footer"]
+[node name="Back" type="Button" parent="Layout/Footer" unique_id=1071902260]
 unique_name_in_owner = true
-focus_neighbor_right = NodePath("../Close")
 visible = false
 layout_mode = 2
+focus_neighbor_right = NodePath("../Close")
 text = "Back"
 
-[node name="FooterSpacer" type="Control" parent="Layout/Footer"]
+[node name="FooterSpacer" type="Control" parent="Layout/Footer" unique_id=19494181]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Close" type="Button" parent="Layout/Footer"]
+[node name="Close" type="Button" parent="Layout/Footer" unique_id=80012223]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Close"

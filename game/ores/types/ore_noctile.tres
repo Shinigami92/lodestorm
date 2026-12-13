@@ -6,15 +6,15 @@
 
 [resource]
 script = ExtResource("1_script")
-display_name = "Noctile"
 band = 2
 tier = 13
 ammo_yield = 2
 mine_rate = 0.7
 hardness = 4
+model = ExtResource("2_model")
+variants = Array[StringName]([&"Ore_noctile_a", &"Ore_noctile_b"])
+display_name = "Noctile"
 color = Color(0.7, 1, 0.85, 1)
 glow = 6
 dark_body = true
 icon = ExtResource("3_icon")
-model = ExtResource("2_model")
-variants = Array[StringName]([&"Ore_noctile_a", &"Ore_noctile_b"])

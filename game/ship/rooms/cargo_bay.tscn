@@ -1,41 +1,43 @@
 [gd_scene format=3 uid="uid://mvfidldmdr6j"]
 
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
-[ext_resource type="Script" uid="uid://drxy3f7k8buie" path="res://game/talks/talk_spot.gd" id="96_talk_spot"]
 [ext_resource type="Script" uid="uid://db7cvixuwi3wy" path="res://game/story/story_shown.gd" id="40_story_shown"]
 [ext_resource type="PackedScene" uid="uid://n746p13jywoe" path="res://game/mining/old_miner.tscn" id="41_old_miner"]
+[ext_resource type="Script" uid="uid://drxy3f7k8buie" path="res://game/talks/talk_spot.gd" id="96_talk_spot"]
 
-[node name="CargoBay" type="Node3D"]
+[node name="CargoBay" type="Node3D" unique_id=1486628646]
 
-[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." unique_id=1663256475 instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.1, -14.47)
 text = "Cargo bay"
 color = Color(1, 0.7, 0.22, 1)
 font_size = 56
 
-[node name="Guides" type="Node3D" parent="."]
+[node name="Guides" type="Node3D" parent="." unique_id=1776051971]
 
-[node name="ToLowerDeck" parent="Guides" instance=ExtResource("30_neon_sign")]
+[node name="ToLowerDeck" parent="Guides" unique_id=1212883254 instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.75, 2.7, -14.47)
-text = "Armory · Upgrades\nRange · Medical · Engine"
+text = "Armory · Upgrades
+Range · Medical · Engine"
 color = Color(1, 0.72, 0.3, 1)
 font_size = 32
 arrow = 1
 
-[node name="ToLift" parent="Guides" instance=ExtResource("30_neon_sign")]
+[node name="ToLift" parent="Guides" unique_id=1961947113 instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.15, 2.9, -14.47)
-text = "Lift\nMess · Cabins · Bridge"
+text = "Lift
+Mess · Cabins · Bridge"
 color = Color(1, 0.72, 0.3, 1)
 font_size = 36
 arrow = 3
 
-[node name="Furnaces" type="Marker3D" parent="."]
+[node name="Furnaces" type="Marker3D" parent="." unique_id=218214729]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.15, 0, 11.6)
 script = ExtResource("96_talk_spot")
 
-[node name="HollisMiner" type="Node3D" parent="."]
+[node name="HollisMiner" type="Node3D" parent="." unique_id=1220286656]
 transform = Transform3D(-0.766, 0, -0.643, 0, 1, 0, 0.643, 0, -0.766, 6.5, 0, 11)
 script = ExtResource("40_story_shown")
 flag = &"crew.miner_mechanic.joined"
 
-[node name="OldMiner" parent="HollisMiner" instance=ExtResource("41_old_miner")]
+[node name="OldMiner" parent="HollisMiner" unique_id=1693443315 instance=ExtResource("41_old_miner")]

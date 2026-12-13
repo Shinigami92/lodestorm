@@ -11,9 +11,9 @@ material = SubResource("StandardMaterial3D_slug")
 radius = 0.13
 height = 0.26
 
-[node name="Slug" type="Node3D"]
+[node name="Slug" type="Node3D" unique_id=2117626686]
 script = ExtResource("1_script")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=363162617]
 cast_shadow = 0
 mesh = SubResource("SphereMesh_slug")

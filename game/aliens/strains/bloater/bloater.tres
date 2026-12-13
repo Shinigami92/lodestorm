@@ -7,10 +7,9 @@
 
 [resource]
 script = ExtResource("1_script")
-scene = ExtResource("2_scene")
 display_name = "Bloater"
+scene = ExtResource("2_scene")
 tier = 4
-role = 1
 max_health = 70.0
 stagger_threshold = 40.0
 knockback = 0.4

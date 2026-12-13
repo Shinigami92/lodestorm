@@ -2,5 +2,5 @@
 
 [ext_resource type="Script" uid="uid://yuviqwby2m41" path="res://game/ship/neon_sign.gd" id="1_script"]
 
-[node name="NeonSign" type="Node3D"]
+[node name="NeonSign" type="Node3D" unique_id=1955632607]
 script = ExtResource("1_script")

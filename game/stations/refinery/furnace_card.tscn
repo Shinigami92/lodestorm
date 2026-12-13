@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://3cpi3icxde12" path="res://game/ui/item_cost.gd" id="3_cost"]
 [ext_resource type="Script" uid="uid://b425vy8ch1q3q" path="res://game/ui/badge_row.gd" id="badgerow_script"]
 
-[node name="FurnaceCard" type="PanelContainer"]
+[node name="FurnaceCard" type="PanelContainer" unique_id=286891863]
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
@@ -16,43 +16,43 @@ theme = ExtResource("2_theme")
 theme_type_variation = &"Card"
 script = ExtResource("1_script")
 
-[node name="Layout" type="VBoxContainer" parent="."]
+[node name="Layout" type="VBoxContainer" parent="." unique_id=314889827]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Head" type="HBoxContainer" parent="Layout"]
+[node name="Head" type="HBoxContainer" parent="Layout" unique_id=625158049]
 layout_mode = 2
 theme_override_constants/separation = 14
 
-[node name="Badge" type="CenterContainer" parent="Layout/Head"]
+[node name="Badge" type="CenterContainer" parent="Layout/Head" unique_id=78340694]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="Title" type="Label" parent="Layout/Head"]
+[node name="Title" type="Label" parent="Layout/Head" unique_id=1976530689]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
-theme_type_variation = &"CardTitle"
 size_flags_horizontal = 3
+theme_type_variation = &"CardTitle"
 autowrap_mode = 3
 
-[node name="Info" type="Label" parent="Layout"]
+[node name="Info" type="Label" parent="Layout" unique_id=1615885581]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardText"
 autowrap_mode = 3
 
-[node name="Picker" type="VBoxContainer" parent="Layout"]
+[node name="Picker" type="VBoxContainer" parent="Layout" unique_id=403694014]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Recipe" type="HBoxContainer" parent="Layout/Picker"]
+[node name="Recipe" type="HBoxContainer" parent="Layout/Picker" unique_id=142835301]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="RecipePrev" type="Button" parent="Layout/Picker/Recipe"]
+[node name="RecipePrev" type="Button" parent="Layout/Picker/Recipe" unique_id=724716836]
 unique_name_in_owner = true
 auto_translate_mode = 2
 custom_minimum_size = Vector2(48, 0)
@@ -60,16 +60,16 @@ layout_mode = 2
 focus_mode = 0
 text = "<"
 
-[node name="RecipeName" type="Label" parent="Layout/Picker/Recipe"]
+[node name="RecipeName" type="Label" parent="Layout/Picker/Recipe" unique_id=1374664430]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
-theme_type_variation = &"CardText"
 size_flags_horizontal = 3
+theme_type_variation = &"CardText"
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="RecipeNext" type="Button" parent="Layout/Picker/Recipe"]
+[node name="RecipeNext" type="Button" parent="Layout/Picker/Recipe" unique_id=1029847684]
 unique_name_in_owner = true
 auto_translate_mode = 2
 custom_minimum_size = Vector2(48, 0)
@@ -77,28 +77,28 @@ layout_mode = 2
 focus_mode = 0
 text = ">"
 
-[node name="Found" type="HFlowContainer" parent="Layout/Picker"]
-script = ExtResource("badgerow_script")
+[node name="Found" type="HFlowContainer" parent="Layout/Picker" unique_id=1543136388]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 4
 alignment = 1
+script = ExtResource("badgerow_script")
 
-[node name="BarsLabel" type="Label" parent="Layout/Picker"]
-theme_type_variation = &"CardText"
+[node name="BarsLabel" type="Label" parent="Layout/Picker" unique_id=2011222706]
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
+theme_type_variation = &"CardText"
 text = "Bars"
 horizontal_alignment = 1
 
-[node name="BarCount" type="HBoxContainer" parent="Layout/Picker"]
+[node name="BarCount" type="HBoxContainer" parent="Layout/Picker" unique_id=1089130115]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 6
 alignment = 1
 
-[node name="Bars" type="Label" parent="Layout/Picker/BarCount"]
+[node name="Bars" type="Label" parent="Layout/Picker/BarCount" unique_id=2037088149]
 unique_name_in_owner = true
 auto_translate_mode = 2
 custom_minimum_size = Vector2(80, 0)
@@ -106,19 +106,19 @@ layout_mode = 2
 size_flags_horizontal = 3
 horizontal_alignment = 1
 
-[node name="CostRow" type="HFlowContainer" parent="Layout/Picker"]
+[node name="CostRow" type="HFlowContainer" parent="Layout/Picker" unique_id=232198914]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 4
 
-[node name="CostLabel" type="Label" parent="Layout/Picker/CostRow"]
-theme_type_variation = &"CardText"
+[node name="CostLabel" type="Label" parent="Layout/Picker/CostRow" unique_id=33201317]
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
+theme_type_variation = &"CardText"
 text = "Cost / hold"
 
-[node name="Cost" type="HFlowContainer" parent="Layout/Picker/CostRow"]
+[node name="Cost" type="HFlowContainer" parent="Layout/Picker/CostRow" unique_id=1524900207]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -126,32 +126,32 @@ theme_override_constants/h_separation = 8
 theme_override_constants/v_separation = 4
 script = ExtResource("3_cost")
 
-[node name="Time" type="Label" parent="Layout"]
+[node name="Time" type="Label" parent="Layout" unique_id=737784667]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardText"
 
-[node name="Status" type="Label" parent="Layout"]
+[node name="Status" type="Label" parent="Layout" unique_id=4161848]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardStatus"
 autowrap_mode = 3
 
-[node name="Buttons" type="HFlowContainer" parent="Layout"]
+[node name="Buttons" type="HFlowContainer" parent="Layout" unique_id=480419351]
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 8
 alignment = 2
 
-[node name="Close" type="Button" parent="Layout/Buttons"]
+[node name="Close" type="Button" parent="Layout/Buttons" unique_id=1887484352]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0
 text = "Close"
 
-[node name="Action" type="Button" parent="Layout/Buttons"]
+[node name="Action" type="Button" parent="Layout/Buttons" unique_id=1012537411]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2

@@ -5,7 +5,6 @@
 
 [sub_resource type="Resource" id="Particles_frost_0"]
 script = ExtResource("2_particles")
-motion = 0
 amount = 1200
 color = Color(0.95, 0.97, 1, 0.85)
 size = Vector2(0.16, 0.26)
@@ -13,7 +12,7 @@ lifetime = 7.0
 speed = 1.6
 wind = 2.5
 reach = 26.0
-heights = Vector2(0.0, 16.0)
+heights = Vector2(0, 16)
 
 [sub_resource type="Resource" id="Particles_frost_1"]
 script = ExtResource("2_particles")
@@ -25,7 +24,7 @@ lifetime = 3.0
 speed = 3.0
 wind = 3.0
 stretch = 5.0
-heights = Vector2(0.0, 0.8)
+heights = Vector2(0, 0.8)
 
 [resource]
 script = ExtResource("1_weather")

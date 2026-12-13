@@ -8,10 +8,10 @@
 [ext_resource type="Script" uid="uid://dhdqw1mpkxnpa" path="res://game/weapons/weapon_part.gd" id="6_part"]
 [ext_resource type="Resource" uid="uid://6jcwy7swuwb7" path="res://game/weapons/types/jag/trigger.tres" id="9_trigger"]
 [ext_resource type="Resource" uid="uid://dvxa5tvq2ysmy" path="res://game/weapons/types/jag/slow.tres" id="10_slow"]
+[ext_resource type="Script" uid="uid://cg4q1jcoxlcav" path="res://game/items/item_type.gd" id="item_type"]
+[ext_resource type="Resource" uid="uid://dy44rixsn22xf" path="res://game/weapons/types/jag/mk_arc.tres" id="mk_arc"]
 [ext_resource type="Resource" uid="uid://0sk0xsg4c21w" path="res://game/weapons/types/jag/mk_damage.tres" id="mk_damage"]
 [ext_resource type="Resource" uid="uid://cqfvoxy77p1bq" path="res://game/weapons/types/jag/mk_rate.tres" id="mk_rate"]
-[ext_resource type="Resource" uid="uid://dy44rixsn22xf" path="res://game/weapons/types/jag/mk_arc.tres" id="mk_arc"]
-[ext_resource type="Script" uid="uid://cg4q1jcoxlcav" path="res://game/items/item_type.gd" id="item_type"]
 [ext_resource type="Resource" uid="uid://io1gj2n1doh" path="res://game/ores/types/ore_kyrite.tres" id="ore_kyrite"]
 [ext_resource type="Resource" uid="uid://bogktyyctiqjj" path="res://game/ores/types/ore_noctile.tres" id="ore_noctile"]
 
@@ -30,5 +30,6 @@ delivery = ExtResource("3_delivery")
 effects = Array[ExtResource("4_effect")]([ExtResource("5_damage"), ExtResource("10_slow")])
 parts = Array[ExtResource("6_part")]([ExtResource("mk_damage"), ExtResource("mk_rate"), ExtResource("mk_arc")])
 build_cost = Dictionary[ExtResource("item_type"), int]({
-ExtResource("ore_kyrite"): 360, ExtResource("ore_noctile"): 170
+ExtResource("ore_kyrite"): 360,
+ExtResource("ore_noctile"): 170
 })

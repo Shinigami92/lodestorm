@@ -8,23 +8,24 @@
 radius = 0.35
 height = 1.8
 
-[node name="Body" type="Node3D"]
+[node name="Body" type="Node3D" unique_id=39214714]
 script = ExtResource("1_script")
 
-[node name="Model" parent="." instance=ExtResource("2_model")]
+[node name="Model" parent="." unique_id=1567418098 instance=ExtResource("2_model")]
 
-[node name="Animator" type="AnimationTree" parent="."]
+[node name="Animator" type="AnimationTree" parent="." unique_id=1731472581]
 script = ExtResource("3_animator")
 
-[node name="Collision" type="StaticBody3D" parent="."]
+[node name="Collision" type="StaticBody3D" parent="." unique_id=1169968326]
 
-[node name="Shape" type="CollisionShape3D" parent="Collision"]
+[node name="Shape" type="CollisionShape3D" parent="Collision" unique_id=2120854013]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("CapsuleShape3D_body")
 
-[node name="NamePlate" type="Label3D" parent="."]
-layers = 8
+[node name="NamePlate" type="Label3D" parent="." unique_id=1061949732]
+auto_translate_mode = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0)
+layers = 8
 pixel_size = 0.006
 billboard = 1
 modulate = Color(0.75, 0.92, 1, 1)
@@ -32,4 +33,3 @@ outline_modulate = Color(0, 0, 0, 0.85)
 text = "Name · Role"
 font_size = 64
 outline_size = 16
-auto_translate_mode = 2

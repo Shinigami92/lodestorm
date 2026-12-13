@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bslm6h3x5wy76" path="res://game/stations/quest_board/quest_board_card.gd" id="1_script"]
 [ext_resource type="Theme" uid="uid://jh0kgjpj5o31" path="res://assets/ui/terminal_theme.tres" id="2_theme"]
 
-[node name="QuestBoardCard" type="PanelContainer"]
+[node name="QuestBoardCard" type="PanelContainer" unique_id=588525944]
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
@@ -14,64 +14,64 @@ theme = ExtResource("2_theme")
 theme_type_variation = &"Card"
 script = ExtResource("1_script")
 
-[node name="Layout" type="VBoxContainer" parent="."]
+[node name="Layout" type="VBoxContainer" parent="." unique_id=1061062624]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Title" type="Label" parent="Layout"]
+[node name="Title" type="Label" parent="Layout" unique_id=171570560]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardTitle"
 autowrap_mode = 3
 
-[node name="Note" type="Label" parent="Layout"]
+[node name="Note" type="Label" parent="Layout" unique_id=935057661]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardNote"
 autowrap_mode = 3
 
-[node name="Where" type="Label" parent="Layout"]
+[node name="Where" type="Label" parent="Layout" unique_id=661937246]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardStatus"
 autowrap_mode = 3
 
-[node name="Lines" type="Label" parent="Layout"]
+[node name="Lines" type="Label" parent="Layout" unique_id=2129879120]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardText"
 autowrap_mode = 3
 
-[node name="Status" type="Label" parent="Layout"]
+[node name="Status" type="Label" parent="Layout" unique_id=1182212630]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardText"
 autowrap_mode = 3
 
-[node name="Buttons" type="HFlowContainer" parent="Layout"]
+[node name="Buttons" type="HFlowContainer" parent="Layout" unique_id=533594614]
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 8
 
-[node name="Action" type="Button" parent="Layout/Buttons"]
+[node name="Action" type="Button" parent="Layout/Buttons" unique_id=1800689332]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0
 text = "Track"
 
-[node name="Course" type="Button" parent="Layout/Buttons"]
+[node name="Course" type="Button" parent="Layout/Buttons" unique_id=1289641705]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0
 text = "Set as destination"
 
-[node name="Close" type="Button" parent="Layout/Buttons"]
+[node name="Close" type="Button" parent="Layout/Buttons" unique_id=191618192]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0

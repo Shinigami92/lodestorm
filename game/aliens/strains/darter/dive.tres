@@ -5,18 +5,15 @@
 
 [resource]
 script = ExtResource("1_script")
-damage = 10.0
-cooldown = 3.5
-wind_up = 0.6
-recovery = 1.0
-against_miners = false
 min_range = 3.5
 max_range = 9.0
 charge_speed = 14.0
-overshoot = 3.0
 max_length = 13.0
 width = 1.0
 daze = 0.0
 max_height_difference = 5.0
-sting_height = 1.8
+cooldown = 3.5
+wind_up = 0.6
+recovery = 1.0
+against_miners = false
 wind_up_sound = ExtResource("2_windup_dive")

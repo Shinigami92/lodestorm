@@ -33,41 +33,41 @@ albedo_color = Color(1, 0.75, 0.3, 1)
 material = SubResource("StandardMaterial3D_highlight")
 size = Vector3(5.4, 0.02, 0.6)
 
-[node name="QuestBoard" type="Node3D" node_paths=PackedStringArray("view_focus")]
+[node name="QuestBoard" type="Node3D" unique_id=1779207137 node_paths=PackedStringArray("view_focus")]
 script = ExtResource("1_script")
 view_height = 5.8
 view_focus = NodePath("Focus")
 
-[node name="Backing" type="MeshInstance3D" parent="."]
+[node name="Backing" type="MeshInstance3D" parent="." unique_id=596724749]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.05, 0.04)
 mesh = SubResource("BoxMesh_backing")
 
-[node name="Rim" type="MeshInstance3D" parent="."]
+[node name="Rim" type="MeshInstance3D" parent="." unique_id=877618617]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.47, 0.1)
 mesh = SubResource("BoxMesh_rim")
 
-[node name="Screen" parent="." instance=ExtResource("2_panel")]
+[node name="Screen" parent="." unique_id=53008721 instance=ExtResource("2_panel")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.05, 0.09)
+menu = ExtResource("3_screen")
 size = Vector2(5.2, 2.6)
 pixels_per_meter = 250.0
-menu = ExtResource("3_screen")
 
-[node name="Focus" type="Marker3D" parent="."]
+[node name="Focus" type="Marker3D" parent="." unique_id=999631776]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45, 1.95, 0.3)
 
-[node name="Use" type="Node3D" parent="."]
+[node name="Use" type="Node3D" parent="." unique_id=1380569416]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.3)
 script = ExtResource("5_use")
 interact_range = 1.2
 footprint = Vector2(5.4, 0.6)
 
-[node name="Highlight" type="MeshInstance3D" parent="Use"]
+[node name="Highlight" type="MeshInstance3D" parent="Use" unique_id=225510343]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
 visible = false
 mesh = SubResource("BoxMesh_highlight")
 
-[node name="Card" parent="." instance=ExtResource("2_panel")]
+[node name="Card" parent="." unique_id=1464375895 instance=ExtResource("2_panel")]
+menu = ExtResource("4_card")
 size = Vector2(2.6, 3.6)
 pixels_per_meter = 250.0
 transparent = true
-menu = ExtResource("4_card")

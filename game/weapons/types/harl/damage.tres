@@ -4,6 +4,3 @@
 
 [resource]
 script = ExtResource("1_script")
-damage = 10
-stagger = 7
-push = 0.5

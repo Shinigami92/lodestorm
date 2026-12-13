@@ -5,10 +5,10 @@
 
 [resource]
 script = ExtResource("1_script")
+mouth = Vector3(0, 0.85, -0.65)
 damage = 8.0
 reach = 14.0
 cooldown = 3.5
 wind_up = 0.6
 recovery = 0.5
-mouth = Vector3(0, 0.85, -0.65)
 wind_up_sound = ExtResource("2_windup_spit")

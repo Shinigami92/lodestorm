@@ -2,5 +2,5 @@
 
 [ext_resource type="Script" uid="uid://3ahrwsapfcq6" path="res://game/ship/ship_door.gd" id="1_script"]
 
-[node name="ShipDoor" type="Node3D"]
+[node name="ShipDoor" type="Node3D" unique_id=924959280]
 script = ExtResource("1_script")

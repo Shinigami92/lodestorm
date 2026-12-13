@@ -7,25 +7,22 @@
 [sub_resource type="SphereShape3D" id="Shape_body"]
 radius = 0.45
 
-[node name="Alien" type="CharacterBody3D"]
+[node name="Alien" type="CharacterBody3D" unique_id=832511462]
 collision_mask = 0
 script = ExtResource("1_script")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0, 0)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1088153064]
 shape = SubResource("Shape_body")
 
-[node name="Body" type="Node3D" parent="."]
+[node name="Body" type="Node3D" parent="." unique_id=594693434]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
 
-[node name="Model" parent="Body" instance=ExtResource("3_model")]
+[node name="Model" parent="Body" unique_id=1203452290 instance=ExtResource("3_model")]
 
-[node name="Animator" type="AnimationTree" parent="."]
+[node name="Animator" type="AnimationTree" parent="." unique_id=139201846]
 script = ExtResource("4_animator")
 
-[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
-path_desired_distance = 1.0
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=562422439]
 path_search_max_polygons = 0
-radius = 0.5
 neighbor_distance = 6.0
 time_horizon_agents = 0.5

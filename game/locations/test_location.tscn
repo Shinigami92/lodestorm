@@ -23,11 +23,11 @@ size = Vector3(1, 4, 52)
 [sub_resource type="BoxShape3D" id="BoxShape3D_bounds_z"]
 size = Vector3(168, 4, 1)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rock"]
-albedo_color = Color(0.3, 0.28, 0.27, 1)
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_rock_large"]
 size = Vector3(3, 2, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rock"]
+albedo_color = Color(0.3, 0.28, 0.27, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_rock_large"]
 material = SubResource("StandardMaterial3D_rock")
@@ -45,107 +45,107 @@ geometry_parsed_geometry_type = 1
 cell_size = 0.5
 agent_radius = 1.0
 
-[node name="TestLocation" type="Node3D"]
+[node name="TestLocation" type="Node3D" unique_id=1503924804]
 
-[node name="Ground" type="StaticBody3D" parent="."]
+[node name="Ground" type="StaticBody3D" parent="." unique_id=207811216]
 transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, -26.87, -0.5, 26.87)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=796003418]
 shape = SubResource("BoxShape3D_ground")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=1902531736]
 mesh = SubResource("BoxMesh_ground")
 
-[node name="Bounds" type="StaticBody3D" parent="."]
+[node name="Bounds" type="StaticBody3D" parent="." unique_id=1647189183]
 transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
 
-[node name="East" type="CollisionShape3D" parent="Bounds"]
+[node name="East" type="CollisionShape3D" parent="Bounds" unique_id=2018089725]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.5, 2, 0)
 shape = SubResource("BoxShape3D_bounds_x")
 
-[node name="West" type="CollisionShape3D" parent="Bounds"]
+[node name="West" type="CollisionShape3D" parent="Bounds" unique_id=592442977]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -121.5, 2, 0)
 shape = SubResource("BoxShape3D_bounds_x")
 
-[node name="South" type="CollisionShape3D" parent="Bounds"]
+[node name="South" type="CollisionShape3D" parent="Bounds" unique_id=1688760437]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 2, 25.5)
 shape = SubResource("BoxShape3D_bounds_z")
 
-[node name="North" type="CollisionShape3D" parent="Bounds"]
+[node name="North" type="CollisionShape3D" parent="Bounds" unique_id=2045791951]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 2, -25.5)
 shape = SubResource("BoxShape3D_bounds_z")
 
-[node name="Rocks" type="Node3D" parent="."]
+[node name="Rocks" type="Node3D" parent="." unique_id=1337988583]
 
-[node name="RockA" type="StaticBody3D" parent="Rocks"]
+[node name="RockA" type="StaticBody3D" parent="Rocks" unique_id=627100471]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.243, 1, -9.899)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/RockA"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/RockA" unique_id=1073654577]
 shape = SubResource("BoxShape3D_rock_large")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Rocks/RockA"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Rocks/RockA" unique_id=226448919]
 mesh = SubResource("BoxMesh_rock_large")
 
-[node name="RockB" type="StaticBody3D" parent="Rocks"]
+[node name="RockB" type="StaticBody3D" parent="Rocks" unique_id=1269201150]
 transform = Transform3D(0.866025, 0, 0.5, 0, 1, 0, -0.5, 0, 0.866025, 12.728, 1, -7.071)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/RockB"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/RockB" unique_id=80149877]
 shape = SubResource("BoxShape3D_rock_large")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Rocks/RockB"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Rocks/RockB" unique_id=1490008741]
 mesh = SubResource("BoxMesh_rock_large")
 
-[node name="RockC" type="StaticBody3D" parent="Rocks"]
+[node name="RockC" type="StaticBody3D" parent="Rocks" unique_id=346802670]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.435, 0.5, -24.749)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/RockC"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/RockC" unique_id=392643768]
 shape = SubResource("BoxShape3D_rock_small")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Rocks/RockC"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Rocks/RockC" unique_id=24914957]
 mesh = SubResource("BoxMesh_rock_small")
 
-[node name="RockD" type="StaticBody3D" parent="Rocks"]
+[node name="RockD" type="StaticBody3D" parent="Rocks" unique_id=1061449654]
 transform = Transform3D(0.707107, 0, -0.707107, 0, 1, 0, 0.707107, 0, 0.707107, 31.113, 0.5, -14.142)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/RockD"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Rocks/RockD" unique_id=1210346809]
 shape = SubResource("BoxShape3D_rock_small")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Rocks/RockD"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Rocks/RockD" unique_id=710331102]
 mesh = SubResource("BoxMesh_rock_small")
 
-[node name="OreNodes" type="Node3D" parent="."]
+[node name="OreNodes" type="Node3D" parent="." unique_id=24278150]
 
-[node name="KyriteA" parent="OreNodes" instance=ExtResource("1_ore_node")]
+[node name="KyriteA" parent="OreNodes" unique_id=9040604 instance=ExtResource("1_ore_node")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.828, 0, 2.828)
 ore_type = ExtResource("2_ore_kyrite")
 
-[node name="KyriteB" parent="OreNodes" instance=ExtResource("1_ore_node")]
+[node name="KyriteB" parent="OreNodes" unique_id=2030066069 instance=ExtResource("1_ore_node")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.92, 0, -9.192)
 ore_type = ExtResource("2_ore_kyrite")
 
-[node name="OlvaneA" parent="OreNodes" instance=ExtResource("1_ore_node")]
+[node name="OlvaneA" parent="OreNodes" unique_id=1183426302 instance=ExtResource("1_ore_node")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.182, 0, -8.132)
 ore_type = ExtResource("3_ore_olvane")
 
-[node name="OlvaneB" parent="OreNodes" instance=ExtResource("1_ore_node")]
+[node name="OlvaneB" parent="OreNodes" unique_id=1306434560 instance=ExtResource("1_ore_node")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.828, 0, -22.627)
 ore_type = ExtResource("3_ore_olvane")
 
-[node name="Vyrel" parent="OreNodes" instance=ExtResource("1_ore_node")]
+[node name="Vyrel" parent="OreNodes" unique_id=463981743 instance=ExtResource("1_ore_node")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.456, 0, -28.284)
 ore_type = ExtResource("4_ore_vyrel")
 
-[node name="AlienNests" type="Node3D" parent="."]
+[node name="AlienNests" type="Node3D" parent="." unique_id=2022932422]
 
-[node name="North" parent="AlienNests" instance=ExtResource("5_alien_nest")]
+[node name="North" parent="AlienNests" unique_id=1940795992 instance=ExtResource("5_alien_nest")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.536, 0, -30.406)
 
-[node name="South" parent="AlienNests" instance=ExtResource("5_alien_nest")]
+[node name="South" parent="AlienNests" unique_id=1200736959 instance=ExtResource("5_alien_nest")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.82, 0, -4.95)
 
-[node name="East" parent="AlienNests" instance=ExtResource("5_alien_nest")]
+[node name="East" parent="AlienNests" unique_id=2003457372 instance=ExtResource("5_alien_nest")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.213, 0, -35.355)
 
-[node name="Navigation" type="NavigationRegion3D" parent="."]
+[node name="Navigation" type="NavigationRegion3D" parent="." unique_id=1959793720]
 navigation_mesh = SubResource("NavigationMesh_location")
 script = ExtResource("6_navigation")

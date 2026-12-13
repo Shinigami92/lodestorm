@@ -6,12 +6,9 @@
 
 [resource]
 script = ExtResource("1_script")
+strain = ExtResource("2_swarmer")
 cooldown = 20.0
 wind_up = 1.0
 recovery = 0.5
 against_miners = false
-strain = ExtResource("2_swarmer")
-count = 3
-max_range = 20.0
-spread = 3.5
 wind_up_sound = ExtResource("3_windup_shed")

@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="WeaponType" format=3 uid="uid://bcy70upxk1eyk"]
 
 [ext_resource type="Script" uid="uid://wudjx3g6hsbf" path="res://game/weapons/weapon_type.gd" id="1_script"]
+[ext_resource type="Script" uid="uid://cg4q1jcoxlcav" path="res://game/items/item_type.gd" id="2_fdsvo"]
 [ext_resource type="PackedScene" uid="uid://cykcrssakcta5" path="res://game/weapons/types/harl/harl.tscn" id="2_scene"]
 [ext_resource type="Resource" uid="uid://11x2oq46b07q" path="res://game/weapons/types/harl/delivery.tres" id="3_delivery"]
 [ext_resource type="Script" uid="uid://0l72pws3tgha" path="res://game/weapons/effects/weapon_effect.gd" id="4_effect"]
@@ -19,7 +20,6 @@ class_word = "Assault rifle"
 description = "Rapid shots that reach far."
 scene = ExtResource("2_scene")
 attack_rate = 8
-draw_time = 0.3
 feed = ExtResource("8_feed")
 delivery = ExtResource("3_delivery")
 effects = Array[ExtResource("4_effect")]([ExtResource("5_damage")])

@@ -12,13 +12,20 @@ albedo_color = Color(0.17, 0.175, 0.185, 1)
 metallic = 0.2
 roughness = 0.6
 
+[sub_resource type="CylinderMesh" id="CylinderMesh_plate"]
+material = SubResource("StandardMaterial3D_body")
+top_radius = 0.6
+bottom_radius = 0.65
+height = 0.05
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_glow"]
 shading_mode = 0
 albedo_color = Color(0.3, 0.85, 1, 1)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
-shading_mode = 0
-albedo_color = Color(1, 0.75, 0.3, 1)
+[sub_resource type="TorusMesh" id="TorusMesh_ring"]
+material = SubResource("StandardMaterial3D_glow")
+inner_radius = 0.58
+outer_radius = 0.62
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_post"]
 size = Vector3(0.14, 2.4, 0.14)
@@ -27,101 +34,94 @@ size = Vector3(0.14, 2.4, 0.14)
 material = SubResource("StandardMaterial3D_body")
 size = Vector3(0.14, 2.4, 0.14)
 
-[sub_resource type="BoxMesh" id="BoxMesh_beam"]
-material = SubResource("StandardMaterial3D_body")
-size = Vector3(1.5, 0.14, 0.14)
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_plate"]
-material = SubResource("StandardMaterial3D_body")
-top_radius = 0.6
-bottom_radius = 0.65
-height = 0.05
-
 [sub_resource type="BoxMesh" id="BoxMesh_strip"]
 material = SubResource("StandardMaterial3D_glow")
 size = Vector3(0.02, 2.2, 0.02)
 
-[sub_resource type="TorusMesh" id="TorusMesh_ring"]
-material = SubResource("StandardMaterial3D_glow")
-inner_radius = 0.58
-outer_radius = 0.62
+[sub_resource type="BoxMesh" id="BoxMesh_beam"]
+material = SubResource("StandardMaterial3D_body")
+size = Vector3(1.5, 0.14, 0.14)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_highlight"]
+shading_mode = 0
+albedo_color = Color(1, 0.75, 0.3, 1)
 
 [sub_resource type="TorusMesh" id="TorusMesh_highlight"]
 material = SubResource("StandardMaterial3D_highlight")
 inner_radius = 0.66
 outer_radius = 0.72
 
-[node name="ArmorStation" type="Node3D" node_paths=PackedStringArray("view_focus")]
+[node name="ArmorStation" type="Node3D" unique_id=880017240 node_paths=PackedStringArray("view_focus")]
 script = ExtResource("1_script")
 view_height = 2.6
 view_focus = NodePath("Focus")
 
-[node name="Plate" type="MeshInstance3D" parent="."]
+[node name="Plate" type="MeshInstance3D" parent="." unique_id=707578984]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.025, 0)
 mesh = SubResource("CylinderMesh_plate")
 
-[node name="Ring" type="MeshInstance3D" parent="."]
-layers = 4
+[node name="Ring" type="MeshInstance3D" parent="." unique_id=1047758312]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+layers = 4
 mesh = SubResource("TorusMesh_ring")
 
-[node name="PostLeft" type="StaticBody3D" parent="."]
+[node name="PostLeft" type="StaticBody3D" parent="." unique_id=262996447]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 1.2, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PostLeft"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PostLeft" unique_id=718306798]
 shape = SubResource("BoxShape3D_post")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="PostLeft"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="PostLeft" unique_id=1861895846]
 mesh = SubResource("BoxMesh_post")
 
-[node name="Strip" type="MeshInstance3D" parent="PostLeft"]
+[node name="Strip" type="MeshInstance3D" parent="PostLeft" unique_id=1416014945]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.07, 0, 0.07)
 mesh = SubResource("BoxMesh_strip")
 
-[node name="PostRight" type="StaticBody3D" parent="."]
+[node name="PostRight" type="StaticBody3D" parent="." unique_id=188266280]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 1.2, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PostRight"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PostRight" unique_id=521566855]
 shape = SubResource("BoxShape3D_post")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="PostRight"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="PostRight" unique_id=11643612]
 mesh = SubResource("BoxMesh_post")
 
-[node name="Strip" type="MeshInstance3D" parent="PostRight"]
+[node name="Strip" type="MeshInstance3D" parent="PostRight" unique_id=298435585]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07, 0, 0.07)
 mesh = SubResource("BoxMesh_strip")
 
-[node name="Beam" type="MeshInstance3D" parent="."]
+[node name="Beam" type="MeshInstance3D" parent="." unique_id=1528609898]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.43, 0)
 mesh = SubResource("BoxMesh_beam")
 
-[node name="Light" type="OmniLight3D" parent="."]
+[node name="Light" type="OmniLight3D" parent="." unique_id=134926366]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0.5)
 light_color = Color(0.3, 0.85, 1, 1)
 light_energy = 0.6
 omni_range = 3.0
 
-[node name="Suit" type="Node3D" parent="."]
+[node name="Suit" type="Node3D" parent="." unique_id=372351483]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
 script = ExtResource("5_part")
 item = ExtResource("6_armor")
 pick_radius = 0.45
 card_offset = Vector2(1.05, 0.25)
 
-[node name="Focus" type="Marker3D" parent="."]
-position = Vector3(0.5, 1.2, 0)
+[node name="Focus" type="Marker3D" parent="." unique_id=267456107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.2, 0)
 
-[node name="Use" type="Node3D" parent="."]
+[node name="Use" type="Node3D" parent="." unique_id=2023158446]
 script = ExtResource("4_use")
 interact_range = 2.0
 
-[node name="Highlight" type="MeshInstance3D" parent="Use"]
+[node name="Highlight" type="MeshInstance3D" parent="Use" unique_id=194187328]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
 visible = false
 mesh = SubResource("TorusMesh_highlight")
 
-[node name="Card" parent="." instance=ExtResource("2_panel")]
+[node name="Card" parent="." unique_id=1593576138 instance=ExtResource("2_panel")]
+menu = ExtResource("3_card")
 size = Vector2(1, 1.2)
 pixels_per_meter = 500.0
 transparent = true
-menu = ExtResource("3_card")

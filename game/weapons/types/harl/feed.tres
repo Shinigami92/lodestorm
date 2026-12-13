@@ -6,6 +6,5 @@
 
 [resource]
 script = ExtResource("1_script")
-
 reload_sound = ExtResource("2_reload_start")
 load_sound = ExtResource("3_load")

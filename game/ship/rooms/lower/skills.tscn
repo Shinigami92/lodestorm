@@ -1,33 +1,33 @@
 [gd_scene format=3 uid="uid://4sxy5ln6r01"]
 
 [ext_resource type="PackedScene" uid="uid://q60mjf3tw6d4" path="res://game/stations/skill_graph/skill_graph.tscn" id="20_skill_graph"]
-[ext_resource type="StandardMaterial3D" uid="uid://d0bdki1n4b0el" path="res://game/ship/materials/prop.tres" id="mat_prop"]
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
-
-[sub_resource type="BoxMesh" id="BoxMesh_prop"]
-material = ExtResource("mat_prop")
+[ext_resource type="Material" uid="uid://d0bdki1n4b0el" path="res://game/ship/materials/prop.tres" id="mat_prop"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_4x1_1x0_8"]
 size = Vector3(4, 1.1, 0.8)
 
-[node name="Skills" type="Node3D"]
+[sub_resource type="BoxMesh" id="BoxMesh_prop"]
+material = ExtResource("mat_prop")
 
-[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
+[node name="Skills" type="Node3D" unique_id=706586444]
+
+[node name="Sign" parent="." unique_id=1646930754 instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 1.75, -5.72)
 text = "Skills"
 color = Color(0.72, 0.5, 1, 1)
 font_size = 56
 anchor = 1
 
-[node name="Counter" type="StaticBody3D" parent="."]
+[node name="Counter" type="StaticBody3D" parent="." unique_id=1098944963]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 3)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Counter"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Counter" unique_id=670930076]
 shape = SubResource("BoxShape3D_n_4x1_1x0_8")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Counter"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Counter" unique_id=1525960087]
 transform = Transform3D(4, 0, 0, 0, 1.1, 0, 0, 0, 0.8, 0, 0, 0)
 mesh = SubResource("BoxMesh_prop")
 
-[node name="SkillGraph" parent="." instance=ExtResource("20_skill_graph")]
+[node name="SkillGraph" parent="." unique_id=421524409 instance=ExtResource("20_skill_graph")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4, 0, 1.2)

@@ -7,10 +7,9 @@
 
 [resource]
 script = ExtResource("1_script")
-scene = ExtResource("2_scene")
 display_name = "Skimmer"
+scene = ExtResource("2_scene")
 tier = 6
-role = 1
 max_health = 45.0
 stagger_threshold = 20.0
 knockback = 0.8
@@ -19,8 +18,8 @@ acceleration = 14.0
 turn_speed = 5.0
 detection_range = 26.0
 chase_range = 30.0
-keep_away = 10.0
 circles = true
+keep_away = 10.0
 flight_height = 5.0
 dive_height = 5.0
 voice_pitch = 1.2

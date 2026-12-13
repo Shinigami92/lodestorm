@@ -2,6 +2,6 @@
 
 [ext_resource type="PackedScene" uid="uid://cp54m6h3nbbao" path="res://assets/quests/blueprint_fragment/blueprint_fragment.glb" id="1_model"]
 
-[node name="BlueprintFragment" type="Node3D"]
+[node name="BlueprintFragment" type="Node3D" unique_id=445956727]
 
-[node name="Model" parent="." instance=ExtResource("1_model")]
+[node name="Model" parent="." unique_id=1335152840 instance=ExtResource("1_model")]

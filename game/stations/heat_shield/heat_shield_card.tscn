@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://d2231d72lsoty" path="res://game/stations/heat_shield/heat_shield_card.gd" id="1_script"]
 [ext_resource type="Theme" uid="uid://jh0kgjpj5o31" path="res://assets/ui/terminal_theme.tres" id="2_theme"]
 
-[node name="HeatShieldCard" type="PanelContainer"]
+[node name="HeatShieldCard" type="PanelContainer" unique_id=1748572544]
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
@@ -14,82 +14,82 @@ theme = ExtResource("2_theme")
 theme_type_variation = &"Card"
 script = ExtResource("1_script")
 
-[node name="Layout" type="VBoxContainer" parent="."]
+[node name="Layout" type="VBoxContainer" parent="." unique_id=1615451133]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="Title" type="Label" parent="Layout"]
+[node name="Title" type="Label" parent="Layout" unique_id=993263385]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardTitle"
 autowrap_mode = 3
 
-[node name="Opens" type="Label" parent="Layout"]
+[node name="Opens" type="Label" parent="Layout" unique_id=304325651]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardNote"
 autowrap_mode = 3
 
-[node name="State" type="Label" parent="Layout"]
+[node name="State" type="Label" parent="Layout" unique_id=2136600552]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 autowrap_mode = 3
 
-[node name="CostGrid" type="GridContainer" parent="Layout"]
+[node name="CostGrid" type="GridContainer" parent="Layout" unique_id=750399331]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/h_separation = 16
 theme_override_constants/v_separation = 4
 columns = 3
 
-[node name="Ore" type="Control" parent="Layout/CostGrid" groups=["cost_header"]]
+[node name="Ore" type="Control" parent="Layout/CostGrid" unique_id=1645112078 groups=["cost_header"]]
 layout_mode = 2
 
-[node name="Paid" type="Label" parent="Layout/CostGrid" groups=["cost_header"]]
-theme_type_variation = &"CardText"
+[node name="Paid" type="Label" parent="Layout/CostGrid" unique_id=253756542 groups=["cost_header"]]
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
 size_flags_horizontal = 3
+theme_type_variation = &"CardText"
 text = "Paid"
 horizontal_alignment = 2
 
-[node name="Hold" type="Label" parent="Layout/CostGrid" groups=["cost_header"]]
-theme_type_variation = &"CardText"
+[node name="Hold" type="Label" parent="Layout/CostGrid" unique_id=1101357973 groups=["cost_header"]]
 modulate = Color(1, 1, 1, 0.75)
 layout_mode = 2
 size_flags_horizontal = 3
+theme_type_variation = &"CardText"
 text = "Hold"
 horizontal_alignment = 2
 
-[node name="Status" type="Label" parent="Layout"]
+[node name="Status" type="Label" parent="Layout" unique_id=939798966]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardStatus"
 autowrap_mode = 3
 
-[node name="Buttons" type="HFlowContainer" parent="Layout"]
+[node name="Buttons" type="HFlowContainer" parent="Layout" unique_id=279493773]
 layout_mode = 2
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 8
 alignment = 2
 
-[node name="Close" type="Button" parent="Layout/Buttons"]
+[node name="Close" type="Button" parent="Layout/Buttons" unique_id=73086884]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0
 text = "Close"
 
-[node name="Pay" type="Button" parent="Layout/Buttons"]
+[node name="Pay" type="Button" parent="Layout/Buttons" unique_id=482179141]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 focus_mode = 0
 
-[node name="Project" type="Button" parent="Layout/Buttons"]
+[node name="Project" type="Button" parent="Layout/Buttons" unique_id=710896738]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2

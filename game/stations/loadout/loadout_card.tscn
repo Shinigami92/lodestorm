@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://vduou1vshamy" path="res://game/stations/loadout/loadout_card.gd" id="1_script"]
 [ext_resource type="Theme" uid="uid://jh0kgjpj5o31" path="res://assets/ui/terminal_theme.tres" id="2_theme"]
 
-[node name="LoadoutCard" type="PanelContainer"]
+[node name="LoadoutCard" type="PanelContainer" unique_id=533502620]
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
@@ -14,60 +14,60 @@ theme = ExtResource("2_theme")
 theme_type_variation = &"Card"
 script = ExtResource("1_script")
 
-[node name="Layout" type="VBoxContainer" parent="."]
+[node name="Layout" type="VBoxContainer" parent="." unique_id=83129659]
 layout_mode = 2
 theme_override_constants/separation = 4
 
-[node name="Header" type="HBoxContainer" parent="Layout"]
+[node name="Header" type="HBoxContainer" parent="Layout" unique_id=2090511013]
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="Title" type="Label" parent="Layout/Header"]
+[node name="Title" type="Label" parent="Layout/Header" unique_id=564293712]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
-theme_type_variation = &"CardTitle"
 size_flags_horizontal = 3
+theme_type_variation = &"CardTitle"
 autowrap_mode = 3
 
-[node name="Kind" type="Label" parent="Layout/Header"]
+[node name="Kind" type="Label" parent="Layout/Header" unique_id=739407357]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 size_flags_vertical = 1
 
-[node name="Description" type="Label" parent="Layout"]
+[node name="Description" type="Label" parent="Layout" unique_id=1342859246]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardNote"
 autowrap_mode = 3
 
-[node name="Levels" type="GridContainer" parent="Layout"]
+[node name="Levels" type="GridContainer" parent="Layout" unique_id=637169021]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/h_separation = 16
 theme_override_constants/v_separation = 0
 columns = 2
 
-[node name="Status" type="Label" parent="Layout"]
+[node name="Status" type="Label" parent="Layout" unique_id=1927968768]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"CardStatus"
 autowrap_mode = 3
 
-[node name="Buttons" type="HFlowContainer" parent="Layout"]
+[node name="Buttons" type="HFlowContainer" parent="Layout" unique_id=466777875]
 layout_mode = 2
 theme_override_constants/h_separation = 24
 theme_override_constants/v_separation = 8
 
-[node name="Slots" type="HBoxContainer" parent="Layout/Buttons"]
+[node name="Slots" type="HBoxContainer" parent="Layout/Buttons" unique_id=1629165485]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 12
 
-[node name="Close" type="Button" parent="Layout/Buttons"]
+[node name="Close" type="Button" parent="Layout/Buttons" unique_id=1627071282]
 unique_name_in_owner = true
 layout_mode = 2
 focus_mode = 0

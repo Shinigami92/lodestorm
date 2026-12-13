@@ -8,15 +8,13 @@
 
 [resource]
 script = ExtResource("1_script")
-ore_per_round = 0.06
+heat_per_round = 0.0125
+cool_rate = 0.35
+overheat_sound = ExtResource("4_overheat")
+vent_sound = ExtResource("5_vent")
 magazine = 100
 reload_time = 2.0
 sweet_spot_start = 0.5
-heat_per_round = 0.0125
-cool_delay = 0.5
-cool_rate = 0.35
-vent_time = 2.0
 reload_sound = ExtResource("2_reload_start")
 load_sound = ExtResource("3_load")
-overheat_sound = ExtResource("4_overheat")
-vent_sound = ExtResource("5_vent")
+ore_per_round = 0.06

@@ -7,7 +7,6 @@
 
 [resource]
 script = ExtResource("1_script")
-
 block_sound = ExtResource("2_block_sound")
 heavy_sound = ExtResource("3_heavy_sound")
 hum_sound = ExtResource("4_hum_sound")

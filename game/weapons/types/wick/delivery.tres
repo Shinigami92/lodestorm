@@ -8,6 +8,8 @@
 
 [resource]
 script = ExtResource("1_script")
+arm_sound = ExtResource("4_sound")
+trip_sound = ExtResource("5_sound")
 reach = 6.0
 stick_reach = 4.0
 speed = 8.0
@@ -15,11 +17,5 @@ min_flight_time = 0.35
 arc_per_meter = 0.3
 min_arc = 0.6
 blast_radius = 3.0
-charges = 3
-trigger_radius = 2.5
-arm_time = 1.0
-trip_time = 0.35
 shot_scene = ExtResource("2_shot")
 blast_sound = ExtResource("3_sound")
-arm_sound = ExtResource("4_sound")
-trip_sound = ExtResource("5_sound")

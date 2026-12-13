@@ -10,7 +10,7 @@ geometry_parsed_geometry_type = 1
 cell_size = 0.5
 agent_radius = 1.0
 
-[node name="GeneratedLocation" type="Node3D"]
+[node name="GeneratedLocation" type="Node3D" unique_id=1485016921]
 script = ExtResource("1_script")
 biomes = Array[ExtResource("2_biome")]([ExtResource("3_dust"), ExtResource("4_overgrowth")])
 navigation_mesh = SubResource("NavigationMesh_location")

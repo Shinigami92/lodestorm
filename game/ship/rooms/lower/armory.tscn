@@ -7,52 +7,49 @@
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 [ext_resource type="Script" uid="uid://dppq7a1sy5iu8" path="res://game/npcs/work_spot.gd" id="95_work_spot"]
 
-[node name="Armory" type="Node3D"]
+[node name="Armory" type="Node3D" unique_id=1094967522]
 
-[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." unique_id=1666692874 instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 2.65, -5.2)
 text = "Armory"
-color = Color(1, 0.6, 0.16, 1)
 font_size = 56
 
-[node name="Locker1" parent="." node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
-wall = NodePath("../WeaponWall")
+[node name="Locker1" parent="." unique_id=249390567 node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -5.4)
-number = 1
-color = Color(0.3, 0.85, 1, 1)
-
-[node name="Locker2" parent="." node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
 wall = NodePath("../WeaponWall")
+
+[node name="Locker2" parent="." unique_id=273743777 node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4, 0, -5.4)
+wall = NodePath("../WeaponWall")
 number = 2
 color = Color(0.45, 0.9, 0.4, 1)
 
-[node name="Locker3" parent="." node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
-wall = NodePath("../WeaponWall")
+[node name="Locker3" parent="." unique_id=1853872273 node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0, -5.4)
+wall = NodePath("../WeaponWall")
 number = 3
 color = Color(0.9, 0.45, 0.85, 1)
 
-[node name="Locker4" parent="." node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
-wall = NodePath("../WeaponWall")
+[node name="Locker4" parent="." unique_id=1179790574 node_paths=PackedStringArray("wall") instance=ExtResource("12_loadout_locker")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0, -5.4)
+wall = NodePath("../WeaponWall")
 number = 4
 color = Color(0.95, 0.9, 0.4, 1)
 
-[node name="WeaponWall" parent="." instance=ExtResource("13_weapon_wall")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0, -0.8)
+[node name="WeaponWall" parent="." unique_id=970017655 instance=ExtResource("13_weapon_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -0.8)
 
-[node name="Quartermaster" parent="." node_paths=PackedStringArray("work_spots") instance=ExtResource("21_npc")]
+[node name="Quartermaster" parent="." unique_id=842056527 node_paths=PackedStringArray("work_spots") instance=ExtResource("21_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 1.6)
 profile = ExtResource("22_quartermaster")
 work_spots = [NodePath("../QuartermasterLockers"), NodePath("../QuartermasterWall")]
 
-[node name="QuartermasterLockers" type="Marker3D" parent="."]
+[node name="QuartermasterLockers" type="Marker3D" parent="." unique_id=982805646]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -4.2, 0, -3.7)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"Tap"])
 
-[node name="QuartermasterWall" type="Marker3D" parent="."]
+[node name="QuartermasterWall" type="Marker3D" parent="." unique_id=1675024630]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1.8, 0, 1.3)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"CheckWrist", &"LookAround"])

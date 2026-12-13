@@ -22,7 +22,7 @@ corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
 
-[node name="PauseCard" type="Control"]
+[node name="PauseCard" type="Control" unique_id=1020208460]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -33,7 +33,7 @@ mouse_filter = 2
 theme = ExtResource("2_theme")
 script = ExtResource("1_script")
 
-[node name="Panel" type="PanelContainer" parent="."]
+[node name="Panel" type="PanelContainer" parent="." unique_id=1266838110]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 12
@@ -44,18 +44,18 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_styles/panel = SubResource("StyleBoxFlat_card")
 
-[node name="Layout" type="VBoxContainer" parent="Panel"]
+[node name="Layout" type="VBoxContainer" parent="Panel" unique_id=933780097]
 layout_mode = 2
 theme_override_constants/separation = 14
 
-[node name="Title" type="Label" parent="Panel/Layout"]
+[node name="Title" type="Label" parent="Panel/Layout" unique_id=1623217644]
 unique_name_in_owner = true
 auto_translate_mode = 2
 layout_mode = 2
 theme_type_variation = &"Title"
 uppercase = true
 
-[node name="Note" type="Label" parent="Panel/Layout"]
+[node name="Note" type="Label" parent="Panel/Layout" unique_id=85770535]
 unique_name_in_owner = true
 auto_translate_mode = 2
 custom_minimum_size = Vector2(1, 0)
@@ -63,112 +63,112 @@ layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.75, 0.3, 1)
 autowrap_mode = 3
 
-[node name="Main" type="VBoxContainer" parent="Panel/Layout"]
+[node name="Main" type="VBoxContainer" parent="Panel/Layout" unique_id=2123858823]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 14
 
-[node name="Resume" type="Button" parent="Panel/Layout/Main"]
+[node name="Resume" type="Button" parent="Panel/Layout/Main" unique_id=2077693430]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Resume"
 
-[node name="Settings" type="Button" parent="Panel/Layout/Main"]
+[node name="Settings" type="Button" parent="Panel/Layout/Main" unique_id=1426194706]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Settings"
 
-[node name="Quit" type="Button" parent="Panel/Layout/Main"]
+[node name="Quit" type="Button" parent="Panel/Layout/Main" unique_id=1950274915]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Quit"
 
-[node name="SettingsPage" type="VBoxContainer" parent="Panel/Layout"]
+[node name="SettingsPage" type="VBoxContainer" parent="Panel/Layout" unique_id=963134686]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Settings" parent="Panel/Layout/SettingsPage" instance=ExtResource("3_settings")]
+[node name="Settings" parent="Panel/Layout/SettingsPage" unique_id=35561388 instance=ExtResource("3_settings")]
 layout_mode = 2
 
-[node name="Buttons" type="HFlowContainer" parent="Panel/Layout/SettingsPage"]
+[node name="Buttons" type="HFlowContainer" parent="Panel/Layout/SettingsPage" unique_id=1317498419]
 layout_mode = 2
 theme_override_constants/h_separation = 20
 theme_override_constants/v_separation = 14
 
-[node name="ShowSound" type="Button" parent="Panel/Layout/SettingsPage/Buttons"]
+[node name="ShowSound" type="Button" parent="Panel/Layout/SettingsPage/Buttons" unique_id=1783335857]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Sound"
 
-[node name="ShowCredits" type="Button" parent="Panel/Layout/SettingsPage/Buttons"]
+[node name="ShowCredits" type="Button" parent="Panel/Layout/SettingsPage/Buttons" unique_id=1992418193]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Credits"
 
-[node name="SettingsBack" type="Button" parent="Panel/Layout/SettingsPage/Buttons"]
+[node name="SettingsBack" type="Button" parent="Panel/Layout/SettingsPage/Buttons" unique_id=723316897]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Back"
 
-[node name="SoundPage" type="VBoxContainer" parent="Panel/Layout"]
+[node name="SoundPage" type="VBoxContainer" parent="Panel/Layout" unique_id=1877625158]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Sound" parent="Panel/Layout/SoundPage" instance=ExtResource("5_sound")]
+[node name="Sound" parent="Panel/Layout/SoundPage" unique_id=1393635216 instance=ExtResource("5_sound")]
 layout_mode = 2
 
-[node name="SoundBack" type="Button" parent="Panel/Layout/SoundPage"]
+[node name="SoundBack" type="Button" parent="Panel/Layout/SoundPage" unique_id=326369453]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Back"
 
-[node name="CreditsPage" type="VBoxContainer" parent="Panel/Layout"]
+[node name="CreditsPage" type="VBoxContainer" parent="Panel/Layout" unique_id=742388457]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Credits" parent="Panel/Layout/CreditsPage" instance=ExtResource("4_credits")]
+[node name="Credits" parent="Panel/Layout/CreditsPage" unique_id=421438463 instance=ExtResource("4_credits")]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 420)
 layout_mode = 2
 
-[node name="CreditsBack" type="Button" parent="Panel/Layout/CreditsPage"]
+[node name="CreditsBack" type="Button" parent="Panel/Layout/CreditsPage" unique_id=2087296629]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Back"
 
-[node name="QuitPage" type="VBoxContainer" parent="Panel/Layout"]
+[node name="QuitPage" type="VBoxContainer" parent="Panel/Layout" unique_id=1954764895]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="QuitWarning" type="Label" parent="Panel/Layout/QuitPage"]
+[node name="QuitWarning" type="Label" parent="Panel/Layout/QuitPage" unique_id=482669653]
 custom_minimum_size = Vector2(1, 0)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.4, 0.35, 1)
 text = "A run is underway: quitting now loses it."
 autowrap_mode = 3
 
-[node name="Buttons" type="HFlowContainer" parent="Panel/Layout/QuitPage"]
+[node name="Buttons" type="HFlowContainer" parent="Panel/Layout/QuitPage" unique_id=648814089]
 layout_mode = 2
 theme_override_constants/h_separation = 20
 theme_override_constants/v_separation = 14
 
-[node name="QuitConfirm" type="Button" parent="Panel/Layout/QuitPage/Buttons"]
+[node name="QuitConfirm" type="Button" parent="Panel/Layout/QuitPage/Buttons" unique_id=137565516]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.4, 0.35, 1)
 text = "Quit anyway"
 
-[node name="QuitCancel" type="Button" parent="Panel/Layout/QuitPage/Buttons"]
+[node name="QuitCancel" type="Button" parent="Panel/Layout/QuitPage/Buttons" unique_id=776802679]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Cancel"

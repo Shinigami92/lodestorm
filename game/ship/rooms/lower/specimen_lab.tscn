@@ -2,11 +2,10 @@
 
 [ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 
-[node name="SpecimenLab" type="Node3D"]
+[node name="SpecimenLab" type="Node3D" unique_id=1656911721]
 
-[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." unique_id=452644258 instance=ExtResource("30_neon_sign")]
 transform = Transform3D(0.682, 0, 0.731, 0, 1, 0, -0.731, 0, 0.682, -2.295, 2.3, -12.684)
 text = "Specimen lab"
 color = Color(0.55, 1, 0.75, 1)
 font_size = 56
-

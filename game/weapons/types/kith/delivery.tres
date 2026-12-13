@@ -4,5 +4,4 @@
 
 [resource]
 script = ExtResource("1_script")
-reach = 12.0
 mends = true

@@ -1,20 +1,17 @@
 [gd_scene format=3 uid="uid://ds53bpwny3pdg"]
 
-[ext_resource type="StandardMaterial3D" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
-[ext_resource type="PackedScene" uid="uid://c4cyv6r7rc7df" path="res://game/stations/med_bed/med_bed.tscn" id="med_bed"]
+[ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 [ext_resource type="PackedScene" uid="uid://xtv7qgd52xd4" path="res://game/npcs/npc.tscn" id="90_npc"]
 [ext_resource type="Resource" uid="uid://cxih2upgkspuc" path="res://game/npcs/crew/medic.tres" id="91_profile"]
-[ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 [ext_resource type="Script" uid="uid://dppq7a1sy5iu8" path="res://game/npcs/work_spot.gd" id="95_work_spot"]
+[ext_resource type="Material" uid="uid://bd4esevpwqv63" path="res://game/ship/materials/bed.tres" id="mat_bed"]
+[ext_resource type="PackedScene" uid="uid://c4cyv6r7rc7df" path="res://game/stations/med_bed/med_bed.tscn" id="med_bed"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_respawn_pad"]
 albedo_color = Color(0.35, 0.75, 0.55, 1)
 emission_enabled = true
 emission = Color(0.35, 0.75, 0.55, 1)
 emission_energy_multiplier = 0.4
-
-[sub_resource type="BoxMesh" id="BoxMesh_bed"]
-material = ExtResource("mat_bed")
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_respawn_pad"]
 material = SubResource("StandardMaterial3D_respawn_pad")
@@ -27,86 +24,89 @@ rings = 1
 [sub_resource type="BoxShape3D" id="BoxShape3D_n_1_2x0_7x2_2"]
 size = Vector3(1.2, 0.7, 2.2)
 
-[node name="MedicalBay" type="Node3D"]
+[sub_resource type="BoxMesh" id="BoxMesh_bed"]
+material = ExtResource("mat_bed")
 
-[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
+[node name="MedicalBay" type="Node3D" unique_id=120269344]
+
+[node name="Sign" parent="." unique_id=2035619877 instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.15, -5.72)
 text = "Medical bay"
 color = Color(0.75, 1, 0.85, 1)
 font_size = 56
 
-[node name="RespawnPad" type="MeshInstance3D" parent="."]
+[node name="RespawnPad" type="MeshInstance3D" parent="." unique_id=667151456]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_respawn_pad")
 
-[node name="Bed1" type="StaticBody3D" parent="."]
+[node name="Bed1" type="StaticBody3D" parent="." unique_id=2049967651]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.35, -4.6)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed1"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed1" unique_id=1164796770]
 shape = SubResource("BoxShape3D_n_1_2x0_7x2_2")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed1"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed1" unique_id=1557039358]
 transform = Transform3D(1.2, 0, 0, 0, 0.7, 0, 0, 0, 2.2, 0, 0, 0)
 mesh = SubResource("BoxMesh_bed")
 
-[node name="Bed2" type="StaticBody3D" parent="."]
+[node name="Bed2" type="StaticBody3D" parent="." unique_id=90519686]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0.35, -4.6)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed2"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed2" unique_id=855477851]
 shape = SubResource("BoxShape3D_n_1_2x0_7x2_2")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed2"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed2" unique_id=1359283511]
 transform = Transform3D(1.2, 0, 0, 0, 0.7, 0, 0, 0, 2.2, 0, 0, 0)
 mesh = SubResource("BoxMesh_bed")
 
-[node name="Bed3" type="StaticBody3D" parent="."]
+[node name="Bed3" type="StaticBody3D" parent="." unique_id=1817725212]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.35, -4.6)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed3"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed3" unique_id=1991139761]
 shape = SubResource("BoxShape3D_n_1_2x0_7x2_2")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed3"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed3" unique_id=1906434705]
 transform = Transform3D(1.2, 0, 0, 0, 0.7, 0, 0, 0, 2.2, 0, 0, 0)
 mesh = SubResource("BoxMesh_bed")
 
-[node name="Bed4" type="StaticBody3D" parent="."]
+[node name="Bed4" type="StaticBody3D" parent="." unique_id=834167742]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.35, -4.6)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed4"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bed4" unique_id=338377807]
 shape = SubResource("BoxShape3D_n_1_2x0_7x2_2")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed4"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bed4" unique_id=2006774954]
 transform = Transform3D(1.2, 0, 0, 0, 0.7, 0, 0, 0, 2.2, 0, 0, 0)
 mesh = SubResource("BoxMesh_bed")
 
-[node name="MedBed1" parent="." node_paths=PackedStringArray("bed") instance=ExtResource("med_bed")]
+[node name="MedBed1" parent="." unique_id=164463771 node_paths=PackedStringArray("bed") instance=ExtResource("med_bed")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0, -4.6)
 bed = NodePath("../Bed1")
 
-[node name="MedBed2" parent="." node_paths=PackedStringArray("bed") instance=ExtResource("med_bed")]
+[node name="MedBed2" parent="." unique_id=1748008132 node_paths=PackedStringArray("bed") instance=ExtResource("med_bed")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -4.6)
 bed = NodePath("../Bed2")
 
-[node name="MedBed3" parent="." node_paths=PackedStringArray("bed") instance=ExtResource("med_bed")]
+[node name="MedBed3" parent="." unique_id=1423849479 node_paths=PackedStringArray("bed") instance=ExtResource("med_bed")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4.6)
 bed = NodePath("../Bed3")
 
-[node name="MedBed4" parent="." node_paths=PackedStringArray("bed") instance=ExtResource("med_bed")]
+[node name="MedBed4" parent="." unique_id=2128426307 node_paths=PackedStringArray("bed") instance=ExtResource("med_bed")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, -4.6)
 bed = NodePath("../Bed4")
 
-[node name="Medic" parent="." node_paths=PackedStringArray("work_spots") instance=ExtResource("90_npc")]
+[node name="Medic" parent="." unique_id=1611180026 node_paths=PackedStringArray("work_spots") instance=ExtResource("90_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
 profile = ExtResource("91_profile")
 work_spots = [NodePath("../MedicBed2"), NodePath("../MedicBed3")]
 
-[node name="MedicBed2" type="Marker3D" parent="."]
+[node name="MedicBed2" type="Marker3D" parent="." unique_id=1499693898]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -4, 0, -2.9)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"CheckWrist", &"LookAround"])
 
-[node name="MedicBed3" type="Marker3D" parent="."]
+[node name="MedicBed3" type="Marker3D" parent="." unique_id=1148098257]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 4, 0, -2.9)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"CheckWrist", &"LookAround"])

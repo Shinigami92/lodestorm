@@ -4,8 +4,3 @@
 
 [resource]
 script = ExtResource("1_script")
-links = 3
-link_range = 8.0
-break_range = 10.0
-heal_per_second = 5.0
-armor = 3.0

@@ -2,85 +2,85 @@
 
 [ext_resource type="Script" uid="uid://c3kfvivciynrx" path="res://game/ui/settings_list.gd" id="1_script"]
 
-[node name="SettingsList" type="GridContainer"]
+[node name="SettingsList" type="GridContainer" unique_id=730394169]
 theme_override_constants/h_separation = 24
 theme_override_constants/v_separation = 12
 columns = 2
 script = ExtResource("1_script")
 
-[node name="Language" type="Label" parent="."]
+[node name="Language" type="Label" parent="." unique_id=407394063]
 layout_mode = 2
 text = "Language"
 
-[node name="Languages" type="HBoxContainer" parent="."]
+[node name="Languages" type="HBoxContainer" parent="." unique_id=969652972]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="VoiceLanguage" type="Label" parent="."]
+[node name="VoiceLanguage" type="Label" parent="." unique_id=641718221]
 layout_mode = 2
 text = "Voices"
 
-[node name="VoiceLanguages" type="HBoxContainer" parent="."]
+[node name="VoiceLanguages" type="HBoxContainer" parent="." unique_id=1681908958]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="off" type="Button" parent="VoiceLanguages"]
+[node name="off" type="Button" parent="VoiceLanguages" unique_id=1454814312]
 layout_mode = 2
 toggle_mode = true
 text = "Off"
 
-[node name="Dialogue" type="Label" parent="."]
+[node name="Dialogue" type="Label" parent="." unique_id=2100054000]
 layout_mode = 2
 text = "Dialogue"
 
-[node name="AutoContinue" type="CheckBox" parent="."]
+[node name="AutoContinue" type="CheckBox" parent="." unique_id=1515428319]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0
 text = "Continue by itself"
 
-[node name="SuitRing" type="Label" parent="."]
+[node name="SuitRing" type="Label" parent="." unique_id=1478728462]
 layout_mode = 2
 text = "Suit ring"
 
-[node name="RingOptions" type="HFlowContainer" parent="."]
+[node name="RingOptions" type="HFlowContainer" parent="." unique_id=525163927]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/h_separation = 20
 theme_override_constants/v_separation = 12
 
-[node name="RingSizes" type="HBoxContainer" parent="RingOptions"]
+[node name="RingSizes" type="HBoxContainer" parent="RingOptions" unique_id=1336745883]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_constants/separation = 20
 
-[node name="Small" type="Button" parent="RingOptions/RingSizes"]
+[node name="Small" type="Button" parent="RingOptions/RingSizes" unique_id=378527562]
 layout_mode = 2
 toggle_mode = true
 text = "Small"
 
-[node name="Medium" type="Button" parent="RingOptions/RingSizes"]
+[node name="Medium" type="Button" parent="RingOptions/RingSizes" unique_id=666270313]
 layout_mode = 2
 toggle_mode = true
 text = "Medium"
 
-[node name="Large" type="Button" parent="RingOptions/RingSizes"]
+[node name="Large" type="Button" parent="RingOptions/RingSizes" unique_id=528085579]
 layout_mode = 2
 toggle_mode = true
 text = "Large"
 
-[node name="AlwaysShow" type="CheckBox" parent="RingOptions"]
+[node name="AlwaysShow" type="CheckBox" parent="RingOptions" unique_id=1010187061]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Always show"
 
-[node name="LogsLabel" type="Label" parent="."]
+[node name="LogsLabel" type="Label" parent="." unique_id=673165414]
 layout_mode = 2
 text = "Log files"
 
-[node name="OpenLogs" type="Button" parent="."]
+[node name="OpenLogs" type="Button" parent="." unique_id=1693901840]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 0

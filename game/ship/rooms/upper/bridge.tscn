@@ -2,44 +2,44 @@
 
 [ext_resource type="PackedScene" uid="uid://cdwn1ioiledej" path="res://game/ship/holo_table.tscn" id="4_holo_table"]
 [ext_resource type="PackedScene" uid="uid://c284r5im2gvf8" path="res://game/stations/navigator/navigator.tscn" id="11_navigator"]
+[ext_resource type="PackedScene" uid="uid://bxdoxdq2ycs00" path="res://game/stations/quest_board/quest_board.tscn" id="12_quest_board"]
+[ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 [ext_resource type="PackedScene" uid="uid://xtv7qgd52xd4" path="res://game/npcs/npc.tscn" id="90_npc"]
 [ext_resource type="Resource" uid="uid://b3d5d8411ot80" path="res://game/npcs/crew/pilot.tres" id="91_profile"]
-[ext_resource type="PackedScene" uid="uid://r27phcqt0kpl" path="res://game/ship/neon_sign.tscn" id="30_neon_sign"]
 [ext_resource type="Script" uid="uid://dppq7a1sy5iu8" path="res://game/npcs/work_spot.gd" id="95_work_spot"]
-[ext_resource type="PackedScene" uid="uid://bxdoxdq2ycs00" path="res://game/stations/quest_board/quest_board.tscn" id="12_quest_board"]
 
-[node name="Bridge" type="Node3D"]
+[node name="Bridge" type="Node3D" unique_id=1771854064]
 
-[node name="Sign" parent="." instance=ExtResource("30_neon_sign")]
+[node name="Sign" parent="." unique_id=225478288 instance=ExtResource("30_neon_sign")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.95, -14.47)
 text = "Bridge"
 color = Color(0.35, 0.7, 1, 1)
 font_size = 56
 
-[node name="HoloTable" parent="." instance=ExtResource("4_holo_table")]
+[node name="HoloTable" parent="." unique_id=1932582349 instance=ExtResource("4_holo_table")]
 
-[node name="Navigator" parent="." node_paths=PackedStringArray("holo_table") instance=ExtResource("11_navigator")]
+[node name="Navigator" parent="." unique_id=333350632 node_paths=PackedStringArray("holo_table") instance=ExtResource("11_navigator")]
 holo_table = NodePath("../HoloTable")
 
-[node name="QuestBoard" parent="." instance=ExtResource("12_quest_board")]
+[node name="QuestBoard" parent="." unique_id=1368859888 instance=ExtResource("12_quest_board")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -14.45)
 
-[node name="PilotSeatSpot" type="Marker3D" parent="."]
+[node name="PilotSeatSpot" type="Marker3D" parent="." unique_id=2031287789]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -27.6, 0, -1.5)
 
-[node name="Pilot" parent="." node_paths=PackedStringArray("flight_seat", "work_spots") instance=ExtResource("90_npc")]
+[node name="Pilot" parent="." unique_id=484459161 node_paths=PackedStringArray("flight_seat", "work_spots") instance=ExtResource("90_npc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -2)
 profile = ExtResource("91_profile")
 flight_seat = NodePath("../PilotSeatSpot")
 sets_course = true
 work_spots = [NodePath("../PilotHoloTable"), NodePath("../PilotWindow")]
 
-[node name="PilotHoloTable" type="Marker3D" parent="."]
+[node name="PilotHoloTable" type="Marker3D" parent="." unique_id=1339290636]
 transform = Transform3D(-0.224951, 0, -0.97437, 0, 1, 0, 0.97437, 0, -0.224951, 2.5, 0, 0.57)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"Tap"])
 
-[node name="PilotWindow" type="Marker3D" parent="."]
+[node name="PilotWindow" type="Marker3D" parent="." unique_id=765708212]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 7.5, 0, -12.4)
 script = ExtResource("95_work_spot")
 activities = Array[StringName]([&"LookAround", &"CheckWrist"])

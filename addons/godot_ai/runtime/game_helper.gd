@@ -104,6 +104,8 @@ var _last_frames_advance_msec: int = -1
 ## reply reports whether the _process beacon is actually advancing rather
 ## than merely proving that the capture was registered once.
 var _last_eval_liveness_reply: Dictionary = {}
+## Test/diagnostic seam: the custom monitor names last sent to the profiler.
+var _last_monitor_names_reply: Array = []
 var _last_input_msec := -1
 var _last_input_report_msec := -1
 const MCP_INJECTED_INPUT := &"godot_ai_injected"
@@ -234,7 +236,21 @@ func _on_debug_message(message: String, data: Array) -> bool:
 		"game_command":
 			_handle_game_command(data)
 			return true
+		"monitor_names":
+			_reply_monitor_names()
+			return true
 	return false
+
+
+## The engine announces custom Performance monitor names only when the set
+## changes ("performance:profile_names"), usually once at boot, so a profiler
+## capture started later would see unlabeled values. The editor asks here
+## when a capture starts.
+func _reply_monitor_names() -> void:
+	var names: Array = Performance.get_custom_monitor_names().map(func(n): return str(n))
+	_last_monitor_names_reply = names
+	if EngineDebugger.is_active():
+		EngineDebugger.send_message("mcp:monitor_names_response", [names, OS.get_processor_count()])
 
 
 ## #859: answer from the debugger capture without awaiting a game frame. The
@@ -280,6 +296,9 @@ func _reply_debug_status(data: Array) -> void:
 func _handle_take_screenshot(data: Array) -> void:
 	var request_id: String = data[0] if data.size() > 0 else ""
 	var max_resolution: int = int(data[1]) if data.size() > 1 else 0
+	## #1358: the editor knows this game is parked at a debugger break, so no
+	## frame will be drawn, before MAIN_LOOP_STALL_MSEC can show it here.
+	var at_break: bool = bool(data[2]) if data.size() > 2 else false
 
 	var tree := get_tree()
 	var viewport := tree.root if tree != null else null
@@ -296,12 +315,16 @@ func _handle_take_screenshot(data: Array) -> void:
 	## real image, flagged as such in the reply. Only fall through to the
 	## fresh-frame awaits when the loop is demonstrably alive.
 	if _should_capture_stale_sync(
-		_main_loop_appears_stalled(),
+		at_break or _main_loop_appears_stalled(),
 		_rendering_appears_stalled(),
 		tree.current_scene != null,
 		Engine.get_frames_drawn()
 	):
 		_capture_and_reply(request_id, viewport, max_resolution, Engine.get_frames_drawn())
+		return
+
+	if at_break:
+		_reply_error(request_id, "The game paused before it drew its first frame")
 		return
 
 	## Wait (bounded — see FIRST_FRAME_WAIT_SEC) until the main scene is in
@@ -369,7 +392,7 @@ func _capture_and_reply(
 		_reply_error(request_id, "Root viewport has no texture (headless?)")
 		return
 
-	var image := texture.get_image()
+	var image := ScreenshotEncode.read_viewport_texture(texture)
 	if image == null or image.is_empty():
 		_reply_error(request_id, "Captured an empty image from game viewport")
 		return
